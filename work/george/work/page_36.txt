@@ -1,0 +1,48 @@
+[£,~ ft. I!{.~]
+Tools to be required
+f%y_l, if-~..n--.::, ~~~~7°, M@t#(V2L 7v7'T~ ~, ~ff(6.4CuT)
+Refrigerant cylinder, Vacuum pump, Stop valve (V 2), Flare nut, Copper tube (6.4CuT).
+
+
+
+
+[~ff)Jy~]
+Operation method
+
+CD1%Y.l7-t ~~ ffl~-=f.O) 7 v7-T ~ ~ ~~:ti" L- --c <tc. 25 v'o
+  Remove the flare nut from the pipe joint for refrigerant charge.
+
+®7-t ~~ ffl~-=Ftc~C\ff ~~~ L-, M~JtJf V ~~fHt"C~P'l tcf%trt~ )\;h, "C <tc 25 v'o
+                                                        1
+
+   Ut-~ 0.2MPa 'i --c')
+
+  Connect a pipe to the joint for refrigerant charge, open the stop valve V 1 and let the
+  refrigerant enter into the unit.
+  (Up to approx 0.2MPa)
+
+®7J ;z. ~~$:--c'ihNn~m:a~ tt.v 'ir-1lt~ L-, rhNn:O~ tb 0 ~-Ettc ~:tf~JE L-, ¥HJ®, @O)ff~~ L-
+   --e <tc. 25 v'0
+  Check whether there is a leaking point with a gas leak detector, if any leaking point is
+  found, repair it and do the work mentioned in ® and @.
+
+®. 'ffi' ;O~ ft. ~t ;h, ~i V ~ I~¥Ht "C , ~ ~ ~ ~ 7° ~ ~!lii L-, ~ P'l ~ ~ ~ tc L- "C <tc 25 v 'o
+                          2
+
+  ~~~~/O)~!jiir.p, ~itEI7Ji!£5t;O~ 20°C£..tJ::O)~-E;-~J:, ~~7°J:: 'J~f:~;O~I±\tt.< ft.--::>"C:O~G
+  1 ~FF1,f.¥.£5t~~~ljii l- "(   <tc 25 v   \o
+
+  ~ itEI71ill£5t;O~ 20°CJ;rF 0)~-E;-~J:,   5°C T;O~ 0 ;:::- C: tc, 30 )j-M;:& L- "C < tc 25 v 'o
+  If nothing wrong is found, open V 2 and operate the vacuum pump.
+  If ambient temperature is over 20°C during vacuum operation, operate the vacuum pump
+  for another hour after exhausting no air.
+  In case, ambient temperature is under 20°C, extend the vacuum operation by 30 minutes
+  for every drop of 5°C.
+
+®P&J\~t:a~ -0.098MPa tctt. 0 "Cv' 0 ~ C: ~1lt~ L-, M~Jli# V 2~M t-                     --c <tc 25 v\0
+  Confirm that suction pressure gauge reading is - 0.098MPa, and close the stop valve V 2.
+
+
+
+
+                                                   -25-

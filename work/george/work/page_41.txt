@@ -1,0 +1,74 @@
+State of                                    Position           Cause of                 Points of
+                     Trouble                                                                                  Countermeasures
+trouble                                        of trouble             trouble                  diagnosis
+           2.1             2.1.2           (A) Over-         (a)Bad adjustment.       Measure current        Adjust it correctly.
+           Both fan and    Green pilot         current                                with an ammeter.
+           compressor      lamp goes           relay.
+           are operative   off.
+                                           (B)Compressor     (a) Current is           Check compressor,      Find cause of
+           but stop        (Over-
+                                              and fan            excessive.           fan, compressor        trouble and take
+           soon.           current
+                                              motor.                                  motor and fan          necessary
+                           relay has
+                                                                                      motor.                 countermeasures.
+                           functioned)
+                                                                                                             Check pressure
+                                                                                                             switch as well,
+                                                                                                             because the trouble
+                                                                                                             may sometimes be
+                                                                                                             caused by
+                                                                                                             malfunction of
+                                                                                                             pressure switch as
+                                                                                                             stated in 2.1.1
+                           2.1.3           (A)Nodueto        (a)Obstacles.            Check air filter.      Clean air filter.
+                           Green pilot       trouble.        (b)Opening degree        Check stop valves      Open stop valves
+                           lamp goes                             of stop valves on    on refrigeration       on refrigeration
+   ~                       off.                                  refrigeration        system for opening     system correctly.
+
+   s
+   CfJ
+
+
+   CfJ
+                           (Low
+                            pressure
+                                                                 system is
+                                                                 insufficient.
+                                                                                      degree.
+
+   ~
+  ..0                       switch has     (B)Filter for     (b) Filter is clogged.   When air               Replace filter.
+  "d"
+   Cl)
+                            functioned.)      refrigerant.                            conditioner is
+   ~                                                                                  operated with
+  <8
+   Cl)
+                                                                                      contact points oflow
+   p..
+   13~                                                                                pressure switch are
+  .;!.1                                                                               short-circuited,
+   b.O
+  ]                                                                                   temperature
+   8
+  C,)                                                                                 difference before
+  c-i                                                                                 and behind filter
+                                                                                      becomes excessive.
+                                           (C) Expansion     (c)Trouble.                                     Replace it.
+                                               valve.        (d) Gas leaks from
+                                                                feeler tube.
+                                           (D)Refrigerant    (a) Refrigerant                                 Recharge
+                                                                 charge is short.                            refrigerant.
+                                                                                                             (Find cause of
+                                                                                                              leaking with a gas
+                                                                                                              leak detector)
+                                           (E) Pressure      (a) Bad adjustment.      Check pressure         Adjust pressure
+                                               switch.                                switch for pressure    switch correctly.
+                                                                                      with a pressure
+                                                                                      gauge.
+
+
+
+
+                                                             -35-

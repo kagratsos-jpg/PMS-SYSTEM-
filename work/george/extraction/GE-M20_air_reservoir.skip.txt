@@ -1,0 +1,17 @@
+File: 3fb349fe-M20-1_MAIN_AIR_RESERVOIR_IMABARI_SHIPBUILDING-FINAL_DRAWING.pdf
+Vessel: GEORGE (IMO 9650810)
+Pages reviewed: all 15 (full text extracted via pdftotext -layout, no page range omitted)
+
+RESULT: NO maintenance tasks with stated intervals found. Skipped per task instructions.
+
+Content inventory (confirms this is a pure shipyard/classification drawing package, no PMS content):
+- Page 1: Cover sheet (vessel/ship IMO/class identifiers)
+- Page 2: Final Drawing cover - "MAIN AIR RESERVOIR 3.5m3 x (30)", Imabari Shipbuilding Co., Ltd. Toyo Works
+- Page 3: Nippon Kaiji Kyokai (NK) manufacturing/production certificate (Form 900) - material verification, X-ray inspection, production weld test, hydraulic test, construction inspection - these are ONE-TIME NEW-BUILD/production tests, not recurring PMS maintenance intervals
+- Page 4: Drawing list (Specification, Outline Drawing, nozzle drawings, Spare Parts List) - index only
+- Page 5: Specification of Main Air Reservoir - model AR-3.5V, class NK/MO, max working pressure 2.9MPa, hydraulic test pressure 4.49MPa, quantity, mass, painting spec - static nameplate/design data only, no maintenance actions or intervals
+- Pages 6-15: Detail/outline drawings and parts lists for: outline drawing, air outlet nozzles (100A/65A/32A), air inlet nozzle (40A), safety valve nozzle, drain nozzle, screwed nozzle, manhole, spare parts list - all are fabrication drawings, bills of material and dimensional data with no stated maintenance job or recurring interval
+
+Components present on the vessel (safety valve, drain valve, pressure gauge valve seat, manhole, etc.) are named only as fabricated parts in the drawing's bill of materials - there is no instruction text anywhere in the document calling for periodic inspection, testing, cleaning, or replacement, and no interval (time-based, running-hours, or condition-based) is stated for any component. Class society periodic internal/hydrostatic survey requirements (as anticipated in the task brief) are indeed not present in this shipyard drawing package - confirmed, not assumed.
+
+Conclusion: GE-M20 has zero genuine PMS rows. No CSV produced for this file.

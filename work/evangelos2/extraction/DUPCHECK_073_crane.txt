@@ -1,0 +1,48 @@
+DUPLICATE CHECK REPORT
+Vessel: M/V EVANGELOS (Oshima Shipbuilding H.No. 10538)
+Manual Ref: EV-M29 - Electric-Hydraulic Deck Crane (IKNOW Machinery), Filing No. O-01
+
+Files compared:
+  NEW:     /mnt/user-data/uploads/66555f73-00000073.pdf  (321 pages, 27,140,806 bytes)
+  EXISTING:/mnt/user-data/uploads/46b124d4-00000073.pdf  (321 pages, 14,324,722 bytes)
+  (already extracted as EV-M29, 180 rows in spreadsheet)
+
+METHOD:
+1. pdfinfo: both files report identical page count (321), identical page size
+   (842.4 x 595.68 pts, A4), identical CreationDate (2011-01-14), same
+   scanner device (DocuCentre-III C6500). ModDate differs by a few months,
+   and file size differs (27 MB vs 14 MB) and MD5 hashes differ, confirming
+   these are two separate scan/compression passes of the same source
+   document, not byte-identical files.
+2. pdftotext text extraction: both files produce NO extractable text layer
+   (pure scanned image PDFs, no OCR text) - text diff not usable, so
+   comparison proceeded via rasterization.
+3. Rasterized ALL 321 pages of both files to PNG (same resolution) and ran
+   pixel-level ImageMagick `compare -metric AE` on every corresponding page
+   pair (321 pairs total, not just the 8 spot-check pages requested).
+   - 310 of 321 page pairs: AE = 0 (pixel-identical content).
+   - 11 page pairs (pages 21-31) showed non-zero AE.
+4. Visually inspected pages 21 and 31 (and surrounding pages) at high
+   resolution from both files side by side. Content, text, table structure,
+   check points, intervals, and values are 100% identical word-for-word
+   (e.g. "DECK CRANE MAINTENANCE & INSPECTION LIST" / "MACHINERY PARTS"
+   table on p.21; "12. oil cooler / fin / visual check / six months or 500
+   hours..." table on p.31). The only difference is that this page range
+   renders in a different orientation (upright vs. sideways) between the
+   two scans due to a difference in how the page-rotation flag was
+   embedded/handled during each scan pass - a rendering/orientation
+   artifact of re-scanning, not a content difference.
+5. Confirmed page 1 (cover page), 50, 100, 150, 200, 250, 300, and 321
+   (last page) are all pixel-identical (AE=0) between the two files,
+   consistent with the full 321-page sweep.
+
+CONCLUSION: TRUE DUPLICATE.
+The new file (66555f73-00000073.pdf) contains the same 321 pages, same
+content, same volume/section, and no additional material beyond what is
+already captured in the existing extraction (EV-M29, 180 rows). It is
+simply a different scan/compression pass (different file size, different
+MD5, minor rotation-metadata difference on pages 21-31) of the identical
+source manual already fully extracted into the PMS spreadsheet.
+
+ACTION TAKEN: No extraction performed. No new rows added. No supplement
+CSV produced (none needed).

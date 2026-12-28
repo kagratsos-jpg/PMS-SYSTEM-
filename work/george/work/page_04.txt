@@ -1,0 +1,115 @@
+                                       I                     2                         I              3              I            4            I                     5            I                 6                I            7          I         8
+
+                                                                                                                                                                                       SYMBOL                      NAME                    :t ~
+                                                                                                                                                                                       cm:::::::m:        EVAPORATOR           ~~~
+
+
+
+
+                    ~-oso"'~~~B~-   ----~
+                                                                                                                                                                                         @                FAN                  77:;
+    A                                                                                                                                                                                    @                FAN MOTOR            77 :;'IU7J~                         A
+                                                                                                                                                                                        OK]               LOW PRESSURE SWITCH jgJIJitJfitl~~
+                                                                                                                                                                                        ~                 HIGH PRESSURE SWITCH ~JIJitlfitlf!ll~
+    -               I         D---0        I         E.H                I                  4P 0.4kW             I                                                                      ---r--JI-
+                                                                                                                                                                                       ~
+                                                                                                                                                                                                          CHECK JOINT
+                                                                                                                                                                                                          CONDENSER
+                                                                                                                                                                                                                               ~.!l:~~
+                                                                                                                                                                                                                               ;am~
+                                                                                                                                                                                                                                                                  -
+                    I                                                                                           I
+                    !                                                                                           I                                                                          \;             DISTRIBUTOR          ~)ftt~
+
+                    !                  c~~----~~                                                                I                                                                      ~                  EXPANSION VALVE      ~~#
+    B               I        V'J\~                                                                              I                                                                          8              COMPRESSOR           Jim~                                   B
+
+
+                             ~m~
+                                                                                                                                                                                           0              GAUGE                ll±tl:lJitJ~t. ®A.JitJ~t
+                                                                                                                                                                                           OD             DRYER                 ~7-1'1"'
+                    i                                        .[]0                                               iI
+    -
+                    I
+                    I
+                             "'I' i<
+                                  '<                                                                            I
+                                                                                                                                                                                           !lJ            FUSIBLE PLUG         ~-a
+                                                                                                                                                                                                                                                                  I-
+                                                                                                                                                                                                                               ~tg
+                             ~         ~
+                                                                                                                                                                                       -L-                LIQUID LINE
+                    I                                                                                           I                                                                      -s-                SUCTION LINE         Dl))..tg
+                    :              + c:;                                                                       I:                                                                      -D-                DISCHARGE LINE       IJitJjtg
+
+    c
+                    !J
+                    ' t
+                        ~Sir                                            0-
+                                                                                   I   107
+                                                                                       DU~60
+                                                                                                          tl    !
+                                                                                                                1
+                                                                                                                                                                                       ---
+                                                                                                                                                                                           l><l
+                                                                                                                                                                                        -Ei)-
+                                                                                                                                                                                                          WATER LINE
+                                                                                                                                                                                                          STOP VALVE
+                                                                                                                                                                                                          SIGHT GLASS
+                                                                                                                                                                                                                               7J<i!j[',tg
+                                                                                                                                                                                                                               ~J~tt
+                                                                                                                                                                                                                               ij-{!--?'77..
+                                                                                                                                                                                                                                                                      c
+
+                                                                                                                                                                                        [ sEl
+                                                                                                ~~ !
+                                                                                                                                                                                                          SENSOR OF THERMOSTA ~)i.li~i(iJ-'E/..5•:; ")
+-                                                                                                                                                                                       l E.H]            ELECTRIC HEATER      11:5\\t.-5                         --
+                    ! i                                                     !:;        LPS                           BY YARD                    'ro"'h1!-+-s" t«w
+                                                         ZS21 -~ LTB-Z3075                      FTB-Z394i       I                                  YJY<A,...JJAI.D
+                                                                                                                           ,EMERGENCY FREON ~il~~Wto
+                        1
+                                                     1
+                    I   1                                _;K4E :                                           1    1
+
+
+    D               i                          ' -       - TFD ~                                           1
+                                                                                                                :         /GAS OUTLET       ( 1/28 SGP[ 15AJ JIS 5K FLANGE)                                                                                           D
+                        1
+
+
+
+
+                    !   ! L                                                                    ·>          !f-) CONDENSER                       :::mo
+                                                                                                                     =::
+                                                                                                                1
+
+
+
+    -
+                    i ~ I,                                              uwc 204                           ~~= ::WATER OUTLET ~:~~SGP[ 25Al JIS 5K FLANGE)                                                                                                         I-
+
+
+                    I   I      ~                 Ufl                        T                                   :            CONDENSER          ~iW*AD
+    E               I   :                                                     'I                           ['-' I            WATER INLET        (1 8 SGP[25A] JIS 5K FLANGE)                                                                                          E
+                    I   .L                                       :;!;                                     .L    I
+                  ~_l___ _ _ _ _ _-_ _ _ _ _ _ _ _ _j_-r+->----UPPER                                                                  DRAIN OUTLET J:lillt~L;:;tf:lo (3/48 SGP[20A] FPS3/4)
+
+    -
+                    L _________________ ~'>~,'-LOWER DRAIN OUTLETl'&J~[;)[JjO (3/48 SGP[20A] FPS3/4)
+                                                                          IN~~~TimTL~E~~~--~~------------~S~CA~L~E--~D~~=E----~                               rnlomniM
+                                                                                                                                                                     .
+                                                                                                                                                                                      UAP-2HS4PL4/UAP-2HF4PL4                                    NON
+        i   £.
+          08.08.18 !lli!iieQiJ T.K.
+                                                                                                                                                              IPROJECTTOl\                  PIPING DIAGRAM                                             04.06.26
+                                                                                                                                                                                                            i!j[',tg$fi~~
+    F ~ 06.07.05 HPS,LPS!tll!! N.K.
+                                                                                                                                                                                APPROVED                !CHECKED            ~DESIGNED      T.No.                      F
+      ~ 06.04.05 ~ L;;;f!!DIG'f*:J~! FPT->FPS                    S.O.
+                                                                                                                                                              h.:-,.,_,...--~     E. Fujito                E. Fujito         T. Kikugowo
+      2\ 05.03.31 III!J..I!Uini!i:G                                                                                                                           lP .SlZE
+      & 04.05.10 ~qO){QJll!!                                                                                                                                                                 ~iSR      '.6. ill, t!l:: =f A -'~±           DWG No.
+                                                                                                                                                                     A4                      1¥n       rP "" f.IK .J~o. V. 1
+      CAREER                                                                                                                                                                                        USHIO REINETSU CO. LTD.                        PA02C403 R5 N
+                                       I                     2                         I              3               I           4            I                     5            I                  6               I      7                I         8

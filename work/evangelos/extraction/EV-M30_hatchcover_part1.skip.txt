@@ -1,0 +1,78 @@
+EV-M30 / EVANGELOS / Source: 7b07d143-00000075.pdf
+Scope reviewed: PDF pages 1-90 (of 179)
+Method: pdftoppm -r 100/150 rasterization + visual inspection of every page in range.
+
+RESULT: No rows written to EV-M30_hatchcover_part1.csv — no genuine maintenance task
+with a stated interval was found anywhere in pages 1-90. This CSV was intentionally
+not created; this .skip.txt explains why.
+
+CONTENT MAP OF PAGES 1-90:
+- p.1-6:   Cover sheet, bibliography/revision log, Drawing List of Hatch Cover
+           (OS-21301 Technical Specification), for Oshima Hull Nos. 10537/10538
+           (sister ships; 10538 = EVANGELOS per cover page).
+- p.7-12:  OS-21301 "Technical Specification for Steel Hatch Cover" — principal
+           particulars, rule/class data, hatch cover construction, hydraulic
+           cylinder design data, rubber gasket data, painting scheme, etc.
+           Pure design/spec data. One item worth flagging for a human reviewer:
+           p.5 (PAGE-5) states "Guarantee period: 12 months from ship's delivery"
+           (a warranty term, not a maintenance interval/job) and grease nipple
+           type (PT 1/8 pin type) — no interval given, just a fitting type.
+- p.13-45: OS-21302 "Construction and Fitting Arrangement" (No.1-5 Hatches) —
+           pure engineering drawings: general arrangement, hatch cover steel
+           structure, hinge joints, split joints, wheel box, rest pad, ventilator
+           hole, ullage hole, number marking, V.C.I. (volatile corrosion
+           inhibitor) fitting arrangement, air hole arrangement — all dimensional
+           drawings with no maintenance text.
+- p.46-53: OS-21303 "Hatch Coaming" (No.1-5 Hatches) — coaming structural
+           drawings, main-hinge/cylinder force tables, coaming details, cleat
+           details, main hinge pedestal drawings (7-1, 7-2, 8-1, 8-2, 9-1) —
+           all structural/dimensional, no maintenance content.
+- p.54-63: More main hinge pedestal drawings (9-2) and guide rail plan
+           (DET.20-23), then OS-21304 "Assembly Drawings for Metal Fittings"
+           cover sheet and Contents & Parts List pages (parts counts, delivery
+           responsibility NMC/Yard, no intervals).
+- p.64:    "Lubricating Grease" recommendation table (lithium base grease,
+           JIS K-2225-2-2 equivalent, 6 commercial brand equivalents) — this is
+           a grease TYPE specification, not a job or interval. No regreasing
+           interval/frequency stated anywhere on this or any other page in
+           range. Flagged for reviewer in case a later/other section
+           cross-references an interval for this grease.
+- p.65-86: Individual metal-fitting assembly drawings (wheel assembly, main
+           hinge pin assembly, inter hinge pin assembly, quick acting cleats,
+           screw bolt cleat, joint cleat, grease nipple piping plan, plug,
+           position stopper, wheel stopper assembly, non-return valves (x4),
+           ullage hole assembly, name plate, caution plate, EP-pad assembly,
+           step/grip standard parts, vent hatch square type) — all parts
+           drawings with material/quantity/weight tables. Several carry
+           assembly-stage instructions (e.g. "to be spread lithium base grease
+           ... before assembled", shop-primer application notes) but these are
+           one-time fabrication/assembly instructions, not recurring PMS
+           maintenance jobs with intervals.
+- p.87-90: OS-21305 "Assembly Drawings for Hydraulic" cover sheet + Contents &
+           Parts List pages (hydraulic circuit diagram, hose connections,
+           control valve stand, caution plates, cylinders, seal washers,
+           hydraulic hoses, sockets/elbows/tees) — parts list format only,
+           continues past page 90 (out of this chunk's scope).
+
+BUNDLE / BOUNDARY NOTES FOR HUMAN REVIEWER:
+1. No embedded/bundled sub-manual (of the kind found ~p.170, the Oil Hydraulic
+   Cylinder Maintenance & Overhaul Manual) was detected anywhere within
+   pages 1-90. Everything in this range is part of the single Nakata Mac
+   "Steel Hatch Cover, Folding Type, Final Drawings" document (Filing No.
+   O-02), covering specification + structural/assembly drawings + parts lists
+   for the metal fittings (OS-21304) and the start of the hydraulic
+   installation assembly drawings (OS-21305).
+2. The hydraulic installation section (OS-21305) continues beyond page 90;
+   if a later chunk covers pages 91+, watch for the hydraulic circuit diagram
+   page (5-1) and any operating-pressure/test or maintenance notes that may
+   appear with it — none were visible in the parts-list pages captured here
+   (87-90).
+3. Document is for sister hulls 10537 AND 10538 jointly (SNo. 10537/10538) —
+   10538 = EVANGELOS per the cover page delivery block. No vessel-specific
+   maintenance schedule appears in this range; all data is generic to the
+   hatch cover design common to both hulls.
+4. No genuine "Maintenance Job" / "Interval" pairs exist in pages 1-90 to
+   populate the required 12-column schema. If the task scope expected a
+   PMS table already in this range, it is not present; such content (if any)
+   would be in the bundled Oil Hydraulic Cylinder manual around page 170 or
+   other embedded sub-documents further in the file.

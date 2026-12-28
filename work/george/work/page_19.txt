@@ -1,0 +1,62 @@
+                                               ..... ~'~~{!ffi .....
+                                           Preparation for operation
+
+
+·~qti~f'P:!rT 6 f~lJbf;:_ l), fXO)lfJ1i:!r~j~i(O) OJ ;{_~!lJi~f'P G'"C <            t=. 61t\o
+   Cheek the following points before starting the air eonditioner.
+
+                        6 a~r!'l9Mi~ ~~:a: J\.h -c < t=. 61t \0
+   Cl)~~ ;(/fri:loo i~ f'i,
+      Turn on the power switeh at least 6 hours beforehand.
+
+      ~~ ;( /     r:p f'i*WlFJ1 0){~ ll: O)~fl:!r~lt \ -c' X 7 ::z /0)~~ :!rtm G ~~ lt \ -r < t=. 61t \0
+      X   7 ::Z /O)fri:JIJJ 0: j=q t~f~ T 6 f;:_ (}) !J 7 / !J fr~ At~ !J f~@~-9 0 f;:_ 'rh-rTo
+     Do not turn off the power switeh during the operation season exeept when the air
+     eonditioner is stopped for a long time, beeause it is neeessary to energize the erankease
+     heater for smooth starting.
+
+
+   ®11J*!Jl}(;j~ /7o(J)~VJR0: )\,h '"C < 1=. 61t \0
+      Turn on the power switeh for eondenser water pump.
+
+
+  ®1%t~7kffl #?J)OO 1t \       -cv \-c, x 7 ::z /i~PJTJi:O)J}(:it?J)iffil}( 6 .h -c v\0;:: ~ :!r~i~ L- -c < t=. 61t   \0
+
+     Cheek whether the water regulating valves are fully opened and eondenser water is
+     supplied suffieiently to the air eonditioner.
+
+     01%*!J7k :!riill7k L-f~v \-r~!lliT 0 ~, *~~ii: (~J±J±hOOM.H) i'J)i!Jv \-c~~?J){~ll: Vi
+       To
+          If the air eonditioner is operated without eondenser water supply, the high pressure
+          switeh (safety deviee) will funetion and stop the air eonditioner.
+
+     Oiill7k:ll7J>;~T~, 0 ~, ~~.HO)~frJ?J>;j;ji < f~ 0;:: ~ i'J) db lJ 'iT (Jlm:;k:l}()~!H~ J: 011lt!J~O)
+          ~llt)   0)---c:,   &;,fijfJi:O)J}(:ll:!r@J}(L-'"C<f=-6lt\o
+          If eondenser water supplying volume is exeessive, the life of the eondenser will be
+          shortened (due to eorrosion of the eooling tubes ea uses by exeessively high water
+          veloeity), so supply the predetermined volume of eondenser water to the eondenser.
+
+
+11J*!J 1k7k :it
+Condenser water flow rate:
+
+                         ~~)ff]~~            ~~l}(:ll
+                                             (Q/min)                  T~.&7k:ll(Q/min) J:J,&l}( :it (Q/min)
+   ~fit!
+                   Voltage in       Standard water                   Lower limit of         Upper limit of
+   Model
+                       power souree        flow rate                   water flow ___rate
+                                                                                    ,._____
+                                                                                         ,.
+                                                                                             water flow rate
+                                                                                              ~
+
+                                                                                                  ~------------
+
+  UAP-1                      60Hz                      42                      20                       80
+  UAP-2                      60Hz                      63                      25                      120
+  UAP-3                      60Hz                    105                       45                      140
+  UAP-5                      60Hz                    150                      60                       210
+  UAP-7                      60Hz                    210                       90                      270
+
+                                                            8-

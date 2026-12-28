@@ -1,0 +1,58 @@
+                               l        2         I              3             I               4        J          5                 I          6           l             7          I        8
+
+             Model                                       UAP-2HS4PL4
+             Power supply                                3$ 440V 60Hz                                                    Notes
+               (Control circuit)                         ( 1$ 220V 60Hz}                                                    1. Cooling capacity is based on the
+    A        Color of J>_aint                            7.5 BG 7/2                                                                                                                                          A
+                                                                                                                               following conditions.
+             Cooling capaci!Y_                 kW        10.6
+             Condenser water                 1/min       63
+                                                                                                                               Evaporator : inlet air temp. 27'C D.B.
+             Head loss                        kPa        15                                                                                                  19.5'C W.B.
+    -        Compressor                                  Hermetically sealed scroll
+               Model x No.                               ZS21K4E-TFD x 1                                                      2. The figures inside(   )show
+              Speed                                      3500
+                                                                                                                                 the weight of plenum chamber.
+               Motor power                               2.2
+    B          Starting_ manner                          Direct start                                                                                                                                        B
+             Condenser                                   Water cooled shell & finned tube
+               Model x No.                               UWC-204 X 1
+              Tube                                       Copper all()}' low fin tube (C6872T)
+    -
+             Evaporator                                  Cross finned tube (Cu tube , AI fin)
+             Fan                                         Multi blade fan
+               Model                                     DBOA23-18
+               Air flow rate                m3 /min      28.5
+    c          External static press.          kPa
+                                                                                                                                                                                                             c
+               Motor output x poles         kW X p       0.4 X 4
+               Drive                                     Belt drive
+-            Air filter                                  Polyvinyl chloride fiber (Washable}
+             Refrigerant control                         Thermostatic ex[l_ansion valve
+             Temperature control                         Thermostat
+             Capacity step                      %
+    D        Protective devices                          Over-current relay , Reverse phase protection relay
+                                                         Comp. motor protection thermostat                                                                                                                   D
+                                                         Low pressure switch
+                                                         High pressure switch
+                                                         Fusible plug_
+    -        Thermal & sound isolator                    Glass fiber
+             Refrigerant                                 R-404A
+               Charge volume                    kg       2.5
+             Refrigeration oil                           EAL ARCTIC22CC
+    E          Charge volume                    11.      1.24                                                                                                                                                E
+             Weight (Approx.)
+               Machine weight                   kg       238+(10)
+               Q[l_erating we_i_ght             kg       241+_(1 0)
+    -        Spare parts                                 See PA02H403                                          UIM.IN             TITLE                                            SCALE     DATE
+             Electric heater                    kW       6
+                                                                                                                                                UAP-2HS4PL4                           NON
+                                                                                                               fi"'KUJt.I.;IIVN                                                               04.06.26
+                                                                                                                                                SPECIFICATIONS
+    F   &.                                                                                                                        APPROVED       ~CHECKED           ~DESIGNED      T.No.                     F
+        &                                                                                                                            E.Fujita       E.Fujita          T.Kikugawa
+        £                                                                                                      JP.SIZE
+                                                                                                                                                                                                    ******
+        &                                                                                                           M                       ~~M~rt~ll                              DWG No.
+        LC~A~R~EE~R~-------,,----------L--~~------------~--------------,---~~----~-,------~U~SH~I~O~R~E~IN~8~S~U~CO~·~U~D~·----~~----~P~A~0~2~A~~40~5 ~
+                 1                 I    2            I           3             I               4        I          5                 I          6               I         7           I       8

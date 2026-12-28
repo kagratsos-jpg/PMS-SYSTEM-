@@ -1,0 +1,72 @@
+State of                                      Position            Cause of                Points of
+                     Trouble                                                                                  Countermeasures
+trouble                                         of trouble               trouble                 diagnosis
+           3.1               3.1.2           (A)Not due to      (a)Fanruns              Check.               Rectify if
+   ~
+  ·~       Both fan          Airflow            trouble.            reversely.                               necessary.
+  ~        and               rate is                            (b) Blades of air
+  .s
+  .;!l
+           compressor        insufficient.                          discharge grille
+           are                                                      are very tight.
+    g
+    Q)
+           operative.                                           (c)Opening degree
+  ·o                                                               of duct damper
+  ~
+  Q)
+    bJ)                                                            is insufficient.
+  ll                                         (B)A:ir passage.   (a)A:ir passage is      Check.               Rectify if necessary
+   §
+   "';j                                                            wrong or foreign                          and remove
+  ..0                                                              objects exist.                            foreign objects.
+  .-o'
+   §                                         (C)Fanbelt         (a)Slip due to          Inspect.             Adjust tension of
+  ~Q)                                                               loosening of fan                         fan belts.
+    p..
+  . ;!l                                                             belts.
+    bJ)
+
+  ll                                         (D)Air filter      (a)A:ir filter is       Check air filter.    Clean it.
+  8oo                                                               clogged with
+                                                                    dust.
+           4.1               4.1.1           (A) Fan            (a)Rotoris              Inspect fan.         Repair or replace
+           Cooling is        Fanandits                              damaged.                                 fan.
+           sufficient, but   related                            (b) Fan shaft on fan                         Remove foreign
+           uncomfortable     parts.                                 bearing is                               objects.
+           vibration and                                            damaged.
+           noise take                                           (c)Set screws for
+           place.                                                  rotor are
+                                                                   loosened.
+  .]
+   (1j
+                                                                (d) Foreign objects
+                                                                   are uneven.
+   ::..
+  ~                                          (B)Fan belt        (a)Vibration or         Check fan belt.      Adjust tension of
+  §                                                                 contact due to                           fan belt or replace
+  .~                                                                fan belt                                 it if necessary.
+   8                                                                loosening or
+  ~
+                                                                    tension.
+   §
+   8                                                            (b)Width of fan belt
+  ~                                                                 is uneven.
+  .~-                                        (C)Fan pulley      (a)Installations of     Check pulleys.       Rectify them.
+   8                                            and fan             pulleys are
+   g
+  ·_p                                           motor               wrong.
+   ~
+   Q)                                           pulley.         (b) Parallel lines of
+  8'                                                                pulleys are
+  -.::t<
+                                                                    wrong.
+                             4.1.2           (A) Compressor     (a) Liquid hammer       Check compressor.    <)If internal
+                             Refrigerant                            due to adjusting                           compressor
+                             system.                               failure of                                  parts
+                                                                    expansion valve.                           malfunction,
+                                                                                                               replace a whole
+                                                                                                               compressor.
+
+
+                                                                -37-

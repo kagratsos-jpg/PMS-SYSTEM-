@@ -1,0 +1,1051 @@
+===== Auxiliary Boiler ( Miura GK series ) n= 113
+ - Abnormal fire alarm (post-purge) | Operation check of safety system | Every 3 months (quarterly)
+ - Air register | Inspect air register | Every 3 months (quarterly)
+ - Boiler heating surface/sludge | Chemical cleaning (descale) | Condition-based: when scale over 1 mm thick is observed, or other trigger conditions met
+ - Boiler inside (drums/water tubes) | Inspect inside via inspection holes | When vessel is docked; timely (at time of total blow-down, etc.)
+ - Boiler water | Sample boiler water | Every day
+ - Boiler water | Blow through surface and bottom | Every day
+ - Boiler water | Measure pH | Once a day
+ - Boiler water | Measure chloride ion concentration | Once every 3 or 4 days
+ - Boiler water | Measure silica concentration | Once every 3 or 4 days
+ - Boiler water | Pour BOILER MATE (IS-301MR) and Z-LIFE (IE-11M), then blow down if needed | When pH is below 11.2 or above 12.2
+ - Boiler water | Blow down boiler | When electricity conduction rate exceeds 400 mS/m
+ - Boiler water | Blow down boiler | When chloride ion concentration exceeds 100 mg/L
+ - Boiler water | Pour BOILER MATE (IS-301MR) and NEUTRAL Z (IR-122N) | When iron concentration exceeds 3.0 mg/L
+ - Boiler water | Pour BOILER MATE (IS-301MR) / blow down | When silica concentration is below 50 mg/L (corrosion risk) or above 400 mg/L (scale/carry-over risk)
+ - Boiler water | Blow down boiler (remove scale flakes) | Daily (when using SCALE DESTROYER SE-M descaling agent)
+ - Boiler water (bottom blow) | Bottom blow-down | Everyday (carry out when using scale destroyer SE-M)
+ - Boiler water (salinity valve sample) | Sample and analyze boiler water before blow-down | At least once every 3 or 4 days (conditions permitting)
+ - Boiler water (surface blow) | Surface blow-down | 1 to 4 times a day
+ - Boiler water (surface blow) | Surface blow-down | Everyday
+ - Boiler water (total blow) | Total blow-down | Timely
+ - Burner body (baffle plate, rectifier grid, etc) | Inspect and clean burner nozzle/body | Every week
+ - Burner nozzle body and quick-coupling O-ring | Inspect for fuel oil leakage | Every year
+ - Cascade tank | Drain cascade tank | Every 3 months
+ - Cascade tank (inside) | Clean cascade tank inside | When vessel is docked
+ - Chimney (inside) | Inspect inside of chimney | When vessel is docked
+ - Combustion chamber / furnace | Inspect and clean (soot removal) | When vessel is docked
+ - Combustion control damper coupling | Inspect coupling set screw for looseness/rattles | Every month
+ - Combustion control damper timing switch | Check on/off operation of timing switch | Every month (monthly basis)
+ - Condensate | Pour BOILER MATE (IS-301MR) and NEUTRAL Z (IR-122N), or reduce dosage | When pH is below 7 or above 9
+ - Condensate | Check for sea water leaks/carry-over; blow down | When chloride ion concentration is 10 mg/L or more
+ - Condensate (drain water) | Measure pH | Once a week
+ - Condensate (drain water) | Measure chloride ion concentration | Once every 3 or 4 days
+ - Electrode holder | Check continuity and insulation | Every three months
+ - Electrode holder | Replace electrode holder | Once every 2 years (periodically)
+ - Exhaust gas high temperature thermostat | Operation check of safety system | Every 3 months (quarterly)
+ - Exhaust gas high temperature thermostat | Operation test of exhaust gas thermostat | Every 3 months (quarterly)
+ - Fan | Inspect fan | Every month
+ - Fan abnormal stop alarm | Operation check of safety system | Every 3 months (quarterly)
+ - Fan bearing | Replace bearing | Once every two years
+ - Fan motor | Insulation resistance test | Every month (also after long-term shutdown and when necessary)
+ - Fan suction | Clean suction of dust | When vessel is in dock
+ - Feed water | Measure pH | Once a week
+ - Feed water | Measure hardness | Once a week
+ - Feed water | Measure chloride ion concentration | Once a week
+ - Feed water | Pour BOILER MATE (IS-301MR) or reduce dosage | When pH is below 7 or above 9
+ - Feed water | Check water softener | When hardness exceeds 1.0 mg/L CaCO3
+ - Feed water | Check condensate/makeup water systems for sea water leaks; blow down | When chloride ion concentration exceeds 50 mg/L
+ - Feed water check valve | Inspect feed water check valve | Every year
+ - Feed water pump | Check for leaks, abnormal noise, and pressure gauge | Every day
+ - Feed water strainer | Inspect and clean for dirt | Every 3 months
+ - Flame detector (FS-901) | Check voltage between terminals | Every year (yearly basis)
+ - Flame eye | Inspect and clean protection glass | Every month (monthly basis)
+ - Flame-out alarm | Operation check of safety system | Every 3 months (quarterly)
+ - Fuel flexible tube and O-ring (burner quick coupling) | Replace flexible tube and O-ring | Once every 1 to 2 years
+ - Fuel oil heater (electrical type) | Open and clean heater | Every year (yearly basis)
+ - Fuel oil heater safety valve | Check operation of safety valve | Every year (yearly basis)
+ - Fuel oil pressure switch | Conduct operation test | About once every 3 months
+ - Fuel oil pump | Inspect and adjust discharge pressure | Every month
+ - Fuel oil pump (GD type, main burner) | Check cover and oil seals for leaks | Every day
+ - Fuel oil pump (GFH type) strainer | Clean strainer in cover | Every month (monthly basis)
+ - Fuel oil pump (GFH type, main burner) | Check cover and oil seals for leaks | Every day
+ - Fuel oil pump (GFS type) strainer | Clean strainer in cover | Every month (monthly basis)
+ - Fuel oil pump (GFS type, pilot burner) | Check cover and oil seals for leaks | Every day
+ - Fuel oil pump coupling | Inspect and adjust coupling | Every 3 months (quarterly)
+ - Fuel oil solenoid valve unit | Visually check flow meter and inspect for oil leaks | Every 3 months (quarterly)
+ - Fuel oil thermostat (high/low temperature alarm) | Operation test of alarm | Once every three months
+ - Fuel pressure regulating valve | Inspect and adjust pressure | Every month
+ - Fuel service tank | Drain fuel service tank | Every day
+ - Fuel service tank (inside) | Inspect and clean inside | When vessel is docked
+ - Fully open-fully close damper coupling | Inspect coupling set screw for looseness/rattles | Every month (monthly basis)
+ - Funnel (exhaust stack) | Check funnel | Every day
+ - High oil temperature alarm | Operation check of safety system | Every 3 months (quarterly)
+ - High pressure air soot blower | Operate soot blower | Every day
+ - Ignition failure alarm | Operation check of safety system | Every 3 months (quarterly)
+ - Ignition rod | Inspect for cracks and adjust | Every week
+ - Inside of boiler | Inspect inside of boiler | Every year
+ - Low low water level alarm | Operation check of safety system | Every 3 months (quarterly)
+ - Low oil pressure alarm | Operation check of safety system | Every 3 months (quarterly)
+ - Low oil temperature alarm | Operation check of safety system | Every 3 months (quarterly)
+ - Low water level alarm | Operation check of safety system | Every 3 months (quarterly)
+ - Makeup water (raw water) | Measure pH | Every time water is loaded to raw water tank
+ - Makeup water (raw water) | Measure hardness | Every day
+ - Makeup water (raw water) | Measure acid consumption (pH 4.8) | Once a week
+ - Makeup water (raw water) | Measure chloride ion concentration | Every time water is loaded to raw water tank
+ - Motor, ball bearings | Inspect motor and ball bearings | Every 3 months
+ - Nozzle pipe | Check for fuel oil leaks | Every 3 months (quarterly)
+ - Nozzle tip | Inspect nozzle tip | Every week
+ - Nozzle tip | Replace nozzle tip | Once every 3 to 12 months
+ - Power-off alarm | Operation check of safety system | Every 3 months (quarterly)
+ - Raw water (makeup water supply) | Measure hardness of raw water | Every supply time of water to tank
+ - Sequencer (CJ2M) battery | Replace battery | Every 5 years (at 25°C ambient; replace sooner if ERR/ALM LED flashes)
+ - Soft water | Check water softener | When hardness exceeds 1.0 mg/L CaCO3
+ - Soft water | Pour NEUTRAL Z (IR-122N) | When acid consumption (pH 4.8) exceeds 40 mg/L CaCO3
+ - Soft water | Check water softener for sea water leaks | When chloride ion concentration exceeds 100 mg/L
+ - Steam pressure switch (high pressure alarm) | Decrease setting and check operation | Once every three months
+ - Steam pressure switch (low pressure alarm) | Increase setting and check operation | Once every three months
+ - Strainer for fuel (T-type auto cleaner) | Clean strainer element | Every day (at least once a day)
+ - Strainer for fuel (T-type auto cleaner) | Drain water and sludge from strainer | Every month
+ - Surroundings | Check surroundings for flammable materials | Every day
+ - Valves on boiler | Inspect valves on boiler | When vessel is docked
+ - Valves, glands, flanges | Retighten valves, glands, and flanges | Every day (only when signs of leaks are found)
+ - Ventilation (engine room/boiler space) | Check ventilation | Every day
+ - Water level detecting rods | Clean rods and holder | At least once every three months
+ - Water level gauge | Blow water level gauge | Every day
+ - Water level gauge | Blow water level gauge (procedure) | Every day
+ - Water level gauge cylinder | Blow down cylinder | Everyday
+ - Water level gauge glass | Replace gauge glass | Once a year
+ - Water softener | Hardness check of water softener | Every day
+ - Water softener | Hardness check of water softener | Everyday
+ - Water tubes (main engine exhaust gas side) | Remove soot (vacuum/compressed air, or water cleaning) | Periodically, when in port (soot not removable by soot blower while at sea)
+ - Wind box | Inspect wind box | Every week
+ - Wiring | Visual inspection of wiring | Every 3 months
+ - Y-type strainer (#120, fuel oil heater outlet) | Check for clogging | Every year (yearly basis)
+
+===== Ballast Water Treatment System (Electrolysis Type / BWMS) ( ERMA FIRST FIT ) n= 55
+ - All Component Connections | Check for leakages | Every six (6) months
+ - Buffer Solution | Replace Buffer Solution | Once a year
+ - Dosing Pump | Inspection (leaks/screws) | Daily
+ - Dosing Pump | Cleaning | Weekly
+ - Dosing Pump | Inspection & repair (dosing head screws) | Every 6 months
+ - Electrical Components | Check and tighten bolts | Every six (6) months
+ - Electrolytic Cell | Daily inspection/maintenance | Daily
+ - Electrolytic Cell | Connection inspection | Once a month
+ - Electrolytic Cell | Replace electrolytic cell | After five thousand (5000) operating hours (ballasting)
+ - Electrolytic Cell (EX) | Inspection and cleaning of cells | Annually
+ - Electrolytic Cell (non-EX) | Inspection and cleaning of cells | Annually
+ - External Strainer | Check for debris and clean | Once a month
+ - Filter Basket | Check condition for corrosion | At least once per year
+ - Filter Basket [RF14-10 to FR14-35] | Inspection & cleaning | Annually
+ - Filter Basket [RF14-40 to FR14-60] | Inspection & cleaning | Annually
+ - Filter Bolts | Inspection/lubrication | Every 30 months (2.5 years)
+ - Filter Complete Screen | Inspection/cleaning/replacement | Every 30 months (2.5 years)
+ - Filter Components (hoses/sealings/pressure transmitter/position switch) | Inspection and replacement | Once a year
+ - Filter DPS (Differential Pressure Switch) System | Inspection | Every 30 months (2.5 years)
+ - Filter Drive Line | Inspection and lubrication | Every two months
+ - Filter Drive Unit (Motor+Gear) | Inspection | Every 30 months (2.5 years)
+ - Filter Gear Motor | Inspection | Daily
+ - Filter Limit Switches | Inspection | Every 30 months (2.5 years)
+ - Filter Nozzles | Replace filter nozzles | Annual
+ - Filter Sacrificial Anode | Inspection for scaling/build-up | Monthly for first two months after commissioning, then quarterly or bi-annually
+ - Filter Scanner | Inspection/cleaning/replacement | Every 30 months (2.5 years)
+ - Filter Seals | External leaking inspection | Every two months
+ - Filter Seals | Inspection/cleaning/replacement | Every 30 months (2.5 years)
+ - Filter Unit | Filter preservation (water replacement / manual flush) | Once a week
+ - Filter Unit | Replace filter components (gaskets/o-rings/U seals) | Annual
+ - Filter Unit | Regular check and maintenance | Every six months
+ - Filter Unit | Inspection and maintenance (full overhaul) | Annually
+ - Filter Unit | Inspection | Once a month
+ - Flow Cell | Cleaning of flowcell | Once a year
+ - Flow Meter Sensor | Check (seal integrity/cable entries/grounding) | Annually
+ - Flow Meter Sensor | Inspection/cleaning of electrodes | As needed (condition-based)
+ - Flow Meter Transmitter | Inspection & replacement if needed | Every 30 months (2.5 years)
+ - Intake Foot Valve / Discharge Injection Valve | Replace or clean | Annually
+ - Neutralizing Agent (NAT Tank) | Check quantity | Weekly
+ - Reagent Pump Tubing | Replacement | Every 90 days (recommended)
+ - Salinity Measurement Sensor | Cleaning of window | Weekly
+ - Sample Pump Tubing | Replacement | As needed (condition-based: when overly stiff or soft)
+ - T-Strainer | Check for impurities and clean | Once a month
+ - TRO Buffer Reagent (general consumable) | Replace buffer reagent (lifetime limit) | 12 months
+ - TRO Chlorine Buffer Solution | Replace Total Chlorine Buffer Solution | Every 12 months
+ - TRO Glass Cuvette | Inspection and cleaning | Every three months (serviced with reagent replacement)
+ - TRO Indicator Reagent | Replacement of total indicator reagent | Every three months
+ - TRO Indicator Reagent | Replacement of total indicator reagent | Every three months
+ - TRO Indicator Reagent (general consumable) | Replace indicator reagent (lifetime limit) | 90 days
+ - TRO Monitor | Proper operation inspection / temperature check | Once a month
+ - TRO Monitor | Proper operation inspection | Once a month
+ - TRO Tubing | Inspection and cleaning | Every three months (serviced with reagent replacement)
+ - Thermoelectric Cooler | Proper operation inspection | Once a month
+ - Transformer/Rectifier | Inspection & replacement if needed | Once a month
+ - Transformer/Rectifier | Inspection & replacement if needed | Annually
+
+===== Centrifugal Pump ( Taiko Kikai C1T-200S (Centrifugal Type Lubricating Oil Pump, C1T/C2T series) ) n= 30
+ - Ball bearing | Check inner/outer races and ball surfaces for exfoliation; replace bearing if traces found | Every 4 years or 20000 hrs
+ - Casing ring | Check sliding surface contact/wear; measure inner diameter; replace per Table 4 | Every 4 years or 20000 hrs
+ - Casing ring | Check contact points/wear/corrosion; measure interior diameter; renew per Table 4 (sea water service) | Every 12 months or 8000h (sea water service)
+ - Casing ring | Check contact points/wear/corrosion; measure interior diameter; renew per Table 4 (clean water service) | Every 4 years or 20000h (clean water service)
+ - Gear coupling | Replace grease (JIS K2220 central lubrication grease Type 4 No.1 or equivalent, amount per Table 5); replace first time 1 month or 500 hrs after start-up | Every 12 months or 8000h
+ - Gland packing | Check condition of fitting and amount of leak; renew if leak is too much | Every 3 months
+ - Impeller | Check wear/corrosion of all parts; measure sliding faces vs casing rings; renew casing rings per Table 4 (sea water service) | Every 12 months or 8000h (sea water service)
+ - Impeller | Check wear/corrosion of all parts; measure sliding faces vs casing rings; renew casing rings per Table 4 (clean water service) | Every 4 years or 20000h (clean water service)
+ - Impeller / Casing ring | Check wear/sliding surface with casing ring; replace casing ring per Table 4 clearance limits | Every 4 years or 20000 hrs
+ - Mechanical seal | Check condition of mating faces | Every 12 months or 8000h
+ - Mechanical seal | Renew it | Every 4 years or 20000h
+ - O-ring | Check for surface flaws/deterioration; replace if deformed | Every year or 8000 hrs
+ - O-ring | Replace the ring with a new one | Every 4 years or 20000 hrs
+ - O-ring | Check surface damage/deterioration; renew if deformed | Every 12 months or 8000h
+ - O-ring | Renew it | Every 4 years or 20000h
+ - Oil seal | Check if leakage occurs | Every 3 months
+ - Oil seal | Replace the seal with a new one | Every year or 8000 hrs
+ - Plain bearing | Check sliding surfaces for contact/flaws; measure inner diameter against Table 3; replace if abnormal | Every year or 8000 hrs
+ - Pump (standby) | Turn standby/idle pump by hand so bearings are not fretted | Once a week (approx.)
+ - Pump (standby) | Switch over to standby pump and run it | Approximately once every two weeks
+ - Pump (standby) | Turn standby/idle pump by hand so bearing fretting is avoided | Once a week (approx.)
+ - Pump (standby) | Changeover operation between duty and standby pumps | Approximately once every two weeks
+ - Roller bearing | Replace lubricant (Turbine oil ISO VG46 or Roller bearing grease Type 1 No.2; replace greased bearings with new items); replace first time 3 months after start-up | Every 6 months
+ - Shaft | Check sliding surfaces for contact conditions/flaws; check shaft for bend | Every 4 years or 20000 hrs
+ - Shaft | Check contact points/injury facing packing and bearing; measure outside diameter, renew if defaced about 2mm | Every 12 months or 8000h
+ - Shaft | Check points of contact, damage and bend in sliding face | Every 4 years or 20000h
+ - Shaft coupling bolts & rubber rings | Check wear condition; replace with new ones if abnormal | Every year or 8000 hrs
+ - Shaft coupling bolts and rubber ring | Check condition of wear; renew if abnormal points are found | Every 12 months or 8000h
+ - Sleeve (shaft seal, P/No.118) | Check sliding surfaces/measure inner diameter per Table 3; replace if leakage due to friction in oil seal sliding part occurs | Every year or 8000 hrs
+ - Submerged line bearing | Check sliding surfaces for contact/injury; measure inside diameter against clearance table | Every 12 months or 8000h
+
+===== Control Air Dryer ( Nihon Seiki (Hankison) NI(Grade)-06 to NI(Grade)-23 compressed air filters ) n= 19
+ - Auto drain mechanism | Replace drain mechanism | Annually (recommended)
+ - Automatic drain (float type) | Inspect bowl liquid level vs. drain float; replace automatic drain if malfunctioning | When decrease observed in drain rate
+ - Drain mechanism | Replace drain mechanism (to retain extended 3-year warranty with optional prefilter package) | Yearly
+ - Filter automatic drain / liquid level indicator | Monitor liquid level indicator; shut down dryer if automatic drain malfunctions | Ongoing/continuous monitoring
+ - Filter bowl and automatic drain | Wash filter bowl and automatic drain with warm soapy water to remove accumulated oil | At each filter element replacement (every six months)
+ - Filter differential pressure indicator and drain | Inspect filter differential pressure indicator(s) and drain(s) | Regular schedule, preferably at least weekly
+ - Filter element | Replace element (to retain extended 3-year warranty with optional prefilter package) | Six month intervals
+ - Filter element | Replace filter element | Annually, or when pressure drop indicator changes to red, whichever occurs first
+ - Filter element | Replace element for maximum filtration efficiency | When pressure drop reaches 10 psi (0.069 MPa) / indicator in red area, or annually, whichever occurs first
+ - Filter element (Grades CN/TN/AN/UN) | Check pressure drop across filter; replace element/sleeve when pressure differential exceeds limit | When pressure differential exceeds 10 psi (0.069 MPa) / indicator in red area
+ - Filter element(s) | Replace filter element on regular schedule | Every six months (preferably)
+ - Filter element(s) | Replace filter element - only routine maintenance required | Every six months
+ - Filter element(s) | Change filter element | At least every six months
+ - Grade HN filter element (activated carbon) | Check for oily smell at manual valve to detect element/seal issues | Periodically (operational check)
+ - Grade HN filter element (activated carbon) | Replace element when adsorption capacity exhausted | Approx. 1000 hours at rated capacity, or when odor detected downstream
+ - Internal automatic drain | Manually drain internal auto drain to verify drain function | Daily
+ - Liquid level sight glass | Check liquid level is below top of sight glass | Periodically (during operational checks)
+ - Manual drain / automatic drain | Check that manual drains are drained or that automatic drains are functioning | Periodically
+ - Prefilter / coalescing filter element | Replace filter element | When differential pressure indicator enters red area
+
+===== Diesel Generator Engine (Yanmar Marine Auxiliary Engine) ( Yanmar, Model 6EY18L/6EY18AL ) n= 143
+ - Accumulator (Option, HFO spec) | Change of accumulator | 5 yr. or 16000-20000 hrs
+ - Air Cooler (intercooler) core and boost air duct/tank | Clean air-side (finned plate) with steam/cleaning fluid, flush tubes, check inner coating of boost air duct/tank and repair if peeled, check drain holes for clogging; replace gaskets/O-rings with new ones on reassembly | At air-cooler disassembly/overhaul (no fixed hour interval stated)
+ - Alarm Switch | Actuation test | 6 mo. or 2000-2500 hrs
+ - Boost Air Cooler | Disassembly, check, cleaning & hydraulic test | 1 yr. or 4000-5000 hrs
+ - Camshaft | Check of cam & roller bearing | 1 yr. or 4000-5000 hrs
+ - Camshaft | Drawing-out of camshaft & bearing check & measurement | 5 yr. or 16000-20000 hrs
+ - Camshaft (Fuel Pump Tappet) | Disassembly & check of fuel pump tappet | 2-3 yr. or 8000-10000 hrs
+ - Camshaft bearing bush | Measure camshaft bearing/bush clearance; replace bearing bush as needed | Condition-based (at camshaft servicing)
+ - Connecting Rod | Check of connecting rod bolt tightening angle | 2-3 yr. or 8000-10000 hrs
+ - Connecting Rod (Crank-pin Metal) | Check & measurement of crank-pin metal | 2-3 yr. or 8000-10000 hrs
+ - Connecting Rod (Piston Pin Metal) | Check & measurement of piston pin metal | 2-3 yr. or 8000-10000 hrs
+ - Connecting Rod Bolts | Change of connecting rod bolts | 20000 hrs
+ - Connecting rod bolts | Replace connecting rod bolts regardless of visible condition to prevent fatigue failure | Every about 20,000 hours (fixed replacement interval)
+ - Control Position Select Switch | Carry out performance test | Once a year
+ - Cooling Water (Fresh Water) | Change (depended on results of property analysis) | 1 yr. or 4000-5000 hrs
+ - Cooling Water (Fresh Water) Pump - Ball Bearings | Replace the ball bearing | Every 8,000 to 10,000 hours (even if appearance is good)
+ - Cooling Water Pump | Check on leak from mechanical seal | Daily
+ - Cooling Water Pump | Disassembly, check & measurement | 1 yr. or 4000-5000 hrs
+ - Cooling Water Pump | Replacement of mechanical seal | 1 yr. or 4000-5000 hrs
+ - Cooling Water System | Change cooling fresh water (total volume) | Annually
+ - Cooling Water Thermostatic Valve | Disassembly, check & cleaning | 6 mo. or 2000-2500 hrs
+ - Crankshaft | Measurement of crank pin outer dia. & journal | 2-3 yr. or 8000-10000 hrs
+ - Crankshaft | Measurement & adjustment of deflection | 6 mo. or 2000-2500 hrs
+ - Crankshaft deflection | Measure crankshaft deflection; correct by redistributing installation shims/shaft centers if deflection exceeds allowed amount | Condition-based (numeric allowable deflection value in separate table)
+ - Cylinder Head | Check & adjustment of the valve head clearance | 3 mo. or 1000-1500 hrs
+ - Cylinder Head | Check of valve spring | 2-3 yr. or 8000-10000 hrs
+ - Cylinder Head | Disassembly, check & cleaning | 2-3 yr. or 8000-10000 hrs
+ - Cylinder Head (Exhaust Valve Seat Mated Part) | Conduct hydraulic test | At least once every 2 years
+ - Cylinder Head (Intake/Exhaust Valve Seat) | Grinding of suc./exh. valve seat | 2-3 yr. or 8000-10000 hrs
+ - Cylinder Head (Water Chamber) | Scale cleaning & hydraulic test of water chamber | 2-3 yr. or 8000-10000 hrs
+ - Cylinder Head Bolts | Check of cyl. head bolt tightening force (initial) | 6 mo. or 2000-2500 hrs (initial check only)
+ - Cylinder Head Bolts | Check of cyl. head bolt tightening force | 2-3 yr. or 8000-10000 hrs
+ - Cylinder Head Water Jacket | Clean water jacket part with descaling agent | At least once every 2 years
+ - Cylinder Liner | Inner dia. checking, cleaning & measurement | 2-3 yr. or 8000-10000 hrs
+ - Cylinder Liner (Water Jacket) | Drawing-out, check & cleaning of water jacket part | 5 yr. or 16000-20000 hrs
+ - Each Pipe System | Check on leakage | Daily
+ - Each Pressure Gauge | Check on defective indication | Daily
+ - Each Thermometer | Check on defective indication | Daily
+ - Electromagnetic Stop Valve | Perform periodic inspection | Once or twice a year
+ - Engine (general appearance) | Check on the looseness of bolts & nuts | Daily
+ - Engine (overall running performance) | Check and record running performance parameters (Pmax, exhaust gas temps, cooling water temps, lube oil temps, boost air temps, pressures) | Once a day (while load is stable)
+ - Engine Tachometer | Calibration of indication | 1 yr. or 4000-5000 hrs
+ - F.O. Control & Stop Air Piston | Replacement of O-ring | 2-3 yr. or 8000-10000 hrs
+ - Fresh Water Cooler | Disassembly, check, cleaning & hydraulic test | 1 yr. or 4000-5000 hrs
+ - Fuel Feed Pump | Disassembly & Check | 1 yr. or 4000-5000 hrs
+ - Fuel Feed Pump | Replacement of oil seal | 1 yr. or 4000-5000 hrs
+ - Fuel Injection Pump | Check on rack scale position | Monthly (or 300-500 hrs)
+ - Fuel Injection Pump | Check on pinion lubricating volume (HFO spec only) | Monthly (or 300-500 hrs)
+ - Fuel Injection Pump | Check of injection timing | 6 mo. or 2000-2500 hrs
+ - Fuel Injection Pump | Check of injection timing (1st time) | 1st time: 300-500 hrs
+ - Fuel Injection Pump | Check of deflector & replacement | 6 mo. or 2000-2500 hrs
+ - Fuel Injection Pump | Disassembly, cleaning & check | 1 yr. or 4000-5000 hrs
+ - Fuel Injection Pump - Rack / Fuel Injection Volume | Adjust the rack for the corresponding fuel injection pump | Condition-based: when exhaust temperature difference between cylinders exceeds 40°C with a recently serviced fuel injector
+ - Fuel Injection Timing Adjusting Bolt | Check on looseness of lock nuts | Monthly (or 300-500 hrs)
+ - Fuel Injector | Drawing-out check & adjustment | 1500-2000 hrs
+ - Fuel Injector | Drawing-out check & adjustment (1st time) | 1st time: 500-800 hrs
+ - Fuel Injector | Determine proper servicing frequency based on changes of exhaust temperature and exhaust color (overhaul fuel injector & adjust injection pressure accordingly) | Condition-based; no fixed interval specified - frequency depends on fuel used and service load
+ - Fuel Injector - Valve Stop Spacer | Replace the valve stop spacer with a new one | Condition-based: when stepped wear "A" exceeds 0.15 mm
+ - Fuel Injector Nozzle | Hold spare parts of nozzle / plan nozzle replacement | Average service life about 2500 hours
+ - Fuel Oil / Lubricating Oil | Property analysis of lube oil in use | Every 500 hrs
+ - Fuel Oil Feed Pump - Ball Bearings | Replace the ball bearings | Every 8,000 to 10,000 hours (even if appearance is free from abnormality)
+ - Fuel Oil Feed Pump - Bend Washer | Replace the bend washer with a new one | Every time the fuel oil feed pump is disassembled
+ - Fuel Oil Filter | Draining | Daily
+ - Fuel Oil Filter | Back-washing (blow off) | Weekly
+ - Fuel Oil Filter | Overhaul cleaning | Monthly (or 300-500 hrs)
+ - Fuel Oil Float Switch (spare, in long-term storage) | Perform a visual inspection of the stored spare float switch | About every six months
+ - Fuel Oil Pressure Regulating Valve - Seal Washers | Replace every seal washer with a new one | At reassembly (condition-based: whenever the fuel oil pressure regulating valve is reassembled/disassembled)
+ - Fuel Oil Seal Pot (H.F.O. specification) | Periodically loosen the plug, and check that the fuel oil does not overflow | About every 2 months
+ - Fuel Oil Seal Pot (H.F.O. specification) | Exchange the ethylene glycol in the seal pot | About every year
+ - Governor | Governor oil volume check | Daily
+ - Governor | Checking & lubrication of linkage system | Monthly (or 300-500 hrs)
+ - Governor | Change of hydraulic fluid (initial) | 3 mo. or 1000-1500 hrs (initial check)
+ - Governor | Change of hydraulic fluid | 6 mo. or 2000-2500 hrs
+ - Governor | Disassembly & check | 2-3 yr. or 8000-10000 hrs
+ - Governor (NZ type) | Check oil level at the oil gauge | Daily (once a day)
+ - Governor (NZ type) mounting bolts/linkage | Check for looseness of bolts/nuts and linkage abnormality | Daily (once a day)
+ - Governor Driving Gear | Disassembly & check of tooth bearing & bearing | 2-3 yr. or 8000-10000 hrs
+ - Governor drive unit ball bearings | Replace ball bearings | 8,000 to 10,000 hours
+ - Governor gear shaft/bearing/lever assembly (items No.4,7,8,12,16,21,26,43,42 per Fig.5-1) | Replace governor gear shaft and major components | Every 5 years or 20,000 hours
+ - Governor hydraulic oil | Change hydraulic oil (first change) | First change: 1,000 hours or 3 months
+ - Governor hydraulic oil | Change hydraulic oil (subsequent changes) | 3,000 hours or every 6 months
+ - Governor packing/seal/pin set (packings, O-rings, wire, spring pin, cotter pins, oil seal - items No.5,6,42-6,51,52,53,55,22,49,50,3,34,35,36 per Fig.5-1) | Replace governor packings/O-rings/seals/pins | Every disassembly, 2 to 3 years, or every 10,000 hours
+ - Governor/lubricating-oil pressure regulating valve spring | Check valve/valve seat for damage, smooth movement, and spring elasticity; replace spring if it has not kept enough elasticity to regulate oil pressure | Condition-based (spring free height spec = 120 mm)
+ - Idle Gear | Disassembly of idle gear & check & measurement of bearing | 5 yr. or 16000-20000 hrs
+ - Idle Gear | Check of idle gear mounted shaft tightening torque | 5 yr. or 16000-20000 hrs
+ - Idle Gear A/B bearing and mounting shaft | Check for seizure/uneven wear, measure dimensions; replace bearing or shaft if clearance exceeds allowable value | Condition-based (at timing gear overhaul; numeric limit not printed on this page)
+ - Intake/Exhaust Swing Arm | Disassembly, check & measurement of swing arm | 2-3 yr. or 8000-10000 hrs
+ - Intake/Exhaust Swing Arm and roller | Check roller rotation/flaws, shaking of tappet seat; measure swing arm shaft and bearing; replace if wear limit exceeded | Condition-based (at swing-arm servicing; numeric wear limit not printed on this page)
+ - Intake/Exhaust Valve Stem Seal | Replacement of stem seal (Suc./Exh. Valve) | 2-3 yr. or 8000-10000 hrs
+ - Lubricating Oil | Change (depended on results of property analysis) | 3 mo. or 1000-1500 hrs
+ - Lubricating Oil | Change entire volume of lube oil with new oil (if analysis/spot-test criteria unavailable) | About 1500 running hrs
+ - Lubricating Oil Back-flushing Filter | Check Pressure Difference Contact Indicator; clean filter element when red segment exceeds approx. 50% | Daily (condition-based: red indicator segment >approx. 50%)
+ - Lubricating Oil Back-flushing Filter | Check rotation of the Flushing Canal (confirm shaft turning via inspection glass) | Daily
+ - Lubricating Oil Back-flushing Filter | Check filter and connections for leaks | Daily
+ - Lubricating Oil By-pass Filter (FM200-21 Type - Centrifugal) | Disassemble and clean centrifugal filter; sludge inside rotor must not be thicker than 35 mm | Regular intervals (condition-based, 35 mm sludge limit; initial interval per "Table of routine maintenance inspections," subsequent intervals adjusted per observed sludge buildup)
+ - Lubricating Oil By-pass Filter (FM200DS Type - Centrifugal) | Clean/overhaul centrifugal by-pass filter; sludge deposit thickness inside rotor must not exceed approx. 35 mm | Regular intervals (condition-based on sludge buildup; normally combined with other scheduled maintenance)
+ - Lubricating Oil By-pass Filter (FM200DS Type) - Centrifuge Assembly | Replace or service Centrifuge Assembly | At Engine Overhaul
+ - Lubricating Oil By-pass Filter (FM200DS Type) - Rotor Assembly/Paper Insert/O-Rings/Bearings | Maintenance Action at Every Oil Drain Interval: clean rotor assembly/replace paper insert; inspect centrifuge body & rotor body O-rings and replace if damaged; check isolation valve O-ring for leaks and replace if necessary; inspect rotor bearings for wear and replace if necessary; inspect centrifuge assembly and installation | Every Oil Drain Interval
+ - Lubricating Oil Bypass Filter (Option) | Overhaul cleaning | Weekly
+ - Lubricating Oil Cooler | Disassembly, check, cleaning & hydraulic test | 2-3 yr. or 8000-10000 hrs
+ - Lubricating Oil Filter | Check of filter candle | 5 yr. or 16000-20000 hrs (every 4 yr., MDO spec)
+ - Lubricating Oil Filter | Replacement of filter candle | every 6 yr. (MDO spec)
+ - Lubricating Oil Filter | Check of rotation (worm gear, turbine, flushing arm) | 1 yr. or 4000-5000 hrs
+ - Lubricating Oil Filter | Check of filter candle | 5 yr. or 16000-20000 hrs (every 2 yr., HFO spec)
+ - Lubricating Oil Filter | Replacement of filter candle | every 4 yr. (HFO spec)
+ - Lubricating Oil Pressure Regulating Valve | Disassembly, check & cleaning | 2-3 yr. or 8000-10000 hrs
+ - Lubricating Oil Pump | Disassembly, check & measurement | 2-3 yr. or 8000-10000 hrs
+ - Lubricating Oil Pump | Disassembly & check of pres. reg. valve & safety valve | 2-3 yr. or 8000-10000 hrs
+ - Lubricating Oil Pump & Cold Water Pump Driving Intermediate Gear | Check of tooth bearing & backlash | 2-3 yr. or 8000-10000 hrs
+ - Lubricating Oil Pump & Cold Water Pump Driving Intermediate Gear | Disassembly, check & measurement of bearing | 2-3 yr. or 8000-10000 hrs
+ - Lubricating Oil Pump & Cold Water Pump Driving Intermediate Gear | Check of gear mounted shaft tightening torque | 2-3 yr. or 8000-10000 hrs
+ - Lubricating Oil Tank (Common Bed) | Oil volume check | Daily
+ - Lubricating Oil Thermostatic Valve | Disassembly, check & cleaning | 1 yr. or 4000-5000 hrs
+ - Lubricating oil automatic thermostat element | Check/adjust lubrication oil temperature at engine inlet if it drifts outside normal range; inspect thermostat piston/element and replace element if lift measurement is out of spec | Normal operating range 50-65°C at engine inlet; check/adjust whenever temperature exceeds this range (also performed at scheduled lube-oil-system inspection)
+ - Main Bearing | Disassembly, metal checking & measurement | 2-3 yr. or 8000-10000 hrs
+ - Main Bearing | Check on tightening force of main bearing clamping bolts | 2-3 yr. or 8000-10000 hrs
+ - Main Bearing | Check on tightening torque of side bolt | 2-3 yr. or 8000-10000 hrs
+ - Main bearing metal / crankshaft clearance | Measure clearance between crankshaft and main bearing metal; replace metal (as a pair) if clearance exceeds maximum allowable value due to wear | Condition-based (numeric limit given in separate clearance/wear-limit table, not on this page)
+ - Main bearing thrust metals | Check for wear/burnout; replace both upper and lower thrust metals as a pair if clearance exceeds maximum allowable value | Condition-based (numeric limit in separate wear-limit table)
+ - Nozzle Sleeve | Disassemble nozzle sleeve, check for corrosion in water chamber side and clean | Once every 4 years
+ - Piston | Drawing-out, cleaning, checking & measurement of piston | 2-3 yr. or 8000-10000 hrs
+ - Piston / piston rings | Perform initial overhaul/check per Chapter 00-07 schedule, then decide subsequent check schedule based on blow-by increase and lube-oil-consumption increase; overhaul, clean piston and replace rings when oil consumption reaches 2x initial value | Condition-based: lubricating oil consumption has become twice the initial value (initial overhaul timing per Chapter 00-07, outside this page range)
+ - Piston Pin | Check & measurement of piston pin | 2-3 yr. or 8000-10000 hrs
+ - Piston Rings | Check & measurement of piston rings | 2-3 yr. or 8000-10000 hrs
+ - Piston-pin metal (connecting rod small end) | Measure inner diameter of piston-pin metal; replace if measurement exceeds usage limit value | Condition-based (usage limit value given in Chapter 00-09 Clearance & Wear Limits table, not printed on this page)
+ - Pneumatic controller (O-ring and diaphragm) | Replace controller O-ring and diaphragm | Biennially or every 10,000 hours
+ - Pressure Gauge Seal Pot (HFO spec) | Check on filling of ethylene glycol | 3 mo. or 1000-1500 hrs
+ - Pressure Gauge Seal Pot (HFO spec) | Change of ethylene glycol | 1 yr. or 4000-5000 hrs
+ - Sea Water Cooling Parts | Check of anticorrosive zinc & replacement | 3 mo. or 1000-1500 hrs
+ - Start/Stop Lever Interlock Switch | Conduct performance test | Once every three months
+ - Starting Air Motor | Disassemble and clean the air filter | 3 mo. or 1000-1500 hrs
+ - Starting Air Motor - Air Pipes | Check that no air leaks from the air pipe and joint | Monthly (or 300-500 hrs)
+ - Starting Air Motor - Electric Wiring | Check that electrical wiring is fastened firmly | Monthly (or 300-500 hrs)
+ - Starting Air Tank | Pressure check | Daily
+ - Starting Air Tank | Draining | Weekly
+ - Starting Time Fuel Control Air Piston & Stopping Air Piston | Conduct a performance test on both air pistons | Once every three months
+ - Starting air filter (air inlet) | Clean the air filter | Once every three months
+ - Timing Gear | Check of tooth bearing & backlash | 2-3 yr. or 8000-10000 hrs
+ - Timing Gears (idle gear A/B, cam gear, crank gear) | Check backlash of gears and tooth-surface contact; replace gear or bearing if measurement exceeds allowable value | Periodic / at timing-gear disassembly (numeric limit not printed on this page)
+ - Turbocharger | Pre-filter washing | Weekly
+ - Turbocharger | Blower washing | Weekly
+ - Turbocharger | Disassembly & cleaning | 2-3 yr. or 8000-10000 hrs
+ - Turning Switch | Conduct performance test | Once every three months
+
+===== Diesel Generator Engine (Yanmar Marine Auxiliary Engine) - Turbocharger (MET/MHI) ( Yanmar, Model 6EY18L/6EY18AL ) n= 11
+ - Turbocharger air filter element | Replace element if separated or defective; replace perforated plate if damaged; replace air filter if broken | Condition-based (at inspection)
+ - Turbocharger blower | Wash the turbocharger blower periodically; overhaul and clean turbocharger if boost pressure is not restored after washing | Periodic, timed by fouling/boost-pressure drop (no fixed hour figure stated)
+ - Turbocharger compressor impeller | Dye-check inspection of impeller back side and blade surfaces; replace impeller if defects detected | Condition-based (at turbocharger overhaul inspection)
+ - Turbocharger compressor side | Compressor-side water washing when contamination impairs performance | Condition-based: when severe compressor-side contamination makes it difficult to maintain performance until the next scheduled overhaul
+ - Turbocharger compressor/turbine (solid cleaning medium / water washing) | Perform compressor/turbine cleaning with walnut-shell solid cleaning medium during operation | Initially at least once every 100 hours; interval subsequently adjusted up/down per performance readings
+ - Turbocharger journal bearings and knock pin | Measure journal bearing clearance; replace bearings if clearance exceeds allowable value or knock pin worn/damaged | Condition-based: clearance greater than allowable value, or knock pin width worn by 2 mm or more, or pin damaged
+ - Turbocharger lubricating oil filter | Periodically inspect and clean the lubricating oil filter | Periodic (interval not numerically specified on this page)
+ - Turbocharger lubricating oil supply filter (30µ mesh automatic back-flush type) | Overhaul/renewal of filter element per operating hours | Initial: <8,000 hours (following launch); On and after second: <8,000-12,000 hours
+ - Turbocharger lubricating oil supply filter (50µ mesh) | Overhaul/renewal of filter element per operating hours | Initial: <5,000 hours (following launch); On and after second: <8,000 hours
+ - Turbocharger radial turbine blades | Replace turbine blade if wear at blade root (exhaust gas inlet) exceeds limit | Condition-based: wear at the blade root at the exhaust gas inlet is more than half of the standard value
+ - Turbocharger thrust bearings | Replace thrust bearings when tapered:flat part ratio reaches limit | Condition-based: tapered:flat ratio reaches 2:1 (compressor side) or 1:1 (turbine side), or is anticipated to reach that ratio before the next inspection
+
+===== Emergency Air Compressor ( Matsubara Iron Works Ltd., Model MG78A ) n= 23
+ - Air passage | Check and cleaning | 400 hr (6 months), Note: actual period varies with carbon deposition
+ - Appearance (bolts, nuts, body) | Check looseness of bolts and nuts; check for oil leak | Every day
+ - Connecting rod - crank pin metal | Check of crank pin metal | 1000 hr (1 year)
+ - Connecting rod - crank pin metal bolt | Check of crank pin metal bolt | 1000 hr (1 year)
+ - Connecting rod - piston pin metal | Check of piston pin metal | 1000 hr (1 year)
+ - Crankcase (lubricant) | Check quantity of oil | Every day
+ - Crankcase (lubricant) | Change of lubricants | 200 hr (3 months)
+ - Crankshaft | Check for wear | 2000 hr (2 years)
+ - Entire machine | Pre-check: parts secured, oil amount proper, no piping abnormalities | Before each start
+ - Exterior surfaces | Wipe off water, oil, dirt, etc. on the machine | At each stopping
+ - HP safety valve | Check of discharge pressure and cleaning | 200 hr (3 months), Note: actual period varies with carbon deposition
+ - HP safety valve | Check valve functions (lifts) at required pressure | At least once (specific frequency not stated)
+ - LP/HP Valves | Removal, check and cleaning of valves | 200 hr (3 months), Note: actual period varies with carbon deposition - determine proper check period after checking carbon deposition
+ - LP/HP Valves | Replacement of valves | 1000 hr (1 year)
+ - Lubricating oil (crankcase) | Check oil consumption | 4 to 5 running hours after running-in
+ - Lubricating oil (crankcase) | Check oil consumption | Each starting
+ - Main bearing | Check of main bearing | 2000 hr (2 years)
+ - Non-return valve | Check, cleaning and replacement of valve seat | 200 hr (3 months), Note: actual period varies with carbon deposition
+ - Piston | Removal and cleaning of piston | 1000 hr (1 year)
+ - Piston / piston ring | Check and replacement of piston ring | 2000 hr (2 years)
+ - Piston pin | Check of piston pin | 1000 hr (1 year)
+ - Pulley / interior | Manual rotation check for interior abnormalities | Before each start
+ - Various pipes | Check for leakage | Every day
+
+===== Emergency Generator Engine ( DEUTZ F6L912 Air Cooled Diesel Engine ) n= 16
+ - Belt Drives | Check/retension V-belts (fan, alternator, compressor) | Every 500 OH (check), retension/replace as necessary; retighten new belts after approx. 15 min running
+ - Belt Drives | Check belt-rip warning system | Every 500 OH (per maintenance schedule)
+ - Combustion Air System | Clean/service combustion air filter (oil bath / dry type) | Per service indicator or service switch; guide values 125-2000 OH depending on application
+ - Combustion Air System | Replace dry-type air cleaner safety cartridge | After five cleaner services, or after two years at the latest
+ - Cooling System | Clean/inspect cooling system and fins | Every 2000 OH (recommended for ships/enclosed electrical units; guide value, case-by-case)
+ - Engine Mounts | Retighten engine mounts | Every 1000 OH (retighten if necessary)
+ - Flame Glow/Preheat System | Check function of flame glowing/preheat system | Every 1000 OH (change if necessary per schedule)
+ - Fuel System | Replace fuel filter cartridge | Every 500 op. hrs
+ - Fuel System | Clean fuel precleaner/strainer | Every 250 op. hrs (per maintenance schedule)
+ - General | Commissioning / first-run maintenance (break-in) | Once after 50-150 operating hours (new or reconditioned engines)
+ - General | Preserve engine during extended idle/lay-up | As needed, protects engine for up to 6 months
+ - Governor/Valve Train | Check and adjust valve clearance | Every 500-1000 OH (check at 500, adjust at 1000 per schedule)
+ - Lubricating Oil System | Check engine oil level | Daily (50-150 OH once; thereafter daily)
+ - Lubricating Oil System | Change engine oil | 500 op. hrs (normal duty, naturally aspirated); 250 op. hrs (high oil use/turbocharged); at least once a year if fewer hours run
+ - Lubricating Oil System | Replace lube oil filter cartridge | Every 500 op. hrs (change); checked at 250 hrs
+ - Lubricating Oil System | Change partial-flow oil filter insert | Every 1000 op. hrs (per maintenance schedule)
+
+===== Engine Room Crane ( Sekigahara MAA-2t (2 ton) ) n= 95
+ - Brake | Check brake works effectively | Before each operation
+ - Brake | Periodically check brake gap G | Periodic (no fixed period stated)
+ - Brake lining | Replace brake lining when thickness reaches limit | When thickness/gap reaches limit (condition-based)
+ - Cable - Messenger wire | Check messenger wire for slack and change of shape | Every 6 months
+ - Cable - Turn buckle | Check turn buckle for slack and change of shape | Every 6 months
+ - Cable for switch box | Check cable outer cover for damage | Every 6 months
+ - Cable for switch box | Replace cable for switch box | Every 7 years
+ - Cable hanger (for travelling) | Check cable hanger for change of shape and damage | Every 6 months
+ - Cable hanger (for travelling) | Replace cable hanger (for travelling) | Every 3 years
+ - Cable hanger (for traversing) | Check cable hanger for change of shape and damage | Every 6 months
+ - Cable hanger (for traversing) | Replace cable hanger (for traversing) | Every 3 years
+ - Clamp device | Check clamp device for wear | Every 6 months
+ - Crane - general | No-load running check before operation | Before each operation
+ - Electric device - Fuse | Check fuse element for cut off | Every 6 months
+ - Electric device - Fuse | Replace fuse | Every 3 years
+ - Electric device - Magnetic contactor | Check magnetic contactor for vibrating sound and contact welding | Every 6 months
+ - Electric device - Magnetic contactor | Replace magnetic contactor | Every 5 years
+ - Electric device - Pilot lamp | Check pilot lamp for filament snap | Every 6 months
+ - Electric device - Pilot lamp | Replace pilot lamp | Every 3 years
+ - Electric device - Rectifier | Check rectifier for damage | Every 6 months
+ - Electric device - Rectifier | Replace rectifier | Every 7 years
+ - Electric device - Thermal relay | Check thermal relay for damage | Every 6 months
+ - Electric device - Thermal relay | Replace thermal relay | Every 7 years
+ - Electric device - Transformer | Check transformer for damage by visual and megger | Every 6 months
+ - Electric device - Transformer | Replace transformer | Every 7 years
+ - Electrical parts (hoist) | Yearly overhaul and insulation test of electrical parts | Annual (yearly)
+ - Electromagnetic brake | Periodically adjust brake stroke | Periodic (no fixed period stated)
+ - Fastened parts (bolts/nuts) | Monthly inspection of fastened parts for slackness | Monthly
+ - Gear box | Monthly oil check and supply - gear box | Monthly
+ - Girder & saddle joint parts | Check joint parts for change of shape or crack | Every 3 years
+ - Hoist - general | Daily check-up of hoist before operation | Daily
+ - Hoist - load test | Annual load test from no load to rated load | Annual (yearly)
+ - Hoisting device - Brake lining | Check brake lining wear and exfoliation | Every 2 months
+ - Hoisting device - Brake lining | Replace brake lining | Every 5 years
+ - Hoisting device - Brake main part | Check brake can stop and hold load | Before use
+ - Hoisting device - Brake main part | Replace brake main part | Every 7 years
+ - Hoisting device - Drum | Check drum groove wear by visual and measurement | Every 6 months
+ - Hoisting device - Each screw | Check screws for looseness corrosion and crack | Every 6 months
+ - Hoisting device - Reducer | Check reducer operating condition | Every 6 months
+ - Hoisting gear box | Check gear oil level and top up | As needed / at inspection
+ - Hook | Monthly inspection of hook for crack or deformation | Monthly
+ - Hook block | Apply EP grease | As needed / at inspection
+ - Hook sheave shaft | Monthly oil/grease check and supply - hook sheave shaft | Monthly
+ - Limit switch | Check each limit switch actuates positively for hoisting/lowering/travelling/traversing | Before each operation
+ - Limit switch | Monthly inspection of limit switch fastening and operation | Monthly
+ - Limit switch (for hoisting and lowering) | Check limit switch operating condition | Before use
+ - Limit switch (for hoisting and lowering) | Replace limit switch (hoisting/lowering) | Every 7 years
+ - Limit switch (for travelling) | Check limit switch operating condition | Before use
+ - Limit switch (for travelling) | Replace limit switch (travelling) | Every 7 years
+ - Limit switch (for traversing) | Check limit switch operating condition | Before use
+ - Limit switch (for traversing) | Replace limit switch (traversing) | Every 7 years
+ - Load block - Hook | Check hook wear at wire hooked part | Before use
+ - Load block - Sheave | Check sheave groove wear | Every 2 months
+ - Load block - Thrust bearing | Check thrust bearing for heat and vibration | Every 2 months
+ - Load block - Thrust bearing | Replace thrust bearing | Every 7 years
+ - Magnet brake | Monthly inspection of magnet brake clearance | Monthly
+ - Magnet, bearing and other moving parts | Monthly lubrication of magnet/bearing/moving parts | Monthly
+ - Mechanical parts (hoist) | Yearly overhaul and grease/lubricant change | Annual (yearly)
+ - Push button switch box | Check switch box for corrosion and loose screws | Every 6 months
+ - Push button switch box | Replace switch box complete | Every 7 years
+ - Reducer / gearmotor | Daily inspection of electric current | Daily
+ - Reducer / gearmotor | Daily inspection of noise and vibration | Daily
+ - Reducer / gearmotor | Daily inspection of surface temperature | Daily
+ - Reducer / gearmotor | Daily check of oil or grease leakage | Daily
+ - Reducer / gearmotor | Daily check of foundation bolts | Daily
+ - Running part grease cup | Monthly application of soft grease to running part grease cup | Monthly
+ - Sling wires | Monthly check of sling wires | Monthly
+ - Travelling device - Brake lining | Check brake lining wear and exfoliation | Every 6 months
+ - Travelling device - Brake main part | Check brake can stop and hold load | Before use
+ - Travelling device - Coupling | Check coupling for change of shape or crack | Every 6 months
+ - Travelling device - Each screw | Check screws for looseness corrosion and crack | Every 6 months
+ - Travelling device - Pillow unit | Check pillow unit for change of shape or crack | Every 6 months
+ - Travelling device - Rack & Pinion | Check rack and pinion tooth wear | Every 3 years
+ - Travelling device - Reducer (for travelling) | Check reducer operating condition | Every 6 months
+ - Travelling device - Wheel | Check wheel diameter wear by measurement | Every 3 years
+ - Traversing device (manual chain drive) | Periodical operation check of each operation | Monthly
+ - Traversing device - Brake lining | Check brake lining wear and exfoliation | Every 6 months
+ - Traversing device - Brake main part | Check brake can stop and hold load | Before use
+ - Traversing device - Chain wheel for manual operation | Check chain wheel looseness | Every 2 months
+ - Traversing device - Chain wheel for manual operation | Replace chain wheel for manual operation | Every 7 years
+ - Traversing device - Each screw | Check screws for looseness corrosion and crack | Every 6 months
+ - Traversing device - Rack & Pinion | Check rack and pinion tooth wear | Every 6 months
+ - Traversing device - Reducer (electric driven) | Check reducer operating condition | Every 6 months
+ - Traversing device - Reducer (manual operation) | Check reducer operating condition | Every 6 months
+ - Traversing device - Wheel | Check wheel diameter wear by measurement | Every 6 months
+ - Trolley wheel | Monthly check for strange weariness on trolley wheel | Monthly
+ - Trolley wheel shaft | Monthly application of graphite grease to trolley wheel shaft | Monthly
+ - V-ring, waterproofing seal, seal washer | Replace V-ring and rubber seal | Every 3 years
+ - Wire rope | Check wire rope for wear corrosion or tear of twist | Before each operation
+ - Wire rope | Monthly inspection of wire rope damage/defacement/corrosion | Monthly
+ - Wire rope | Monthly application of wire rope oil / gear compound grease | Monthly
+ - Wire rope | Check wire rope wear/breakage/diameter reduction | Before use
+ - Wire rope | Replace wire rope | Recommended regular replacement (interval not specified - flagged as regular replacement item)
+ - Wire rope and open gear | Apply gear compound grease | As needed / at inspection
+ - Wiring, current collector, switches | Monthly inspection of wiring and switches | Monthly
+
+===== Flow Meter & Mist Separator ( Eiwa Corporation / Akatuki Seiki Ltd. (Electronic Oil Flowmeter) ) n= 8
+ - Flow meter (complete unit / measuring unit) | Inspect flow meter for accuracy, wear and leakage | Daily
+ - Indicator lithium battery | Replace battery | Approx. 3 years (+ approx. 0.5 year further operation using spare/backup battery capacity)
+ - Indicator lithium battery | Replace battery | As soon as possible once "BATT" low-battery indication appears on display (operable ~0.5 year further on spare battery after alarm)
+ - Manual drain cock / drain outlet | Discharge drain | As needed, before drain level reaches mid-level of sight glass
+ - Mist separator / air line filter element | Replace element | Every 2 years
+ - Mist separator / air line filter element | Replace element | When pressure drop reaches 0.1 MPa
+ - Strainer (upstream of flowmeter) | Clean strainer | Frequently, at the beginning of oil supply
+ - Strainer (upstream of flowmeter) | Clean strainer | Periodically (keep differential pressure caused by clogging below 0.15MPa / 1.5kgf/cm2)
+
+===== Fresh Water Generator ( Miura WM-15DK (15 t/day) ) n= 22
+ - Condenser | Hydraulic (water pressure) test | As needed following inspection or suspected leak
+ - Condenser Cooling Pipes | Clean/inspect cooling pipes for dirt and leaks | As required (when evaporating temperature runs high)
+ - Corrosion (Sacrificial Zinc) Bar | Inspect and replace sacrificial zinc corrosion bar | Inspect every 2 months; replace when worn
+ - Demister (Separator) | Remove and clean demister | As required (when distillate salt content is excessive / demister is choked)
+ - Distillate (Fresh) Water Pump | Prime casing before start after idle period | Before each start, if pump has been standing empty
+ - Distillate (Fresh) Water Pump | Mechanical seal and consumable parts replacement | As required, when parts become defective
+ - Distillate (Fresh) Water Pump | Overhaul pump / replace mouth ring | As required, when pump output deteriorates
+ - Ejector Check Valve and Piping | Inspect/overhaul ejector check valve | As required (when ejector malfunction is suspected)
+ - Ejector Pump | Mechanical seal and consumable parts replacement | As required, when parts become defective
+ - Ejector Pump (Sea Water Supply) | Pre-start rotation check and running inspection | Each start-up / during operation
+ - Evaporator | Hydraulic (water pressure) test | As needed following inspection or suspected leak
+ - Evaporator / Condenser | Vacuum/leakage test | After inspection, or whenever vacuum is difficult to maintain
+ - Evaporator Heating Pipes (Shell & Tube) | Scale removal / chemical descaling | Nominally twice a year (varies with operating conditions and sea water characteristics); or when scale over 1 mm is observed through the sight window
+ - Evaporator Shell / Separator Shell Interior Coating | Repair interior epoxy coating | As needed, when coating damage is found during inspection
+ - Freshwater Flow Meter | Check flow meter accuracy | Periodically
+ - Salinity Meter | Insulation test of detector cells | At least once a year, or more often if necessary
+ - Salinity Meter | Function (zero) test | Periodic, as part of regular maintenance checks
+ - Salinity Meter / Detector Electrodes | Clean detector electrodes | More than once a month
+ - Separator / Distiller / Condenser (general) | General interior inspection | About twice a year
+ - Solenoid Valve / Y-type Strainer | Clean Y-type strainer | Every 3 months
+ - Steam Injector (optional steam heating system) | Pre-use checks and adjustment | Before each use (at anchorage, when main engine heat source is off)
+ - Water Ejector (Nozzle/Diffuser) | Inspect nozzle and diffuser for cavitation/wear | As required
+
+===== Gear Pump ( Taiko Kikai (Inside Bearing Gear Pump, NHG/NHGH/HHB/HHC/HG/VG series) ) n= 17
+ - Ball bearing | Check inner/outer races and balls for exfoliation; replace with new ones if found | Every 4 years or 20000 hrs
+ - Bearing metal | Check sliding surfaces for contact/flaw; measure inside diameter per Table 2 | Every 12 months or 8000 hrs
+ - Coupling | Check the alignment between pump and motor | Every 3 months
+ - Foundation bolts | Check for loosening of foundation bolts | Every 12 months or 8000 hrs
+ - Gear | Check tooth surfaces, outside diameter, side face and connection with shaft; measure width per Table 2 | Every 4 years or 20000 hrs
+ - Gland packing | Check proper fitting and amount of leakage; replace if leakage is too much | Every 3 months
+ - Mechanical seal | Check conditions of mating faces | Every 12 months or 8000 hrs
+ - Mechanical seal | Replace with new ones | Every 4 years or 20000 hrs
+ - O-ring | Check surface flaw/condition of deterioration; replace if deformed | Every 12 months or 8000 hrs
+ - O-ring | Replace with new ones | Every 4 years or 20000 hrs
+ - Oil seal | Check amount of leakage | Every 3 months
+ - Oil seal | Replace with new ones | Every 12 months or 8000 hrs
+ - Oiler (oil quenching device) | Replace the oil in the oiler | Every 5 to 6 months
+ - Pump (standby/idle) | Rotate pump by hand or motor | Once a week or so
+ - Safety valve | Throttle discharge valve and confirm safety valve operates when discharge pressure has risen | Every 12 months or 8000 hrs
+ - Shaft | Check conditions of contact/flaw in sliding faces and bend of shaft; measure outside diameter per Table 2 | Every 4 years or 20000 hrs
+ - Shaft coupling bolts and rubber ring | Check condition of wear; renew if abnormal points found | Every 12 months or 8000 hrs
+
+===== Generator Engine F.O. 2nd Strainer ( Kanagawa Kiki ) n= 19
+ - Air vent plug (cock) | Open air plug and discharge accumulated air | When excess air accumulation found during inspection (condition-based)
+ - Changeover valve (changeover cock) | Adjust changeover cock (tighten/loosen taking-off bolts or taking-off handle for sticky handle or oil leak) | When handle found sticky or oil leak found around changeover cock (condition-based; checked during blow-off and disassembly cleaning)
+ - Gland (cock setting cover) | Tighten gland (cock setting cover) firmly | When liquid leakage found at gland (condition-based)
+ - Packing (case/body/cover grooves) | Confirm packing seating during disassembly and assembly | At each disassembly and assembly (condition-based check)
+ - Packing (case/element guide part/cock gland part) | Exchange/renew packing | When oil leak or packing defect detected, or during disassembly cleaning (condition-based)
+ - Pressure gauges (inlet/outlet) | Adjust or renew gauges found defective | When found defective during inspection (condition-based)
+ - Strainer (differential pressure across element) | Continue normal operation / confirm differential pressure within limit | Differential pressure across strainer less than 0.04 MPa (fuel oil)
+ - Strainer (differential pressure gauges) | Confirm differential pressure across strainer at start-up | At each start-up (immediately after starting operation)
+ - Strainer assembly (valves/handle/gauges) | Periodical patrol inspection of open/close status of each valve (incl. air plug), normal position of handle, inlet/outlet/differential pressures, liquid temperature near inlet, and oil leakage | During operation (periodical patrol)
+ - Strainer element | Blow-off operation (backwashing) of element | When differential pressure across strainer becomes higher than normal operation (condition-based)
+ - Strainer element | Perform blow-off (backwashing) cleaning before differential pressure reaches threshold | Fuel oil (F.O.) strainer: 0.04 MPa (recommended trigger)
+ - Strainer element (notch wire element) | Overhaul element for inspection and cleaning (disassembly cleaning) | When element becomes clogged (condition-based)
+ - Strainer element (notch wire element) | Overhaul element for inspection and cleaning (disassembly cleaning) | Once every three months
+ - Strainer element (notch wire element) | Check and clean element (disassembly inspection/cleaning) | When blow-off becomes ineffective (blow-off interval shortens)
+ - Strainer element (notch wire element) | Check and clean element (disassembly inspection/cleaning) | Once every three months
+ - Strainer element (notch wire element) | Inspect notch wire surface condition and replace with spare or repair if abnormal | At each element cleaning (condition-based on finding abnormal condition)
+ - Strainer element (notch wire) | Rewind the notch wire (repair defective part with solder as temporary measure) | When notch wire found damaged or broken during inspection/cleaning (condition-based)
+ - Strainer element (spare, removed from service) | Clean, apply rust-preventive oil, wrap and store spare/removed element | Immediately upon replacement (condition-based)
+ - Strainer element and case | Disassembly and cleaning to inspect elements and clean adhered sludge | Every three months
+
+===== Hand Pump Unit (L.O. Sump Tank) ( Nakakita (sub-component: OVAL/Valve Position Indicator NPI45) ) n= 2
+ - Seals, including O-rings (valve position indicator) | Replace seals/O-rings with new ones | Each time a periodic disassembly and inspection is performed (i.e. coincident with the ~3-year inspection)
+ - Valve Position Indicator (butterfly valve open/shut indicator) | Disassemble and inspect the valve position indicator | Once every three years or so
+
+===== Intermediate Shaft Bearing ( Wartsila FL-Series Type-B (Forced Lube System) ) n= 3
+ - Bearing / Lubricating oil pipe line | Feed lube oil into bearing through pipe line before shaft turning | At first shaft turning after bearing installation or after shaft stopping for a long period
+ - Lubricating oil | Exchange lubricating oil if contaminated | Every year
+ - Lubricating oil | Exchange lubricating oil if contaminated | Every 3000 hours
+
+===== Jet Filter (fuel oil, FO/HFO/MGO service) ( Fuji Filter, Jet Filter FJSA/FJMA/FJVA/FJLA/FJXA type ) n= 24
+ - Automatic ball valve (drain discharge), orifice, pump drain and drain line | Check working condition, clogging of drain orifice and clogging of piping (touch piping to confirm heat during cleaning) | Daily or occasionally
+ - Automatic ball valve (drain discharge), orifice, pump drain and drain line | Check the volume of discharged drain | Every 6 months
+ - Automatic ball valve (drain discharge), orifice, pump drain and drain line | Overhaul according to working condition | Every 2 years or at dock for periodical survey
+ - Control box | Check diff. press. cleaning lamp (PL3) activation, cleaning frequency counter and cleaning interval setting on programmable relay | Daily or occasionally
+ - Differential pressure switch | Check working condition at set value | Every 1 month (not to exceed 30 days)
+ - Differential pressure switch | Inspect differential pressure switch | Every 2 years or at dock for periodical survey
+ - Electric actuator (valve actuator fitted to filter system valve, e.g. drain/by-pass valve) | Inspect actuator alignment, wiring insulation/connections, screw tightness, electrical device cleanliness, conduit connections/dryness, condensation, heater power, enclosure O-ring seals, declutch mechanism, visual check during open/close cycle, and ID labels | Every 6 months (more frequent if conditions are severe)
+ - Filter element, dynamic seals | Check especially dynamic seals as regular maintenance | Annually (after approx. 1 year of normal operation)
+ - Filter element/screen | Check fluctuation of differential pressure (inlet/outlet pressure gauge) | Daily or occasionally
+ - Filter element/screen | Inspection of filter element | Every 2 years or at 1st dock (periodical survey)
+ - Filter element/screen | Renewal of filter element if necessary | Every 2 years or at 2nd dock (periodical survey)
+ - Filter housing/tank | Inspect inside of filter tank | Every 2 years or at dock for periodical survey
+ - Geared motor (filter element drive) | Check operation noise and oil leakage | Daily or occasionally
+ - Geared motor (filter element drive) | Check RPM | Every 6 months
+ - Geared motor (filter element drive) | Overhaul/renewal according to working condition ("ditto" as high press. pump/manifold block) | Every 2 years or at dock for periodical survey
+ - High pressure pump / manifold block | Check spray pressure, running noise, oil leakage and cavitation | Daily or occasionally
+ - High pressure pump / manifold block | Renewal of seals; disassemble and assemble unit according to working condition | Every 2 years or at dock for periodical survey
+ - Solenoid (directional control) valve | Check daily for solenoid burnout/overheat, unusual heat generation, correct spool changeover operation and oil leak to outside | Daily
+ - Solenoid valve / spray nozzle | Check fluctuation of high pressure, operation noise and working condition of changeovers | Daily or occasionally
+ - Solenoid valve / spray nozzle | Measure and adjust the spray period of each solenoid valve | Every 6 months
+ - Solenoid valve / spray nozzle | Renewal of seals (if parts are in good working order, no other special maintenance required) | Every 2 years or at dock for periodical survey
+ - Suction strainer | Check clogging of strainer | Daily or occasionally
+ - Suction strainer | Clean the strainer and set it again | After flushing operation is completed / after the maiden voyage
+ - Suction strainer | Inspection and cleaning of suction strainer | Every 2 years or at dock for periodical survey
+
+===== Jet Filter (fuel oil, FO/HFO/MGO service, upstream of high-pressure fuel pump/purifier) ( Fuji Filter, Jet Filter FJSA/FJMA/FJVA/FJLA/FJXA type ) n= 1
+ - Filter housing/tank | Air ventilation from air vent valve | Daily or occasionally
+
+===== Main Air Compressor ( Tanabe H-63/64/264/73/74/273/274/373/374 ) n= 39
+ - Air receiver tank drain valve | Frequently discharge accumulated drain | Frequently
+ - Air receiver tank, drain separators (each stage) | Discharge drain | From time to time
+ - Air receiver tank, separator, filter and piping | Periodic inspection and cleaning | Periodically
+ - Air valve as a whole (1st & 2nd stage) | Disassembling and cleaning | 3000 hours
+ - Air valve plate | Check wear amount or replace | 3000 hours
+ - Air valve spring | Check for extent of fatigue | 3000 hours
+ - Anchor bolt, anti-vibration rubber | Check for loosening, break and fatigue | 3000 hours
+ - Anchor bolt, anti-vibration rubber (whole assembly) | Overhaul | Once three years or 9000 hours
+ - Compressor (after extended idle period) | Operate per test run procedure after long stop | After stop for about three weeks
+ - Compressor as a whole | Overhaul | Once three years or 9000 hours
+ - Connecting rod bolt | Replace if reused beyond limit | Maximum 5 reuses (replace in the elongated case)
+ - Cooler plate | Wash off the water dirt | 3000 hours
+ - Cooling water pump | Check extent of wear of mechanical seal and drive gear; cleaning | 3000 hours
+ - Cooling water supply | Check cooling water is supplied via water checker | Before each start of operation
+ - Crank case lubricating oil | Drain and refill oil (break-in period) | Interval of 50 and 100 hours after initial start
+ - Crank case lubricating oil | Replace oil | 1000 hours
+ - Crank case lubricating oil (brand/type) | Use mineral oil only | Initial operation of 300 hours (and again for 300 hours after crank shaft or cylinder replacement)
+ - Crank case oil level | Check oil quantity | Daily
+ - Drain discharge intermittent timer (magnetic valve) | Adjust intermittent timer discharge duration | 5 to 10 seconds discharge at interval of 5 to 10 minutes (standard)
+ - Drain valves (each stage) | Check fully opened | Before each start of operation
+ - Gasket, O-ring | Replace | At each overhauling
+ - Inside of cylinder | Check extent of wear | 3000 hours
+ - Lubricator (1st stage cylinder lubricator) | Replace | 8000 hours
+ - Magnetic valve (unloader) | Check for function | 1000 hours
+ - Oil filter (cartridge) | Replace | 2000 hours
+ - Oil filter (cartridge) | Replace with a brand new cartridge | Every two filter service intervals (approx. 4000 hours)
+ - Oil level gauge | Check oil is filled up to level H | Before each start of operation
+ - Oil pump | Inspect / check extent of wear | 8000 hours
+ - Oil scraper ring | Check extent of wear or replace | 6000 hours
+ - Oil screen | Clean | 1000 hours
+ - Oil system piping | Check for leak | 250 hours
+ - Operation time log | Record the operation time | Every day
+ - Piston (outside diameter / ring groove) | Check outside diameter and extent of wear of ring groove | 6000 hours
+ - Piston ring | Check extent of wear or replace | 6000 hours
+ - Pressure gauge | Check and correct (calibrate) | More than every year
+ - Pressure switch | Check for function | 1000 hours
+ - Safety valve (1st and 2nd stage) | Check for function | Once every year
+ - Suction filter | Replace | 2000 hours
+ - Water jacket (cooler) | Wash off the water dirt | 3000 hours
+
+===== Main Engine (Mitsui MAN B&W S46MC-C) ( Mitsui MAN B&W, S46MC-C ) n= 142
+ - Air Cooler | Check condition of air cooler | 4000 running hours
+ - Air Cooler Element (Scavenge Air Cooler) | Check pressure/temperature drop across scavenge air cooler | Daily (day-to-day, during operation)
+ - Air Driven Hydraulic Oil Pump (NPU21-00A) | Change supply oil in hydraulic pump oil tank | Every 50 hours of use (or sooner if oil is polluted)
+ - Alpha Lubricator Accumulator | Replace accumulator | Every 5 years
+ - Alpha Lubricator Accumulator (filling type) | Check accumulator nitrogen pressure | Every 1 year
+ - Alpha Lubricator Control Unit (ALCU) | Check condition of ALCU | Every 5 years
+ - Alpha Lubricator Control Unit Angle Encoder | Replace angle encoder | Every 10 years
+ - Alpha Lubricator Control Unit UPS | Replace UPS (Un-interruptible Power Supply) | Every 3 years
+ - Alpha Lubricator Feedback Sensor | Replace feedback sensor | Every 5 years
+ - Alpha Lubricator Pump Station Filter | Clean filter (initial service) | 1 year (clean up filter after the first voyage or the service in 500-1500 hours)
+ - Alpha Lubricator Pump Station Filter | Check filter indicator and clean filter if indicator shows red | Every 3 years
+ - Alpha Lubricator Pump Station Filter | Replace filter | Every 5 years
+ - Alpha Lubricator Pump Station Motor Bearing | Check condition of motor bearing | Every 10 years
+ - Alpha Lubricator Pump Station Pump | Check condition of pump | Every 10 years
+ - Alpha Lubricator Pump Station Tank | Overhaul pump station tank | Every 5 years
+ - Alpha Lubricator Solenoid Valve | Replace solenoid valve | Every 5 years
+ - Alpha Lubricator Unit | Overhaul lubricator unit | Every 5 years
+ - Auxiliary Blower | Overhaul auxiliary blower | Condition-based (based on observations)
+ - Axial Vibration Damper | Check condition / overhaul axial vibration damper | Condition-based (based on observations)
+ - Axial Vibration Damper | Check effectiveness of axial vibration damper in service using mechanical measuring tool (shaft piece/pencil/paper method) at crankshaft fore end | Every 8,000 running hours, and immediately after overhauling the axial vibration damper
+ - Axial Vibration Damper | Monitor axial vibration damper peak-to-peak movement via proximeter probe and monitoring box; overhaul damper if permissible limit exceeded | Continuous/condition-based monitoring; overhaul triggered if peak-to-peak value exceeds permissible limit (1.23-3.25 mm depending on cylinder count); engine must not run continuously above alarm value (1.60-3.25 mm depending on cylinder count)
+ - Butterfly Valves | Check condition of butterfly valves | 8000 running hours
+ - Camshaft | Check condition of camshaft | 8000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Camshaft | Check camshaft TDC/lead-angle position using pin gauge at crankthrow No.1 and camshaft pin gauge | Max. permissible change in lead angle: 2 degrees (D-3)
+ - Camshaft | Inspect running surface of cams (full revolution) for scratches or flaking; polish light scratches with carborundum stone | Condition-based visual inspection performed together with camshaft/chain checking
+ - Camshaft Bearing | Visual inspection of bearing shells and camshaft housing for wiped-out metal / fragments | Condition-based; full dismantling only at Class surveys
+ - Camshaft Bearings | Check condition / overhaul camshaft bearings | Condition-based (based on observations)
+ - Camshaft Coupling, Fitted Bolts | Check condition of camshaft coupling fitted bolts | 8000 running hours
+ - Chain | Check condition of chain | 8000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Chain | Check chain wear by measuring the length of 10 chain links and comparing with original length; adjust chain tightener if necessary | Scrap chain when 10-link measurement reaches 769 mm (original length 762 mm + 1% stretch limit)
+ - Chain Tightener | Check / retighten chain tightener | 500, 1500 and 4000 running hours (for new/overhauled chain); routine check at 8000 running hours
+ - Chain Tightener | Retighten/adjust chain tightener bolt and nuts to correct clearance and tightening angle | Condition-based: performed when chain is found slack during chain checking (Procedure 906-1.1); set clearance to 0.1 mm and tightening angle to 480 degrees (8 hexagons)
+ - Chain Wheel / Chain | Check teeth of chain wheels for abnormal wear; take measurement if abnormal wear is found | Max. wear of teeth on chain wheel: 2.5 mm (D-1)
+ - Connecting Rod | Overhaul connecting rod | Condition-based (based on observations)
+ - Crankpin Bearing | Check condition / overhaul crankpin bearing | 12000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Crankpin Bearing | Measure bottom clearance between journal and bearing shell with feeler gauge; disassemble bearing for inspection if out of tolerance | Condition-based: disassemble if actual clearance deviates more than 0.1 mm from Adjustment Sheet value
+ - Crankpin Bearing | Evaluate crankpin bearing shell wear rate at inspection | 10,000 running hours (benchmark wear rate)
+ - Crankshaft Deflection | Check crankshaft deflection | 8000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Crankshaft Deflection / Main Bearings | Take crankshaft web deflection readings (dial gauge) with the ship afloat | Periodic (afloat, under comparable load/temperature conditions); adjacent main bearings must be checked for wear if deflection approaches tolerance limits
+ - Crosshead | Overhaul crosshead | Condition-based (based on observations)
+ - Crosshead Bearing | Check condition / overhaul crosshead bearing | 12000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Crosshead Bearing | Measure top clearance between journal and bearing shell with feeler gauge; disassemble bearing for inspection if out of tolerance | Condition-based: disassemble if actual clearance deviates more than 0.1 mm from Adjustment Sheet value
+ - Crosshead Bearing | Assess crosshead bearing shell wear against oil-wedge wear limit | Condition-based wear limit: shell is worn out at 50% reduction of oil wedge length (L)
+ - Cylinder Cover | Overhaul cylinder cover | 12000 running hours
+ - Cylinder Liner | Overhaul cylinder liner | Condition-based (based on observations)
+ - Cylinder Liner | Inspect cylinder liner through scavenge ports | 1000 running hours
+ - Cylinder Liner | Inspect cylinder liner through scavenge ports | 2000 running hours
+ - Cylinder Liner | Measure wear inside liner / overhaul | 12000 running hours
+ - Cylinder Liner | Renew cylinder liner | Condition-based: when wear exceeds 0.4-0.8% of the cylinder diameter (460 mm new)
+ - Cylinder Lubricator Accumulator (close type) | Replace accumulator | Every 5 years
+ - Cylinder Lubricator Accumulator (filling-up type) | Check inlet accumulator nitrogen pressure | 2000 running hours
+ - Cylinder Lubricator Accumulator (filling-up type) | Check outlet accumulator nitrogen pressure | 8000 running hours
+ - Epoxy Supporting Chocks | Check height of epoxy supporting chocks via measuring pins vs. bedplate | Same intervals as holding down bolt checks (500/1000/2000/4000/8000 hours, then every 8000 hours)
+ - Exhaust Valve (Nimonic) | Check new Nimonic exhaust valve | 6000 running hours
+ - Exhaust Valve (Nimonic) | Overhaul Nimonic exhaust valve | 12000 running hours (recurring, following initial 6000-hour check)
+ - Exhaust Valve (conventional) | Overhaul conventional exhaust valve | 6000 running hours
+ - Exhaust Valve Actuator | Overhaul exhaust valve actuator | 12000 running hours
+ - Exhaust Valve Actuator Oil Cylinder | Measure oil cylinder bore for wear/seizure; send for reconditioning if worn | Condition-based: oil cylinder inside diameter limit 65.7 mm (D-3)
+ - Exhaust Valve Actuator Piston Rings | Check piston ring thickness for wear; replace if worn to minimum | Condition-based: min. thickness 2.6 mm (D-4)
+ - Exhaust Valve Actuator Safety Valve | Adjust and check actuator safety valve | 12000 running hours
+ - Exhaust Valve Bottom Piece Seating | Measure seating gaps and grind valve housing seat if required | Condition-based: max. grinding of seat 2.3 mm (D-18); gap 1.0 mm (D-19)
+ - Exhaust Valve Cam | Check condition of exhaust valve cam | Condition-based (based on observations)
+ - Exhaust Valve Oil Cylinder | Measure oil cylinder bore diameter for wear/scoring | Condition-based: max bore diameter 65.7 mm (D-7)
+ - Exhaust Valve Piston Rings (oil cylinder) | Check piston ring thickness for wear; replace if worn to minimum | Condition-based: min. thickness 2.6 mm (D-8)
+ - Exhaust Valve Roller Guide | Check condition / overhaul exhaust valve roller guide | 12000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Exhaust Valve Roller Guide | Measure clearance in roller guide slide bearing | Condition-based: max. clearance roller/bushing/shaft pin 0.5 mm (D-2)
+ - Exhaust Valve Roller Guide | Overhaul/dismantle roller guide only when condition criteria are met | Condition-based (only if irregularities/damage/excess clearance/seizure marks found)
+ - Exhaust Valve Safety Valve (air cylinder) | Check/adjust opening pressure of exhaust valve safety valve | Condition-based, checked during overhaul
+ - Exhaust Valve Special Running | Perform exhaust valve special running check | Condition-based (based on observations)
+ - Exhaust Valve Spindle | Check burn-off and grind seating of valve spindle within limits | Condition-based: max. burn-off 8.0 mm (D-20); max. grinding 2.0 mm (D-21)
+ - Exhaust Valve Spindle Stem | Check spindle stem diameter for wear | Condition-based: min. diameter of spindle stem 54.8 mm (D-11)
+ - Fuel Nozzle (Conical Type) | Replace fuel nozzle | 10000 running hours
+ - Fuel Nozzle (Slide Type) | Replace fuel nozzle | 8000 running hours
+ - Fuel Oil High-Pressure Pipe | Overhaul (recondition pipe-end tapered seats) after each dismantling | Condition-based: whenever the high-pressure pipe is dismantled, preferably immediately after
+ - Fuel Oil High-Pressure Pipes | Overhaul fuel oil high-pressure pipes | Condition-based (based on observations)
+ - Fuel Pump | Overhaul fuel pump | Condition-based (based on observations)
+ - Fuel Pump Barrel Assembly | Overhaul fuel pump barrel assembly | Condition-based (based on observations)
+ - Fuel Pump Cam | Adjust fuel pump cam | Condition-based (based on observations)
+ - Fuel Pump Index / Mean Indicated Pressure | Check and adjust Mean Indicated Pressure (MIP) on fuel pump index arm | Condition-based: deviation limit 0.05 MPa (0.5 bar) from average of all cylinders
+ - Fuel Pump Lead | Adjust and check fuel pump lead | Condition-based (based on observations)
+ - Fuel Pump Lead (Pmax) | Check that individual cylinder Pmax does not deviate beyond tolerance; adjust shims if required | Condition-based: deviation limit 0.3 MPa (3 bar) from average of all cylinders
+ - Fuel Pump Puncture Valve | Check condition and overhaul fuel pump puncture valve | 8000 running hours
+ - Fuel Pump Roller Guide | Check condition and overhaul fuel pump roller guide | 8000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Fuel Pump Roller Guide | Dismantle and overhaul roller guide | Condition-based: when clearance exceeds Data sheet max. 0.5 mm (roller/bushing/shaft pin), or irregularities/damage/seizure marks observed
+ - Fuel Pump Shock Absorber | Check condition of fuel pump shock absorber | 8000 running hours
+ - Fuel Pump Suction Valve | Check condition and overhaul fuel pump suction valve | 8000 running hours
+ - Fuel Pump Top Cover | Overhaul fuel pump top cover | Condition-based (based on observations)
+ - Fuel Pump Top Cover (high-pressure pipe seatings) | Recondition/grind high-pressure pipe seatings in top cover within max. grinding diameter | Condition-based: max. grinding diameter of seat 18 mm (D-7)
+ - Fuel System Shock Absorber | Check functioning (air pulsation) and piston tightness (leakage oil) at regular intervals | Per maintenance programme (interval not numerically stated in this manual section)
+ - Fuel Valve (Conical Type) | Pressure test fuel valve | 4000 running hours
+ - Fuel Valve (Conical Type) | Check condition and overhaul fuel valve | 8000 running hours
+ - Fuel Valve (Slide Type) | Pressure test fuel valve | 4000 running hours
+ - Fuel Valve (Slide Type) | Check condition and overhaul fuel valve | 8000 running hours
+ - Fuel Valve Nozzle | Replace fuel nozzle | Condition-based: whenever spindle guide is overhauled (i.e. at 16000 running hours)
+ - Governor | Change governor oil | 4000 running hours
+ - High-Pressure Pipe | Overhaul exhaust valve high-pressure pipe | Condition-based (based on observations)
+ - Holding Down Bolts and End Chock Bolts | Check bolts for correct tightening (loosening-pressure test and retighten) | 1st check 500 hours; 2nd check 1000 hours; 3rd check 2000 hours; 4th check 4000 hours; 5th check 8000 hours; subsequently every 8000 hours
+ - Holding Down and End Chock Bolts (Epoxy) | Check condition of holding down and end chock bolts | 8000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Journal Bearing | Check condition / overhaul journal bearing | 12000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Lifting Gear for Roller Guide | Check condition and overhaul lifting gear for roller guide | Condition-based (based on observations)
+ - Main Bearing | Check condition / overhaul main bearing | 12000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Main Bearing | Measure main bearing top clearance between upper shell and journal with measuring tool | Condition-based: disassemble bearing for inspection if clearance deviates more than 0.10 mm from Adjustment Sheet value
+ - Non Return Valve (Conical Type) | Overhaul non-return valve | 8000 running hours
+ - Non Return Valve (Slide Type) | Overhaul non-return valve | 8000 running hours
+ - Non-Return Valve | Check condition / overhaul non-return valve | Condition-based (based on observations), plus check new/overhauled parts after 500-1500 hours
+ - Overspeed Device | Functional check of overspeed device | 12000 running hours
+ - Piston | Check condition of piston | 2000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Piston Complete | Overhaul piston complete | 24000 running hours
+ - Piston Crown / Piston Top | Check piston crown burn-away; renew piston top if burn-away exceeds permissible value | Condition-based: burn-away must not exceed maximum permissible value (Data: 14 mm standard piston top / 8 mm Inconel piston top)
+ - Piston Rings | Measure piston rings / overhaul | 12000 running hours
+ - Piston Rings (milled pressure relief groove) | Replace piston ring | Condition-based: when radial depth of the milled pressure relief groove has worn down to less than 1.3 mm
+ - Piston Rod Stuffing Box | Check condition and overhaul piston rod stuffing box | 12000 running hours
+ - Pressure Gauge | Check and adjust pressure gauge | 8000 running hours
+ - Pressurestats | Check and adjust pressurestats | 8000 running hours
+ - Reciprocating Parts | Overhaul reciprocating parts | Condition-based (based on observations)
+ - Relief Valve | Overhaul relief valve | Condition-based (based on observations)
+ - Safety Valve | Check condition of safety valve | 8000 running hours
+ - Side Chocks and Side Chock Liners | Check whether liners can be knocked further inward | First fully-loaded sailing after 1000 running hours
+ - Side Chocks and Side Chock Liners | Check fit of side chock liners with feeler gauge | Same time/interval as each holding-down-bolt loosening-pressure check (500/1000/2000/4000/8000 hours, then every 8000 hours)
+ - Speed-Setting System | Functional check of speed-setting system (engine with bridge control system) | 12000 running hours
+ - Spindle Guide (Conical Type) | Check condition of spindle guide (checked by authorized shop) | 10000 running hours
+ - Spindle Guide (Conical Type) | Replace spindle guide | 16000 running hours
+ - Spindle Guide (Fuel Valve) | Replace complete spindle guide | 16000 running hours
+ - Spindle Guide (Slide Type) | Check condition of spindle guide | 8000 running hours
+ - Spindle Guide (Slide Type) | Replace spindle guide | 16000 running hours
+ - Starting Air Distributor | Check condition of starting air distributor | 8000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Starting Air Valve | Check condition / overhaul starting air valve | 12000 running hours
+ - Stay Bolts | Check condition of stay bolts | 16000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Stay Bolts | Check for loose stay-bolt nuts and retighten in paired groups | First check completed in one operation; subsequent checks completed within a 500-hour period
+ - Thermometers | Check and adjust thermometers | 8000 running hours
+ - Thermostats | Check and adjust thermostats | 8000 running hours
+ - Thrust Bearing | Check condition of thrust bearing | 12000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Thrust Bearing | Measure thrust bearing pad wear using feeler gauge in wear groove; inspect for white metal below bearing | Condition-based: overhaul thrust bearing when 0.1 mm feeler gauge cannot enter the 1 mm wear groove (i.e. wear exceeds approx. 0.9 mm); in-service clearance must not exceed 2.0 mm
+ - Thrust Bearing / Slow-down-Shutdown Alarm System | Functional test of alarm system for thrust bearing and slow down/shut down system | 12000 running hours (plus check new/overhauled parts after 500-1500 hours)
+ - Top Bracing (Engine/Hull Connection) | Check tightening of top bracing friction assembly for relative movement | Once or twice a year (routine); immediately if abnormal hull/vibration symptoms observed
+ - Turbocharger Turbine | Overhaul turbocharger turbine | Condition-based (based on observations)
+ - Turbocharger Turbine | Dry-clean turbocharger turbine (blow granules/nut-shells or activated charcoal through turbine) | Every 24 to 50 hours of operation
+ - VIT System | Adjust VIT system | Condition-based (based on observations)
+ - Water Mist Catcher | Check condition of water mist catcher | Condition-based (based on observations)
+ - YASEC Grinding Machine (Exhaust Valve Seat Grinding Tool) | Perform trial operation of grinding machine before starting daily work | Daily, before starting work (1 minute minimum)
+ - YASEC Grinding Machine (Exhaust Valve Seat Grinding Tool) | Perform trial operation after grindstone replacement | Each time grindstone is replaced (3 minutes minimum)
+ - YASEC Grinding Machine - Wheel Spindle Slide Assembly | Periodical maintenance check/adjustment of grinding wheel spindle angle | First inspection at 5 years, then every 3 years thereafter
+
+===== Main Engine L.O. 2nd Strainer ( Kanagawa Kiki, KSE Strainer (K8E7SNH-S40LE-X, manual backwashing type) ) n= 15
+ - Backwashing drive mechanism (handle/ratchet) | Open backwashing liquid outlet valve and move the ratchet handle in both directions for 3 minutes then close the valve | At every periodical patrol
+ - Backwashing drive mechanism (handle/ratchet) | Perform backwashing operation (open outlet valve, move ratchet handle both ways 3 minutes, close valve) | When differential pressure across the strainer reaches 0.06 MPa
+ - Backwashing drive mechanism / driving handle | Move the handle in both ways and carry out backwashing operation (patrol check of driving mechanism) | At periodical patrol
+ - Differential pressure alarm / strainer differential pressure | Investigate cause and apply countermeasures per Table 1 (Causes and Countermeasures for Differential Pressure Increase) when alarm is released | When differential pressure across the strainer becomes higher than the alarming differential pressure (0.09 MPa standard)
+ - Element setting plate tightening screws (M-8/M-10/M-12) | Tighten element setting plate screws to standard torque (M-8: 8.8-9.8 Nm; M-10: 15.7-19.6 Nm; M-12: 24.5-34.3 Nm) upon reassembly | At each reassembly following element cleaning/overhaul
+ - Filter element (contaminated/removed element, storage) | Clean contaminated element, apply rust-preventive oil, wrap with polyethylene sheets and store in a place with less moisture | Upon element replacement
+ - Filter element (notch wire screen) | Confirm cleaned condition of element by examining before light (light caught through notch wire indicates good cleaning) | At each element cleaning
+ - Filter element (notch wire screen) | Inspect notch wire surface for abnormal condition (dents, loosened wires, extruding wires, corrosion) and replace with spare or repair if found abnormal | At each cleaning (recommended every six months)
+ - Filter element (strainer element/notch wire screen) | Overhaul for inspection and cleaning: discharge oil, disassemble element (remove packing between element and stand), immerse in petroleum detergent and air-blow clean notch wires | Once every six months (recommended)
+ - Filter element (strainer element/notch wire screen) | Clean element (immerse in petroleum detergent, air-blow notch wires) when clogged | When element becomes clogged (as needed; indicated by differential pressure increase)
+ - Major strainer bolts (M-6 through M-24, body/cover assembly) | Tighten major assembly screws/bolts to standard torque (M-6:6.4 Nm up to M-24:380 Nm per Table 3) when assembling strainer after overhaul | At each assembly following overhaul
+ - Pressure gauges / differential pressure indicator | Check pressures at strainer inlet and outlet and the differential pressure | At periodical patrol
+ - Sludge checker (wire net basket type element) | Inspect and clean the wire net basket type element; confirm no existence of foreign substance (metal piece, etc.) in sludge | Periodically
+ - Strainer inlet (liquid temperature) | Check liquid temperature near the strainer inlet | At periodical patrol
+ - Valves (inlet, outlet, backwashing liquid outlet, needle valves) | Check open and close condition of valves | At periodical patrol
+
+===== Oil Heater ( Kajiwara Iron Works, Pin Tube & Coil Tube Type Oil Heater ) n= 3
+ - Heater element (pin tube / coil tube bundle) | Remove heater element and inspect/clean heating surface | Condition-based: when a reduction in heater performance is confirmed and the steam system is confirmed to be working properly
+ - Main gasket / flange joints | Renew main gasket and tighten flanges symmetrically on reassembly | Each time the heater is rebuilt/reassembled (after element removal for cleaning or overhaul)
+ - Steam shut-off valve | Check steam valve fully closed and no leakage from steam shut-off valve | At each shutdown (after stopping steam supply, before stopping oil circulation)
+
+===== Oil Purifier (Centrifugal Separator) ( Mitsubishi Kakoki SELFJECTOR (Genius-Series SJ10G/GH-SJ150G/GH) ) n= 159
+ - Bearing block (2) | Inspect for: assembled dimension; repair or replace if defective | Every 12 months
+ - Bearing case (1), dimension | Inspect for: free length; repair or replace if defective | Every 12 months
+ - Bearing case (1), whole | Inspect for: damage, scoring, wear; repair or replace if defective | Every 12 months
+ - Bearing case (2), dimension | Inspect for: free length; repair or replace if defective | Every 12 months
+ - Bearing case (2), whole | Inspect for: damage, scoring, wear; repair or replace if defective | Every 12 months
+ - Bearing case (3), dimension | Inspect for: free length; repair or replace if defective | Every 12 months
+ - Bearing case (3), whole | Inspect for: damage, scoring, wear; repair or replace if defective | Every 12 months
+ - Bearing cover (1) | Inspect for: damage, contamination, corrosion; repair or replace if defective | Every 12 months
+ - Bearing housing (3) - bearing fitting portion | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Bearing housing (4) - bearing fitting portion | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Bearing section | Inspect bearing section for freedom from rust | Quarterly (during suspension/lay-up)
+ - Bowl | Bowl washing (internal water wash) - Lubricating oil service, Cross-head engine L.O. | 2 times/day
+ - Bowl | Bowl washing (internal water wash) - Lubricating oil service, Trunk piston engine L.O. | 4 times/day
+ - Bowl | Bowl washing (internal water wash) - Lubricating oil service, Cross-head engine L.O. | 2 times/day
+ - Bowl | Bowl washing (internal water wash) - Lubricating oil service, Trunk piston engine L.O. | 4 times/day
+ - Bowl | Introduce washing water into bowl and clean bowl before sludge discharge | Every 6 to 8 hours
+ - Bowl | Open, inspect inside, and clean bowl (first time) | 1 month after trial run
+ - Bowl | Open, inspect inside, and clean bowl (second and subsequent times) | Every 3 months (longest)
+ - Bowl (expendable parts generally) | Replace expendable parts of the bowl | In keeping with bowl opening intervals
+ - Bowl - Main seal ring | Replace main seal ring | 6 months
+ - Bowl - O ring and the like | Replace O rings | 6 months
+ - Bowl - Valve sheet | Replace valve sheet | 6 months
+ - Bowl / Sludge chute | Sludge discharge (total discharge) - A Heavy Oil (fuel oil service) | 12 times/day (interval 120 min)
+ - Bowl / Sludge chute | Sludge discharge (total discharge) - C Heavy Oil (380 mm2/s at 50C, fuel oil service) | 24 times/day (interval 60 min)
+ - Bowl / Sludge chute | Sludge discharge (total discharge) - Lubricating oil service, Cross-head engine L.O. | 12 times/day (interval 120 min)
+ - Bowl / Sludge chute | Sludge discharge (total discharge) - Lubricating oil service, Trunk piston engine L.O. | 24 times/day (interval 60 min)
+ - Bowl / Sludge chute | Sludge discharge (total/partial discharge) - A Heavy Oil (fuel oil service) | 12 times/day (interval 120 min)
+ - Bowl / Sludge chute | Sludge discharge (total/partial discharge) - C Heavy Oil (380 mm2/s at 50C, fuel oil service) | 24 times/day (interval 60 min)
+ - Bowl / Sludge chute | Sludge discharge (total/partial discharge) - Lubricating oil service, Cross-head engine L.O. | 12 times/day (interval 120 min)
+ - Bowl / Sludge chute | Sludge discharge (total/partial discharge) - Lubricating oil service, Trunk piston engine L.O. | 24 times/day (interval 60 min)
+ - Bowl / frame body parts | Check for damage from corrosion or erosion | Periodically (no fixed numeric interval stated)
+ - Bowl / vertical and horizontal shaft systems (complete unit) | Overhaul: disassemble all bowl, vertical and horizontal shaft parts; inspect, clean, and replace expendable/defective parts | Every 2 years (longest)
+ - Bowl body - O ring groove | Inspect for: damage; repair or replace if defective | Every 6 months
+ - Bowl body - bowl bush fitting portion | Inspect for: damage, scoring, fit, wear; repair or replace if defective | Every 6 months
+ - Bowl body - knock pin | Inspect for: deformation; repair or replace if defective | Every 6 months
+ - Bowl body - main cylinder sliding portion | Inspect for: damage; repair or replace if defective | Every 6 months
+ - Bowl body - operating water passage | Inspect for: clogging; repair or replace if defective | Every 6 months
+ - Bowl body - sludge outlet port | Inspect for: corrosion, wear; repair or replace if defective | Every 6 months
+ - Bowl hood - O ring groove | Inspect for: contamination, damage; repair or replace if defective | Every 6 months
+ - Bowl hood - bowl body fitting portion | Inspect for: damage; repair or replace if defective | Every 6 months
+ - Bowl hood - bowl nut fitting portion | Inspect for: bowl body fitting portion condition; repair or replace if defective | Every 6 months
+ - Bowl hood - knock pin groove | Inspect for: damage, deformation; repair or replace if defective | Every 6 months
+ - Bowl hood - light liquid chamber fitting portion | Inspect for: damage; repair or replace if defective | Every 6 months
+ - Bowl hood - threaded portion | Inspect for: scoring; repair or replace if defective | Every 6 months
+ - Bowl nut - bowl fitting portion | Inspect for: damage; repair or replace if defective | Every 6 months
+ - Bowl nut - groove | Inspect for: contamination, clogging; repair or replace if defective | Every 6 months
+ - Bowl nut - threaded portion | Inspect for: damage, coring; repair or replace if defective | Every 6 months
+ - Brake lining | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Collar | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Disc (whole) | Inspect for: deposited sludge, corrosion, cracks, deformation; repair or replace if defective | Every 6 months
+ - Disc - aperture piece | Inspect for: loss; repair or replace if defective | Every 6 months
+ - Disc - number of discs | Inspect for: height of discs; repair or replace if defective | Every 6 months
+ - Distributor - keyway | Inspect for: deformation; repair or replace if defective | Every 6 months
+ - Distributor - knock pin | Inspect for: deformation; repair or replace if defective | Every 6 months
+ - Distributor - threaded portion | Inspect for: damage; repair or replace if defective | Every 6 months
+ - Electrical components (starter, control panel, Multi-Monitor) | Periodical inspection; replace desiccants and reseal | Every 6 months (during suspension/lay-up)
+ - Feed rate, feed thermometer, light-liquid outlet pressure, frame vibration, operation noise, current, gear oil, safety joint for gear pump, pipe joints, Leakage Monitor, Discharge Monitor, sludge discharge test | Daily routine check of purifier operating parameters during patrol | Every day
+ - Flat spring (dimension) | Inspect for: spring height; repair or replace if defective | Every 12 months
+ - Flat spring (whole) | Inspect for: broken, cracks; repair or replace if defective | Every 12 months
+ - Foundation bolt | Inspect for: looseness; repair or replace if defective | Every 3 months
+ - Frame, Cover - Gasket (for piping) | Replace gasket | 12 months (24 months on gaskets for gear cover and oil gauge)
+ - Frame, Cover - O ring and the like | Replace O rings | 12 months (24 months on those used to seal upper/lower frames)
+ - Frame, Cover - Rubber plate | Replace rubber plate | 24 months
+ - Frame, Cover - Sludge pipe | Replace sludge pipe | 24 months
+ - Friction clutch | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Friction pulley | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Gear case lubricant (mineral oil, running-in) | Operate with MKK recommended mineral oil (VG150), then replace | 300 hours then replace
+ - Gear case lubricant (mineral oil, running-in) | Replace mineral oil with fresh mineral oil and continue running | After 300 hours; run further 600 hours
+ - Gear case lubricant (oil) | Replace lubricant oil (first time) | After two weeks of operation (approx. 300 hours)
+ - Gear case lubricant (oil) | Replace lubricant oil (second time) | After one month of operation (approx. 600 hours)
+ - Gear case lubricant (oil) | Replace lubricant oil (third and subsequent times) | Every 3 months
+ - Gear case lubricant (synthesized) | Change oil | Every 3 months
+ - Gear case lubricant (synthesized, running-in) | Replace mineral oil with synthesized lubricant and run | 12 to 24 hours
+ - Gear case lubricant (synthesized, running-in) | Continue running on synthesized lubricant, check gear tooth surface | 150 hours
+ - Gear case lubricant (synthesized, running-in) | Continue running on synthesized lubricant, check gear tooth surface | 600 hours
+ - Gear pump - Bush | Replace bush | 24 months
+ - Gear pump - O ring and the like | Replace O rings | 6-12 months
+ - Gear pump - Oil seal | Replace oil seal | 6-12 months
+ - Gear pump - Safety joint | Replace safety joint | 6-12 months
+ - Gear pump - bush | Inspect for: damage, wear; repair or replace if defective | Every 12 months
+ - Gear pump - drive gear / oil seal contact surface | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Gear pump - gear tooth surface | Inspect for: damage, wear; repair or replace if defective | Every 12 months
+ - Gear pump - safety joint | Inspect for: damage; repair or replace if defective | Every 6 months
+ - Gear pump - valve stem | Inspect for: operating pressure; repair or replace if defective | Every 12 months
+ - Horizontal shaft - Bearing | Replace bearing | 24 months
+ - Horizontal shaft - Brake lining | Replace brake lining | 24 months
+ - Horizontal shaft - Friction clutch | Replace friction clutch | 12 months
+ - Horizontal shaft - O ring and the like | Replace O rings | 24 months
+ - Horizontal shaft - Oil seal | Replace oil seal | 12 months
+ - Horizontal shaft - bearing fitting portion | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Horizontal shaft - keyway | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Horizontal shaft - safety joint groove | Inspect for: wear, deformation; repair or replace if defective | Every 12 months
+ - Horizontal shaft - threaded portion | Inspect for: damage; repair or replace if defective | Every 12 months
+ - Horizontal shaft bearing | Inspect for: noise, corrosion, sticking; repair or replace if defective | Every 12 months
+ - Impeller | Inspect for: contamination, contact damage, deformation, corrosion; repair or replace if defective | Every 6 months
+ - Inside of frame | Inspect for: deposited sludge, contamination; repair or replace if defective | Every 6 months
+ - Inside of frame gear case | Inspect for: contamination; repair or replace if defective | Every 3 months
+ - Installed height of flat spring | Inspect for: assembled dimension; repair or replace if defective | Every 12 months
+ - Lower spring (dimension) | Inspect for: spring height; repair or replace if defective | Every 12 months
+ - Lower spring (whole) | Inspect for: broken, cracks; repair or replace if defective | Every 12 months
+ - Main cylinder - O ring groove | Inspect for: contamination; repair or replace if defective | Every 6 months
+ - Main cylinder - bowl body sliding portion | Inspect for: damage, wear, peeled plating; repair or replace if defective | Every 6 months
+ - Main cylinder - main seal ring seal surface | Inspect for: damage, wear, corrosion; repair or replace if defective | Every 6 months
+ - Main seal ring seal surface | Inspect for: damage, deterioration; repair or replace if defective | Every 6 months
+ - Main seal ring seal surface dimension | Inspect for: deformation; repair or replace if defective | Every 6 months
+ - Multi-Monitor - Pressure sensor | Replace pressure sensor | 36 months
+ - Multi-Monitor - function | Inspect for: alarm check; repair or replace if defective | Every 6 months
+ - Multi-Monitor / Leakage Monitor (LM) | Confirm proper illumination of pressure control LED (yellow) and correct indication of light liquid pressure on the Multi-Monitor | Daily (during daily check)
+ - Oil gauge | Inspect for: contamination; repair or replace if defective | Every 3 months
+ - Oil seal (horizontal shaft) | Inspect for: leakage; repair or replace if defective | Every 12 months
+ - Operating water drain outlet | Inspect for: deposited sludge, contamination; repair or replace if defective | Every 6 months
+ - Pilot valve - bowl body sliding portion | Inspect for: damage; repair or replace if defective | Every 6 months
+ - Pilot valve - bowl bush | Inspect for: contact with bowl; repair or replace if defective | Every 6 months
+ - Pilot valve - drain nozzle | Inspect for: clogging; repair or replace if defective | Every 6 months
+ - Pilot valve - gravity disc | Inspect for: contamination, corrosion, cracks; repair or replace if defective | Every 6 months
+ - Pilot valve - heavy liquid chamber | Inspect for: contamination, corrosion, cracks; repair or replace if defective | Every 6 months
+ - Pilot valve - light liquid chamber | Inspect for: contamination, worn threaded portion, corrosion; repair or replace if defective | Every 6 months
+ - Pilot valve - valve sheet seat surface | Inspect for: damage, deformation, foreign substances caught; repair or replace if defective | Every 6 months
+ - Purifier main body / mechanical components | Periodical inspection and rust prevention measures | Every 6 months (during suspension/lay-up)
+ - Reducing valve - diaphragm | Inspect for: deterioration, deformation, broken; repair or replace if defective | Every 12 months
+ - Reducing valve - inside of valve, sheet surface | Inspect for: deposited scale, damage; repair or replace if defective | Every 12 months
+ - Reducing valve - pressure gauge | Inspect for: pressure indication; repair or replace if defective | Every 6 months
+ - Reducing valve - seal part | Inspect for: leakage; repair or replace if defective | Every 6 months
+ - Reducing valve - strainer | Inspect for: contamination, clogging; repair or replace if defective | Every 3 months
+ - Rubber plate | Inspect for: sagging; repair or replace if defective | Every 12 months
+ - Sludge pipe | Inspect for: deteriorated rubber; repair or replace if defective | Every 12 months
+ - Solenoid valve - diaphragm | Inspect for: deterioration, deformation, broken, contamination; repair or replace if defective | Every 12 months
+ - Solenoid valve - inside of valve | Inspect for: deposited scale, damage; repair or replace if defective | Every 12 months
+ - Solenoid valve - seal part | Inspect for: leakage; repair or replace if defective | Every 6 months
+ - Spiral gear | Inspect for: wear, burr; repair or replace if defective | Every 12 months
+ - Spring seat | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Steel ball | Inspect for: deformation, grooved damage; repair or replace if defective | Every 12 months
+ - Upper hood & lower hood O ring | Inspect for: damage, wear, hardened; repair or replace if defective | Every 6 months
+ - Upper spring (dimension) | Inspect for: free length; repair or replace if defective | Every 12 months
+ - Upper spring (whole) | Inspect for: broken, cracks; repair or replace if defective | Every 12 months
+ - Various types of O rings of bowl | Inspect for: deterioration, cracks, wear; repair or replace if defective | Every 6 months
+ - Vertical and horizontal shaft bearings | Replace bearings | Before elapse of 2 years (whether in service or not)
+ - Vertical shaft | Turn vertical shaft by hand 2-3 minutes | At least once a week (during suspension/lay-up)
+ - Vertical shaft - Bearing | Replace bearing | 24 months
+ - Vertical shaft - Flat spring | Replace flat spring | 24 months
+ - Vertical shaft - Gasket | Replace gasket | 12 months
+ - Vertical shaft - Lower spring | Replace lower spring | 24 months
+ - Vertical shaft - Spring case | Replace spring case | 24 months
+ - Vertical shaft - Spring seat | Replace spring seat | 24 months
+ - Vertical shaft - Steel ball | Replace steel ball | 24 months
+ - Vertical shaft - Upper spring | Replace upper spring | 24 months
+ - Vertical shaft - bearing fitting portion | Inspect for: wear; repair or replace if defective | Every 12 months
+ - Vertical shaft - bowl bushing fitting portion | Inspect for: damage, corrosion, fit; repair or replace if defective | Every 12 months
+ - Vertical shaft - pinion tooth surface | Inspect for: wear; repair or replace if defective | Every 6 months
+ - Vertical shaft - shaft height | Inspect for: assembled dimension; repair or replace if defective | Every 12 months
+ - Vertical shaft - threaded portion | Inspect for: damage; repair or replace if defective | Every 6 months
+ - Vertical shaft - upper portion (above bearing (1)) | Inspect for: corrosion, wear; repair or replace if defective | Every 6 months
+ - Vertical shaft - whole of shaft | Inspect for: center runout; repair or replace if defective | Every 12 months
+ - Vertical shaft / Water supplying device - O ring and the like | Replace O rings | 12 months (24 months on those used for bearing housing (2))
+ - Vertical shaft bearing | Inspect for: noise, corrosion, sticking; repair or replace if defective | Every 12 months
+ - Water supplying device - O ring | Inspect for: damage, deterioration, deformation; repair or replace if defective | Every 6 months
+ - Water supplying device - operating water nozzle/chamber | Inspect for: contamination, clogged drilled hole, damage; repair or replace if defective | Every 6 months
+ - Water supplying device / pilot valve | Clean water supplying device and pilot valve to remove scale deposits | As short as practically possible when hard operating water is used (no fixed numeric interval stated)
+ - Whole of inside of bowl | Inspect for: deposited sludge, corrosion; repair or replace if defective | Every 6 months
+
+===== Piston Pump ( Taiko Kikai LD-2NX (Piston Pump, PD/LD series) ) n= 12
+ - Ball bearing | Check inner/outer races and balls for exfoliation; renew it if traces found | Every 4 years or 20000 Hrs
+ - Crank chamber | Fill up lubricant (Turbine oil ISO VG32~68, 0.5 L for LD-2NX) | Every 8,000 Hrs
+ - Foundation bolts | Check loosening of foundation bolts | Every 12 months or 8000 Hrs
+ - Gland packing | Check conditions of fitting and amount of leakage; renew if leakage is too much | Every 3 months
+ - Leather bowl (Bucket ring) | Check condition of wear; renew if abnormal points found | Every 12 months or 8000 Hrs
+ - Line bearing | Check sliding surfaces for conditions of contact and flaw | Every 12 months or 8000 Hrs
+ - Oil-seal | Check surface flaw and condition of deterioration; renew if deformed | Every 12 months or 8000 Hrs
+ - Oil-seal | Renew it | Every 4 years or 20000 Hrs
+ - Pump (standby/idle) | Rotate pump by hand or motor periodically | Once a week or so
+ - Safety valve | Throttle discharge valve and check operation of safety valve when discharge pressure has risen | Every 12 months or 8000 Hrs
+ - Shaft | Check conditions of contact, flaw in sliding faces and bend of shaft | Every 12 months or 8000 Hrs
+ - V Belt / V Pulley | Check condition of wear; renew if abnormal points found | Every 3 months
+
+===== Plate Type FW Heater ( Harison Sangyo HSF16-FG-S ) n= 1
+ - Core (plate pack) | Clean core (soak in cleaning solution, pick up after approx. 30 hours, flush with steam or compressed air; inside and outside of plate) | Once a year
+
+===== Screw Pump ( Taiko Kikai HNP-301 (One Screw Pump, HNP series) ) n= 10
+ - Ball and roller bearings | Check grease sealed state; see that balls are not separated from inner/outer orbit planes; replace bearings if deformed | Two years or 20,000 hrs
+ - Driving shaft | Check there is neither deflection nor slide-way abrasion | Two years or 20,000 hrs
+ - Gland packings | Examine fitting state of packings and leakage; replace if leakage is large | Three months
+ - Jointed portions (Rod, Pin, Drive shaft, O-ring) | Overhaul and inspect wear-off of jointed portions; fill up grease (lithium soap grease with MoS2) at reassembly | Every 2500 hrs
+ - Oil seals and O-rings | Check there is no flaw on surface and check hardening state; replace if deformed | A year or 8,000 hrs
+ - Rotor | Check there is neither deflection nor surface abrasion; replace if any defect | A year or 8,000 hrs
+ - Shaft seal (radial bearing uses shielded/maintenance-free bearing) | Supply/replenish grease to shaft seal (approx. 15g, Idemitsu Kosan DAPHNE EPONEX No.2 or equivalent) | Every 6 months
+ - Shaft-coupling bolts and rubber ring | Check abrasion; renew if any defect discovered | A year or 8,000 hrs
+ - Stator | Check abrasion and hardening state; renew if any defect | A year or 8,000 hrs
+ - V-belt | Check abrasion; renew if any defect discovered | Three months
+
+===== Steam Trap Unit ( Harison Sangyo (Motoyama Eng. Works Model No.62F/62S "UNITRAP", Bulletin No. MCE-H6606) ) n= 4
+ - Cover gasket and cock gasket | Replace cover gasket and cock gasket | Every time the cover assembly is dismounted
+ - Gland part; body/cover sealing joint (gland packing, cover gasket, cock gasket) | Check for leakage from the gland part and the seal between body and cover | Periodically
+ - Strainer | Clean strainer using "BLOW" function | Periodically
+ - Trap (thermostatic bellows element) | Verify operation of the trap using "TEST" function | Periodically
+
+===== Stern Tube Bearing & Seal ( Wartsila OLS4 Stand-by Seal ) n= 11
+ - Aft seal lubricating oil | Change lubricating oil in aft seal oil chambers | Every dry-docking
+ - Aft seal oil chamber (between seal rings #2 and #3) | Check oil condition by opening drain plugs | Once a month
+ - Aft seal oil piping valve | Close valve at #2-#3 piping to avoid L.O. leakage | At dry-docking
+ - Aft sealing device lubricating oil tank (applicable when piping is equipped between #2 and #3 seal rings) | Check oil level of the L.O. tank for AFT sealing device | Once a day
+ - Forward sealing device lubricating oil tank | Check oil level of the L.O. tank for FWD sealing device | Once a day
+ - Lubricating oil (stern tube bearing and seal system) | Check lube oil condition; renew if necessary | Every 3000 hours
+ - Lubricating oil (stern tube bearing and seal system) | Check lube oil condition; renew if necessary | Every 3000 hours
+ - Lubricating oil (stern tube bearing and seal system) | Check lube oil condition; renew if necessary | Every 3000 hours
+ - Lubricating oil (stern tube bearing and seal system) | Check lube oil condition; renew if necessary | Every 3000 hours
+ - Lubricating oil strainer | Check property of lube oil in strainer for foreign particles and water ingress | Once a month
+ - Stern tube bearing lubricating oil (gravity tank or sump tank level) | Check oil level at the gravity tank (or sump tank for forced lubrication system) | Once a day
+

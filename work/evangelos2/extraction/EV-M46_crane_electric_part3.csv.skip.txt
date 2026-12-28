@@ -1,0 +1,10 @@
+No genuine PMS (Planned Maintenance System) data found in pages 224-335 of f99b2e28-00000074.pdf.
+
+Scope checked: PDF pages 224 through 335 (end of file), rasterized and visually inspected at representative intervals (roughly every 1-10 pages) across the full range, including all section-boundary pages.
+
+Content found in this range (all non-maintenance):
+- Pages 224-310 (approx.): OMRON SYSMAC C200H/C200HS/C200HX/HG/HE Programmable Controller "Appendix B/C/D - Specifications" and "Index" / "Revision History" sections. This is a generic PLC hardware reference manual (I/O unit electrical specs, circuit diagrams, terminal connections, dimensions) bound into the crane electric-parts package as reference documentation for the crane's control system (PLC). Contains notes like "Check the fuse when there is no output" but no stated maintenance interval or periodic inspection schedule.
+- Pages ~315-324: IKNOW Machinery "ELECTRO-HYDRAULIC DECK CRANE 30 TON x 26 M/R - SPARE PARTS & TOOLS LIST" (DWG No. F-00991, H. No. 10537, 10538) - itemized spare parts (O-rings, oil seals, grease nipples, proximity switch, micro switch, drain plug, hexagon wrench keys, grease pump, hand pump for brake releasing, pressure gauges) with supply quantities. No maintenance intervals stated for any part.
+- Pages ~326-335: "TEST RESULT FOR 30T x 26M/R ELECTRO-HYDRAULIC DECK CRANE" commissioning/sea-trial records for Ship No. 10538, Crane No. 1 through No. 4 (Limit Switch Test, Brake Test, Emergency Proof Test, Overload Test, Various Load Test, Insulation Resistance Test, Watertight Test). These are one-time acceptance test records with pass/fail results ("Good"), not recurring maintenance tasks with intervals.
+
+No section titled "Maintenance," "Inspection," or "Periodic Check" covering motors, brakes, limit switches, slip rings, or the control panel/PLC was found anywhere in pages 224-335. Per instructions, this file is confirmed genuinely to contain no PMS-schema-eligible rows in the assigned page range, so no CSV was produced.

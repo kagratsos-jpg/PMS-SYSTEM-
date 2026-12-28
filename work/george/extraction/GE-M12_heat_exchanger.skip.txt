@@ -1,0 +1,34 @@
+GE-M12 — M/V GEORGE — Plate Type Heat Exchanger (Hisaka) — 4889e3e3-M12-1_PLATE_TYPE_HEAT_EXCHANGER_HISAKA-FINAL_DRAWING.pdf
+
+SKIPPED: No genuine maintenance tasks with a stated interval were found in this file.
+
+All 20 pages were read (pdftotext -layout, full document, plus per-page review of
+the "CLEANING"/"MAINTENANCE" hits). This is a pure final-drawing/parts package for
+three Hisaka plate heat exchangers supplied to this newbuilding (Ship No. SH589):
+
+  - Pages 1-7:   M/E L.O. COOLER, model LX-595B-NPM-103 (MFG No. 41-5075)
+                 Principal Items sheet, Assembly Dwg, Parts List, Accessories List, Tool List
+  - Pages 8-14:  JACKET COOLER, model LX-195B-NJM-37 (MFG No. 140-7702)
+                 same document set
+  - Pages 15-20: No.1/No.2 D/G C.F.W. COOLER, model RX-185B-NJM-41 (MFG No. 41-5077)
+                 same document set
+
+Content per unit: cover/index, Principal Items of Plate Type Heat Exchanger (design
+data, fluid particulars, test pressures), Assembly Drawing with nozzle/piping detail,
+Parts List (gaskets, plates, frames, nozzles with materials/quantities), Accessories
+List, and Tool List (spanner, brush for cleaning, gauge plate, chain).
+
+The words "CLEANING" and "MAINTENANCE" appear only as PARTS-LIST LABELS inside the
+Tool List tables (e.g. item "BRUSH FOR CLEANING" — a tool to keep on board; item
+"CHAIN ... FOR E.FRAME SETTLING AT MAINTENANCE" — a lifting chain used when the
+exchanger is opened up for service). These are tool/part descriptions, not
+maintenance job instructions, and carry no stated interval (no hours/months/years/
+periodicity language anywhere in the document — confirmed via full-text keyword
+search for inspect/replace/interval/every/month/year/clean/overhaul/hour/periodic/
+maintenance/renew/check, and separately for hour/month/year/annual/period/week/
+daily/weekly — the only hits are drawing titleblock labels and the tool-list entries
+above).
+
+No rows qualify under the "genuine maintenance task with a stated interval" rule.
+Per instructions, pure drawings/parts lists/spec tables without a tied maintenance
+action are skipped in full.

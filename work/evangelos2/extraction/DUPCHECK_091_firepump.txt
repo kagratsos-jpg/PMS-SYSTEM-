@@ -1,0 +1,65 @@
+DUPLICATE CHECK REPORT
+Vessel: M/V EVANGELOS (Oshima Shipbuilding Hull No. 10538)
+Manual Ref under review: EV-M34
+======================================================================
+
+FILES COMPARED
+  NEW FILE (re-upload):        /mnt/user-data/uploads/fdd89915-00000091.pdf  (21 pages)
+  ALREADY-PROCESSED FILE:      /mnt/user-data/uploads/9c4e4675-00000091.pdf  (21 pages)
+
+METHOD
+  Both PDFs rasterized page-by-page with `pdftoppm -jpeg -r 150` (21 images each).
+  All 21 pages of each file were visually inspected and compared side-by-side,
+  page number to page number (new-01 vs old-01, new-02 vs old-02, ... new-21 vs old-21).
+
+RESULT: TRUE DUPLICATE - NO NEW CONTENT
+  Every one of the 21 pages is visually and textually identical between the two
+  files (same drawings, same tables, same dimensions, same text, same page-footer
+  numbering). The only difference between the two PDFs is the scan pass used to
+  produce them (confirmed already by the task brief via differing MD5 hashes);
+  no page carries any additional or different content in the new file relative
+  to the old file.
+
+  Page-by-page summary of content actually found (both files identical throughout):
+    p1-2   : TAIKO cover sheet + "TAIKO SHIP-CLEAN SEWAGE TREATMENT PLANT
+             SPECIFICATION" table (Type SBH-25), Filing No. O-22, Ship No. 10538
+    p3     : SBH-25 piping diagram / general arrangement (TAIKO KIKAI)
+    p4     : Discharge Pump (CR-50S) sectional drawing + parts list
+    p5-6   : Aeration Blower (TSS-25) sectional drawing + parts list
+    p7     : Sewage Treatment Plant control panel wiring diagram
+    p8     : UV Sterilizer (QGL50W-21) sectional drawing
+    p9     : Ballast box for UV sterilizer
+    p10    : Sewage Treatment Plant Accessories List (Ship No. 10537/10538)
+    p11-13 : Sewage Treatment Plant Spares Lists (discharge pump, aeration
+             blower, control panel & sterilizer)
+    p14-21 : TAIKO "Instruction Manual - Sewage Treatment Plant SBH" booklet
+             (Contents, Safety Instructions, Summary, Construction, Design,
+             Installation, Starting, Cautions for Toilet Usage, Stoppage, ...)
+
+ACTION TAKEN
+  Per instructions for a confirmed duplicate: NO extraction was performed.
+  No EV-M34_supplement.csv file was created (correctly omitted, since no new
+  content was found).
+
+IMPORTANT DISCREPANCY TO FLAG (please review)
+  Neither file actually contains the "Naniwa Pump Mfg. Co. / Emergency Fire
+  Pump FFV-100D with VK-20NB / Filing No. O-18" completion drawing described
+  in the task brief as the expected cover page. Both uploaded PDFs are, in
+  their entirety (all 21 pages, both files), the TAIKO "Sewage Treatment
+  Plant SBH-25" manual/drawing package for Ship No. 10537/10538 - not an
+  Emergency Fire Pump manual. There is no Naniwa pump content, no FFV-100D /
+  VK-20NB sectional drawing, and no Filing No. O-18 anywhere in either file.
+
+  This means:
+    - The duplicate-check conclusion itself is solid (the two uploaded files
+      are identical to each other), but
+    - Neither file appears to be the correct source document for Manual Ref
+      "EV-M34 / Emergency Fire Pump (Naniwa FFV-100D/VK-20NB)". The existing
+      9 PMS rows filed under EV-M34 should be checked against the actual
+      Naniwa fire pump manual, because the attached PDFs (fdd89915 and
+      9c4e4675, suffix "-00000091") instead belong to the ship's Sewage
+      Treatment Plant (TAIKO SBH-25) documentation set (Ship No. 10537/10538).
+    - Recommend confirming with the uploader whether the correct Emergency
+      Fire Pump completion drawing/manual was attached under this file ID,
+      and re-running this check against the correct source if a corrected
+      file is provided.

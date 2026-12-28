@@ -1,0 +1,65 @@
+FILE CONTENT MISMATCH — NO ROWS EXTRACTED FOR EV-M41 (water ingress alarm schema)
+====================================================================================
+
+Source file: /mnt/user-data/uploads/f07da2a8-00000098.pdf (14 pages)
+
+The task brief described this file as the Seamate Inc. "MULTIPLEX TRANSMISSION TYPE
+WATER INGRESS ALARM SYSTEM (ELECTROSTATIC CAPACITY TYPE), MODEL: SEM-DS SERIES"
+Finished Plan (Filing No. O-25) for S.No. 10538.
+
+That description does NOT match the actual content of this PDF. The file that is
+actually at this path is an ONISHI ELECTRIC INDUSTRY CO., LTD. "MARINE VENT. FAN"
+package for the same hull (S.No. 10538/10537), Filing No. O-24, consisting of:
+
+  p.1  Cover sheet — "MARINE VENT. FAN / HULL", Finished Plan, Filing No. O-24,
+       Onishi Electric Industry Co., Ltd.
+  p.2  Fan specification sheet (Steer. G. Rm. Supp. Fan / Galley Exh. Fan / Galley
+       Supp. Fan) — axial flow fans, 3SM4 series
+  p.3  Axial Flow Fan drawing — Galley Exh. Fan (M073A4ENQ-A)
+  p.4  Axial Flow Fan drawing — Galley Supp. Fan (M042A4SNQ)
+  p.5  Spare parts list (bearings 6202ZZ/6203ZZ/6204ZZ)
+  p.6  "INSTRUCTION MANUAL OF AXIAL FLOW FAN" title page (Onishi Electric Industry)
+  p.7  Prevention of abnormal starting/overload; Operation (pre-start inspection,
+       starting, operation) — page marked "-2-"
+  p.8  "Maintenance" — general items (page marked "-3-")
+  p.9  (duplicate render of p.7/"-2-" content — see note below)
+ p.10  "2. Operating point of inspection" table (page marked "-4-") — THIS PAGE
+       CONTAINS THE ONLY INTERVAL-BASED MAINTENANCE TABLE IN THE FILE:
+         - Every day      / Rotating part            / Check abnormal noise
+         - 1 month        / Tightened part (bolt,nut)/ Check the tightness
+         - 1 year         / Impeller                 / Check for foreign
+                                                        substance / damage
+         - 3 years or 20,000 hours / Bearing         / Replace
+ p.11  "Causes of trouble and repairing process" (troubleshooting table, no
+       intervals) — page marked "-5-"
+ p.12  "Disassembling and assembling process" (bearing replacement procedure,
+       no intervals) — page marked "-6-"
+ p.13  "Construction drawing for axial flow fan" with parts list
+ p.14  "Opening procedure of hinged casing fan"
+
+This is a completely different piece of equipment (ventilation fans) from a
+different manufacturer (Onishi Electric Industry Co., Ltd., not Seamate Inc.),
+sharing only the same hull number (10538) and shipyard (Oshima Shipbuilding).
+There is no Seamate / SEM-DS / water-ingress-alarm content anywhere in this
+14-page file.
+
+DECISION: Because the requested CSV schema is fixed to Division="Safety",
+Machinery Type="Multiplex Transmission Type Water Ingress Alarm System", and
+Make and Model="Seamate Inc., Model SEM-DS Series", forcing the fan maintenance
+data above into that schema would mislabel marine-ventilation-fan PMS tasks as
+water-ingress-alarm-system tasks. That would corrupt the PMS data set, so no
+rows were written to a CSV for EV-M41.
+
+RECOMMENDATION FOR HUMAN REVIEWER:
+  1. Confirm with the source system whether f07da2a8-00000098.pdf was uploaded/
+     linked to the wrong equipment record (it is Filing No. O-24 "Marine Vent
+     Fan", not O-25 "Water Ingress Alarm System" as expected).
+  2. If the fan maintenance data above is wanted in the PMS, it should be filed
+     under a correct Machinery Type/Make-Model (e.g. "Axial Flow Fan" /
+     "Onishi Electric Industry Co., Ltd., Model 3SM4 Series") and a different
+     Manual Ref, not EV-M41/water-ingress schema.
+  3. The genuine Seamate SEM-DS Operation Manual content — including its own
+     maintenance section — was found instead inside File 2
+     (67476c1b-00000099.pdf, PDF pages 30-53); see
+     EV-M42_water_ingress_large.csv for the extracted water-ingress-alarm
+     maintenance rows.

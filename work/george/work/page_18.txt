@@ -1,0 +1,46 @@
+  rH I!t Wri1 1m ~ :
+  Thermostat
+                       Turn it toward right when cooling is not enough and turn it toward left
+                       when it is too cool.
+
+
+
+    WARM     COLD
+      THERMOSTAT
+
+
+
+
+  ~a~m-WJ~             ~mJ~;lfi{t-T 0~-@J-~'i, 7-.-1 --;;7-{t:-ICOOLL a~mJ~;ifi{t-T 0~-@J-~'i, IHEATJ
+    7-.-1 --;;7:       r~ t.-   -c <t:. ~ v\0
+COOL/HEAT              m~ l:: ~ -!7 1t: :£&I] 11 ~) '"C   v\0 ~~ 0) .7;-~fp l- '"C <tc ~ v\o
+
+change-over
+                       Set this switch to "COOL" for cooling and to "HEAT" for heating.
+        switch
+                       Only the models in which an electric heater is mounted.
+
+
+
+m~c:~-!7~~             m~t:~(70)~A1t:-WJ~~07-.-1--;;7~To
+  -WJ~.A -1 --;; 7:    m~ c: ~ -!7 1t: :£& IJ 1-t~t-cv \ 0~~0).7J-~W t.-       -c <t:. ~ v\0
+Electric heater
+                       Changes the capacity of electric heater.
+step change-over
+                       Operate this switch having an electric heater.
+           switch
+                        r lSTJ ··· a~m~~tJ ,1,
+                                        Heating capacity is low.
+
+                        12NDJ ··· a~m~~tJ             *
+                                  Heating capacity is high.
+
+
+ '11. :iF :I:T
+   Pilot lamp
+                         Lights up during operation.
+
+
+
+
+                                                     -7-

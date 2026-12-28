@@ -1,0 +1,62 @@
+      8Jm$i~{Lf:O)~~
+         Reeording operation eonditions
+
+         m•mff, ~~ll<m~, ~~m~~~Jm~~~~~~~*~o
+          :=_;hf'i~?tEiltJz:~$:iJ'\JB!:=_ 0i::.~-§', ~IEIO)§'E13JIO)$~~~~~ tJ *~0
+
+        Reeord operation eonditions sueh as power souree voltage, eondenser water temperature
+        and room temperature.
+        Sueh reeords will help to find ea use of trouble in the future.
+
+
+
+
+ }~~S#Wl                ~~ ~ J_j[ !:=]              J~ ~ ~ f~                              !¥U 7E 1I ~                ~ :17\
+
+                  ~rJJR~EE                  ~J±~H~ J: VJ 7- ::r. '/ 7           JE11§-~J±O)±lO%fJ,i*JO):=_ c!::            V
+
+       ~          <%*1171< Wn tlffi.N       tlffi.N~H~ J: VJ 7- ::r. 'Y 7       :30'"'-' 4:3°C Mf&                         oc
+         f:3
+                  r%tPll<WJ\. n tlffi.Br~   {Jffi.Bf~+ t~ J: V) ')~ ::r. '/ 7   ilffi.Bf~ i3~4°C                           oc
+       I~
+       ~          ~I*J{lffi.Bf              11ffi.Bt~H~ J: VJ 7- ::r. '/ 7      15.5'"'-'25°CW.B                           oc
+                  rJHt:!J, ~~if             JW:~:to J: V~~~                     ~'ffif~:tJJR!JW, ~~ifO)f~v\=- c!::
+---
+
+
+
+
+      Inspect the following points and reeord them so that the air eonditioner ean be operated
+      effeetively for a long time.
+ Time of                                                                                                             Actual
+                    Inspection items           Inspection points                       Judging standards
+ inspection                                                                                                             state
+                  Power souree         Check with                               Within ±10% of
+                                                                                                                           V
+                            voltage        a voltage meter                                rating voltage
+                  Leaving condenser    Check with                                                                          oc
+          ~                                                                     Around ao~4:3°C
+          0
+        .......    water temperature        a thermometer
+         _..;;;
+          u
+          Q)
+                  Difference between
+          P<
+          (/)     entering and leaving Check with                               Temperature difference                     oc
+          ~
+        .......   condenser water           a thermometer                                    from :3'"'-'4°C
+          :>.,
+        .....-<
+        .......   temp
+          C(l
+        Q                              Check with                                                                          oc
+                  Room temperature                                              15.5~25°CW.B
+                                            a thermometer
+                  Vibration and        Check with                               Abnormal vibration
+                      operation noise          eye and ear                            and operation noise
+
+
+
+
+                                                            -20-

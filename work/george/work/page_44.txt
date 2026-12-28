@@ -1,0 +1,88 @@
+State of                                    Position           Cause of                Points of
+                     Trouble                                                                                  l~tmtermeasures
+trouble                                        of trouble             trouble                 diagnosis
+           4.1               4.1.2         (B) Flexible      (a)Flexible tube        Check flexible tube.    Replace flexible
+           ().1oling is      Refrigerant      tube              L'lilure.                                    tube.
+           sufficient, but   sy&tem.
+           uncomfortable     4.1.3         (1\)lVIagnetic    (a) Bad contact of      Inspect magnetic        Repair, dean or
+           vibration and     Elech'ic         switch.            each part.          s>vitch.                replace magnetic
+           noise take        devices.                        (b)Bad contact                                  switch.
+           place.                                                points.
+                                                             (c)Rust, dust or
+   g                                                             foreign object in
+  ·.c(<)
+    ~                                                            steel core
+  ~
+  ..-'"                                                         connecting part .
+  'U
+   §                                                         (d) Bad contact or
+    Q)
+                                                                rattling of
+  ·aQ
+    (fJ
+
+
+                                                                 push-button
+  ~
+   si)                                                           switches and
+                                                                 other switches.
+  il(<)
+   o)"
+                             .:1.1.4       CA.> Not due to   (a) Bad installation.   Inspect installation.   RectifY
+  .~                         Others           trouble.                                                       :installation.
+   8                                       (B)Fan motor      (a) Bad installation.   Inspect fan motor       Rectifj' fan motor
+   §
+  ·.c(<)                                      base.                                  base.                   base.
+   65                                      (C)Screws         (a)Set screws on        Check screws.           Repair them.
+  .~
+  '-../
+
+  .,f                                                            external plates
+                                                                 are loosened or
+                                                                 fallen off.
+                                           (D)Piping         (a) Piping is in        Check piping.           Rectifj· piping if
+                                                                 contact with                                necessary
+                                                                 casing or other
+                                                                 devices.
+                                                             (b)Gauge piping
+                                                                 vibrates.
+           5.1                             UVC:\1oling       (a) Wrong tightening Check them.                Additional
+           \Vater leaks                       water              or damage.                                  tighte11ing or
+           outside air                        piping.        (b)Waterjackets at                              repair of piping.
+    e.1
+    Q)
+    ~      conditioner.                    (B)\Vater             inlet and outlet                            Additional
+   .~
+   -+-'                                       cooled             are loosened.                               tighte11ing of water
+  ~
+    Q
+                                              condenser.     (c) Packing is                                  jackets or
+    8
+  ·~                                                             damaged.                                    replacement of
+    Q)
+  '"0                                                                                                        packing.
+  ......
+   _...,
+    (fJ
+                                           (C) Drain         (a)E:-..-ternal drain                           Clean, repair or
+                                                                                     Inclination of
+    g
+    (fJ                                        piping.          piping wrong.        external piping is      rectifjr drain
+  ~
+    (<)
+    Q)
+  ....-<
+                                                             (b)External drain       :insufficient           piping.
+    ~
+    Q)
+   -+-'
+                                                                piping and joints    Do not comKx:t drain
+  hS5
+  ~                                                             are clogged.         piping to cooling
+   10                                                        (c)Internal drain       water drain piping.
+                                                                piping is
+                                                                damage.
+
+ Notes: The troubk! and countermeasures stated above only for eooling for heating are included.
+
+                                                             -:38-

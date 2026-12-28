@@ -1,0 +1,76 @@
+••/~aa~~Mfi~tv~a~~~~
+ Inspection of High/Low pressure switch for pressure setting
+
+
+ ~~~a~m                  ,#, ~ ~ I§                          ,#, ~ ~ ~Jl                      ~lj    JE £     ~
+
+
+                    .fE:aa~ ~ Mfi~       c'ma{WJ . . · f#-!P1.k :a: 11:: e:ty·c a~        ~$0~1*1 ~~cb9             =- (:
+    ffj:            JEf@: OFF ~a~ :3:,#,              lH :a: Y! t~ iJ~ GT .:r. V
+                    ~TQo                                       ~
+                                                                                          •a1w1 +0.1MPa
+    1f.                                                                                   fE:afP.iJ +o.03MPa
+    J~                                       fE:afJlJJ . . -~mut~::~r:::~#:a:L-06
+    fj:                                                        -c a~~t:a: Y!t~tJ~ G
+                                                               7-.:r.v~
+
+
+
+
+               it      fr)!t                    R22                       HFC134a                    R404A
+
+                               @]~-go      2.3±0.1 MPa                    1.2 MPa              2.3±0.1 MPa
+ • a fP-iJ
+                               @]~)\         -¥ liJ 1j[ 1m                -¥ liJ 1j[ 1m             -¥ liJ 1j[ 1m
+
+                               @]~-go     0.2+0.02 MPa                    0.1 MPa            0.26±0.02 MPa
+ fE: a fP-iJ
+                               @]~)\      0.34±0.03 MPa                   0.2 MPa            0.42+0.03 MPa
+
+
+
+
+  Time of
+                     Inspection items                  Inspection points                   Judging standards
+inspection
+
+     ~              Inspect the dual        High pressure side ·    ·Stop .               Within allowable
+    ...,0
+     0
+    ·.-<            pressure switch for     condenser water and check it,                            tolerance.
+     Q)
+     0;
+                    OFF pressure            looking at the pressure gauge.
+     00                                                                                   High pressure side
+
+    -~
+    ·.-<
+
+     t\S
+     ;:j
+     ~
+                    setting.
+                                            Low pressure side · · · Close the
+                                            condenser outlet valve and
+                                            check it, looking at the pressure
+                                                                                                   ±0.1MPa
+                                                                                          Low pressure side
+                                                                                                   ±0.03MPa
+    ~                                       gauge.
+
+
+
+
+            Refrigerant                         R22                    HFC134a                       R404A
+
+                       Circuit-Cut        2.3±0.1 MPa                     1.2 MPa             2.3+0.1 MPa
+High press.
+   side                Circuit-In             Manual                      Manual                    Manual
+
+                       Circuit-Cut        0.2±0.02 MPa                    0.1 MPa            0.26+0.02 MPa
+Low press.
+   side                Circuit-In         0.34±0.03 MPa                   0.2MPa             0.42+0.03 MPa
+
+
+
+                                                     -21-

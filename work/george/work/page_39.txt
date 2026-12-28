@@ -1,0 +1,69 @@
+  8. Trouble and countermeasures
+State of                                      Position           Cause of                 Points of
+                        Trouble                                                                                 Countermeasures
+trouble                                         of trouble               trouble                 diagnosis
+            1.1              1.1.1           (A) Not due to    (a) Electric            Measure electricity     (>Repair devices in
+            Both fan and     Green pilot        trouble           interruption.        with a tester.             switch board.
+            compressor       lamp does          with air       (b)Wrong wiring in      If another electric     (>Replace fuse.
+            do not           not light up.      conditioner.      power source.        device is used from     (>Correct wiring.
+            operate when                                       (c) Power fuse is       the same power
+            operational                                          blown off.            source, operate it to
+            switch is                                            (Fuse in switch at    see whether
+            turned.                                              hand is blown         electricity is
+                                                                 off.)                 supplied.
+                                                               (d)Single phasing.
+                                             (B)Electric       (a) Fuse is blown off   Check continuity        Replace fuse and
+  ,....._                                       circuit.          and bad contact.     with a tester.          correct wiring.
+     m
+   ·~                                        (C) Operational   (a)Trouble or bad       Check continuity        Repair or replace
+   ~                                            switch.           contact.             with a tester.          them.
+   ·~                                        (D)Over-          (a)Contact points       Check continuity        Repair or replace
+   ,.!!:l
+     Q)
+                                                current           are left open due    with a tester.          them.
+   ~                                            relay.            to trouble.
+   ~
+   ,.!!:l
+                                             (E) Pressure
+
+   "§                                           switch.
+   .§                                        (F) Compressor
+   .8                                           thermostat.
+   ~                         1.1.2           (A)Magnetic       (a) Bad contact.        Check continuity        Repair or replace
+  ]                          Green pilot        switch for     (b)Magnetic coil        with a tester.          them.
+     s
+  -.....-                    lamp light         fan motor.        failure.
+  "d
+                             up.
+    §
+  '€        1.2              1.2.1           (A) Not due to    (a)Thermostat           Turn thermostat
+    Q)
+
+   ...,
+    0..     Fan is           Green pilot        trouble.          setting is at        dial toward
+     s
+   .;Q
+            operative, but   lamplight                             "WARM".              "COOL".
+    M       compressor       up.                               (b)Since suction air    Warm feeler part of
+  ;.§
+            inoperative.
+  8
+  ....l
+                                                                  temperature is
+                                                                 too low to turn
+                                                                                       thermostat by
+                                                                                       griping it.
+                                                                  on thermostat.
+                                             (B)Magnetic       (a) Bad contact.        Check continuity        Replace it.
+                                                switch for     (b)Magnetic coil        with a tester.
+                                                compressor       failure.
+                                                motor.
+                                             (C) Compressor    (a)Trouble or           Check insulation        Replace
+                                                motor.           burning.              state with a megger.    compressor.
+                                             (D)Compressor     (a)Trouble or           In this case,           Replace
+                                                                 burning.              compressor is           compressor.
+                                                                                       humming.
+
+
+
+                                                               -33-

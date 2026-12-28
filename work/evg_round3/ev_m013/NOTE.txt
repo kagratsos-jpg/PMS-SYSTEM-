@@ -1,0 +1,5 @@
+File: db009e14-00000081.pdf
+Vessel: EVANGELOS (ATHENA, H.NO. 10538)
+Filing No.: M5-13 — Expansion Joint for Exh. Gas Pipe
+Content: 8-page "PLAN HISTORY / FINISHED PLAN" cover + drawing package from Oshima Shipbuilding Designing Department. Confirmed pure drawing/filing-history package (cover sheet + "TOTAL SHEETS 8 with COVER" index), no maintenance procedures, intervals, or instruction text of any kind.
+Result: Zero maintenance rows extracted — same pattern as GEORGE's M-33 Expansion Joint (confirmed genuine gap, not an extraction miss).

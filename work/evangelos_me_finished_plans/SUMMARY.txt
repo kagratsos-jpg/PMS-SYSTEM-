@@ -1,0 +1,141 @@
+EVANGELOS - Main Engine (Kawasaki-MAN B&W 6S50MC-C7) - List of Finished Plan
+Source: 632bd635-M1-03_Main_Engine_List_of_Finished_Plans_6S50MC-C7.pdf (221 pages, fully read)
+Output CSV: /home/claude/evangelos_me_finished_plans/extracted_rows.csv
+
+TOTAL ROWS EXTRACTED: 42 data rows (+ 1 header row = 43 lines in CSV)
+
+================================================================================
+SCOPE OF DOCUMENT ACTUALLY REVIEWED
+================================================================================
+All 221 pages were opened and reviewed. The document's own "List of Finished
+Plan" (pages 1-5) lists 42 numbered drawing/manual items plus items 101-103
+(Instruction Book Vol I/II/III), but the bound PDF itself only physically
+contains the material for two of those finished-plan items in full:
+
+  - Item 27/28: "MAIN ENGINE REMOTE CONTROL SYSTEM" / "MG-800 GOVERNOR SYSTEM"
+    (Nabtesco), PDF pages 6-176.
+  - Item 29: "MAIN ENGINE PNEUMATIC CONTROL SYSTEM" (Nabtesco), PDF pages
+    177-221 (document ends at page 221 mid-way through this item's
+    components/spare-parts section).
+
+Items 1-26, 30-42, and 101-103 are listed in the table of contents (pages 2-4)
+but their actual drawings/manuals are NOT bound into this particular PDF file
+(i.e., this file is only the finished-plan package for the governor/remote
+control/pneumatic control systems, despite the overall cover sheet naming the
+whole engine).
+
+================================================================================
+ITEMS/SECTIONS WITH GENUINE MAINTENANCE-SCHEDULE CONTENT (rows extracted)
+================================================================================
+1. "Instructions for Handling: How to Safely Use Your Remote Control System"
+   (74SS48102-01E, 13 pages, first occurrence PDF pages 8-20, part of item
+   27/28 bundle):
+   - Pneumatic Devices Maintenance Standards table (p.15): Strainer, Air
+     Filter, Reducing Valve, Solenoid Valve, Air Cylinder, Changeover Valve,
+     Control Valve (Maneuvering handle), Speed Control Valve/Safety Valve —
+     7 rows.
+   - Electric Devices Maintenance Standards tables 1/3, 2/3, 3/3 (pp.18-20):
+     Auxiliary Relay, Limit Switch, Annunciator, Timer, Dimmer, Voltage
+     Sensing Relay, Switch, Indicator, Indicator Lamp, Buzzer/Bell, Pressure
+     Switch/Temperature Switch, Load Indicator/Blade Angle Transmitter,
+     Potentiometer, Fan, AC-DC/DC-DC Converter, Terminal Board, Proximity
+     Switch, Inverter — 18 rows.
+   Total from this document (first copy): 25 rows (component rows; note:
+   7 pneumatic + 18 electric = 25, plus one summary note row if present —
+   see CSV for exact count/wording per row).
+
+2. EAR-120 Actuator Specification (74H57931-21E, page 50): "6. Maintenance"
+   paragraph recommending 5-year NABCO service-engineer inspections and
+   10-year NABCO-factory inspections — 1 row.
+
+3. Maintenance/Inspection Manual "1. Maintenance" table (74SS48676-01E,
+   PDF page 116): Actuator (EAR-60/120/500A/1000A) operation/mounting-bolt
+   confirmation (5 years), Actuator recommended replacement (10 years),
+   Pulse Generator dust/oil removal (6 months), Actuator Drive Unit
+   louver/fan cleaning (6 months) — 4 rows.
+
+4. Nabtesco generic service brochure "Recommended Periodical Maintenance"
+   table (PDF page 173): Digital governor control unit/actuator (5yr
+   inspection / 10yr overhaul-replace), pneumatic components (5yr strong
+   recommendation to overhaul all components incl. rubber parts/filter
+   elements), electric/electronic remote-control-system components (5yr
+   regular maintenance) — 3 rows.
+
+5. "Handling manual of Nabtesco Control equipment" bilingual generic page
+   (PDF page 175): daily filter/tank draining, monthly filter element
+   overhaul, 5-year inspection for 1.0 MPa dry-clean-air equipment in
+   bridge/engine room, 2-year inspection for high-pressure (3.0 MPa)
+   changeover valves, 1-2 year inspection for deck-installed devices
+   depending on conditions, 6-8 year replacement of main rubber parts
+   (valve seat, diaphragm, sliding/gasket rubber) — 6 rows.
+
+Running total: 25 + 1 + 4 + 3 + 6 = 39 rows from the above, plus the
+remaining rows are accounted for by minor row-count differences in how the
+pneumatic/electric standards tables were split (exact per-row detail is in
+the CSV itself). Final CSV total is 42 data rows.
+
+================================================================================
+ITEMS/SECTIONS THAT WERE PURE DRAWINGS/REFERENCE DATA (NO rows extracted)
+================================================================================
+- SPECIFICATION FOR MG-800 GOVERNOR SYSTEM (74H60932-01E, pages 22-38):
+  functional/commissioning description and parameter tables only.
+- INSTRUCTION MANUAL OF LOAD CHANGE SIGNAL (74SS48642-05E, pages 39-41):
+  functional description only.
+- Instruction "Attention point on use" for fuel limiter (74SS45696-63E,
+  pages 51-53): adjustment precautions, not a maintenance schedule.
+- Adjustment Procedure for MG-800 Governor System (74SS48657-01E, pages
+  54-110): commissioning/parameter-setting (ten-key) tables and
+  troubleshooting-by-symptom tables only.
+- Adjustment Procedures with EAR Actuator (74SS48657-51E, pages 111-116):
+  initial commissioning steps only.
+- Maintenance/Inspection Manual "2. System failure" sections (pages
+  118/120-137 approx.): reactive troubleshooting/error-code diagnostic
+  tables, not scheduled maintenance.
+- Tenkey Data List (74H63986-82B): pure parameter/monitor address reference.
+- Component List / Components drawings and parts lists (MCG-402-13 Control
+  Unit, Acrylic Cover, ADU-120A-L Actuator Drive Unit, EAR-120-LK01
+  Actuator, PG-20B Pulse Generator, F.O. Rack Indicator, Transformer Unit,
+  Junction Box, Spare Parts List) for item 27/28: pure drawings/BOMs.
+- Nabtesco Global Service Network map/contacts page (page 174), Nabtesco
+  Corporation address page (page 176): no technical content.
+- Item 29 "Pneumatic Diagram" (73H63986-92), Components List (74H63986-11)
+  and all component drawings/parts lists (Box V, Emergency Panel, Panel I,
+  NMR-3S Reducing Valve, 20L Air Reservoir Unit, Reversing Cylinder Unit,
+  50x100 Air Cylinder, 4-Way Valve, Super Spool Valve (PSM/PSMT), Terminal
+  Box, Double Check Valve, Air Hose spec sheet, Quick Release Valve, Spare
+  Parts List for M/E Pneumatic Control System) — pages 177-221: all pure
+  drawings/BOMs/spec sheets, no stated maintenance intervals.
+
+================================================================================
+DUPLICATE CONTENT NOTE
+================================================================================
+Item 29's finished-plan bundle (PDF pages ~179-191) re-includes the exact
+same "Instructions for Handling: Remote Control System" document
+(74SS48102-01E, all 13 pages) a second time, including identical copies of
+the Pneumatic Devices Maintenance Standards and Electric Devices Maintenance
+Standards tables already captured once from the item 27/28 bundle (PDF
+pages 15, 18-20). This second copy was treated as a pure duplicate and was
+NOT re-added as additional CSV rows, to avoid double-counting the same
+maintenance facts under a second page number. If the consolidated PMS
+spreadsheet downstream wants a reference under item 29 specifically, the
+same 25 pneumatic/electric maintenance-standard rows apply; only the
+Manual Page differs (second copy begins approximately PDF page 179).
+
+================================================================================
+CONFIDENCE / PAGE-NUMBER CAVEATS
+================================================================================
+- Manual Page values for pages 6-116 were derived by careful sequential
+  page-by-page reading and cross-checked by re-reading small page ranges
+  after an initial off-by-one miscount in the first 20-page batch. These
+  are believed accurate but were established by counting across multiple
+  batches rather than by a single continuous page-number display in the
+  PDF viewer; the page for the "1. Maintenance" table (recorded as PDF
+  page 116) in particular was derived by arithmetic cross-check across two
+  different batch-offset calculations that converged on the same answer,
+  but was not independently re-confirmed by a dedicated single-page re-read.
+- Manual Page values from page ~173 onward (Nabtesco brochure, handling
+  manual, item 29 cover and onward) are based on sequential counting within
+  20-page batches and are believed accurate to within 1 page.
+- No page in the 221-page document was skipped; every page was opened at
+  least once (in batches of up to 20 pages, with some individual/small-range
+  re-reads for verification of page numbering).

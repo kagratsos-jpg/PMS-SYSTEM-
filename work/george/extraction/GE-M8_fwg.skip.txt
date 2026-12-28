@@ -1,0 +1,39 @@
+SKIPPED: No Fresh Water Generator (FWG) / Miura evaporator content found.
+
+File inspected: /mnt/user-data/uploads/1283373f-M8-2_FRESH_WATER_GENERATOR_MIURA-INSTRUCTION_BOOK.pdf
+Pages: 39 (confirmed via pdfinfo)
+Extraction method: pdftotext -layout (full text, born-digital, confirmed readable)
+
+FINDING: Despite the filename, the actual content of this 39-page PDF is an
+"INSTRUCTION MANUAL FOR ENGINE ROOM CRANE" (MAA-2t type, Sekigahara Seisakusho Ltd.,
+for vessel GEORGE, IMO 9650810), covering:
+  - Pages 1-3:   Crane general/safety notes, recommended lubricating oils
+  - Pages 4-10:  Instruction book for Cyclo Drive (gearmotor/reducer) + FB electromagnetic brake
+                 (daily inspection, brake gap inspection/adjustment, brake lining replacement,
+                  V-ring/rubber seal replacement, troubleshooting tables)
+  - Pages 11-16: Instruction book for Hoist (daily/monthly/yearly inspection checklists,
+                 test operation, troubleshooting tables, electromagnetic brake adjustment)
+  - Pages 17-26: Hoist/crane structural drawings and parts lists (hook block, worm gear,
+                 hoist structure) - drawings/parts tables only, no standalone maintenance actions
+  - Pages 27-32: "Regular check and list of recommended replacing parts" table for the
+                 ENGINE ROOM CRANE (brake lining, drum, screws, reducer, wire rope, hook,
+                 sheave, limit switches, electrical components) with check/replace intervals
+                 (Before use / Weekly / Monthly / 2-Monthly / 6-Monthly / 3Y / 5Y / 7Y)
+  - Pages 33-39: Parts list and crane specification table (hoisting load, speeds, motor
+                 ratings, rail size, etc.) - spec/parts data only, no maintenance actions
+
+A full-text search across the entire extracted document for the keywords "Miura",
+"fresh water", "evaporator", "distiller", "salinity", "demister", and "ejector"
+returned ZERO matches anywhere in the 39 pages.
+
+CONCLUSION: This PDF contains no Fresh Water Generator maintenance data whatsoever.
+It appears to be mislabeled/misfiled - the content matches an Engine Room Crane
+instruction book, not a Miura FWG instruction book. No CSV rows were fabricated.
+
+RECOMMENDATION: Flag this file for re-identification/re-upload. The genuine
+GE-M8 Fresh Water Generator (Miura) instruction book, if it exists, is a
+different document than the one uploaded at this path. The crane maintenance
+data found here (pages 27-32 especially) is genuine and well-structured, but
+belongs to a different machinery type (Engine Room Crane) and likely a
+different Manual Ref than GE-M8 — it should be extracted separately under
+the correct Division/Machinery Type/Manual Ref if that scope is later requested.

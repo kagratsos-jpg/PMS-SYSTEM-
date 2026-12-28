@@ -1,0 +1,71 @@
+State of                                      Position           Cause of                 Points of
+                       Trouble                                                                                  Colmtenneasures
+trouble                                          of trouble             trouble                  diagnosis
+             1.2            1.2.1            (E)TI1ermostat    C.ontact points are      CDmpressor does not Replace it.
+             Fan is         (}reen pilot                       not turned on due to.    operate when feeler
+             operative, but lamp light                         (a) Trouble with         tube is wanned.
+             compressor     up.                                    switch.              But it operates when
+             inoperative.                                      (b) Gas leakage          thermostat is
+                                                                   :from feeler tube.   short-circuited.
+                                             (F) Electric      (a)But contact,          Check continuity       o_)rrect wiring.
+                                                circuit.          disconnection or      with a tester.
+                                                                  single phasing of     In case of single
+                                                                  compressor            phasing, motor is
+                                                                  circuit.              hmmning.
+             2.1              2.1.1          (A) Not due to    (a)CDndenser water       Check piping,          Open valve if they
+             Both fan and     Green pilot       trouble           is not supplied.      valves and pmnp.       are dosed, take
+             compressor       lamp goes         with air       (b)CDndenser water                              necessary
+             are operative    off               conditioner.      is short.                                    countermeasures if
+             but stop soon.                                    (c)Cm1denser water                              piping is wrong.
+                               High
+                                                                  temperature is                               Check whether
+                               pressure
+                                                                  high.                                        pump pressure is
+                               switch has
+                                                                                                               low or pump
+                               functioned.
+                                                                                                               rotates reversely
+                                                               (d) Insufficient         Inspect valve          Open them
+                                                                   opening of stop      opening.               correctly
+                                                                   valves in
+    d                                                              refrigeration
+    8
+    [f)
+                                                                   system.
+    [f)
+
+
+   .....§<
+    00
+                                             (B)\Vater         (a)C{)()ling tubes       In this case leaving   Clean cooling
+   .....                                        cooled             are s1ained with     water temperature      tubes with a
+  _g
+  '"Cl'                                         condenser.         dust.                is low, but            brush.
+
+    s
+    Q)
+                                                               (b)C'Dndenser water      condenser              Replace damaged
+  \@                                                               circuit is           temperature is high.   packing.
+    Q)
+    0..                                                            bypassed due to
+   8
+  .~
+                                                                   short-circuit
+    bJJ                                                            caused by
+  E                                                                packing failure.
+  8.:;q                                      (C)Refrigerant    (a) Non-condensable      Difference between     Recover
+                                                                   gas is intermixed    leaving water          refrigerant.
+                                                                   in refrigerant.      temperature and        Extract
+                                                               (b)Refrigerant is        temperature            non-condensable
+                                                                   over-change.         corresponding to       gas.
+                                                                                        condenser saturated
+                                                                                        pressure excessively
+                                                                                        large.
+                                             (D)Pressure       (a) Wrong                Inspect pressure       Adjust. it to correct
+                                                switch.            adjustment.          with a pressure        working pressure,
+                                                                                        gauge.                 but do not correct
+                                                                                                               designed regulating
+                                                                                                               pressure.
+
+
+                                                               -:34-

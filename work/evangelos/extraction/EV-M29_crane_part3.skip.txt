@@ -1,0 +1,42 @@
+EV-M29 Crane Manual (46b124d4-00000073.pdf) - Pages 221-321 (assigned scope)
+
+No genuine maintenance tasks with stated intervals were found in this page range.
+
+Content inventory for pages 221-321:
+- Pages 221-236: Section A (continued) - outline/assembly drawings: pump unit, oil tank unit assembly,
+  oil cooler unit assembly, hoisting controller assembly, luffing & slewing controller assembly,
+  valve unit assembly, hydraulic parts arrangement, hydraulic system/piping arrangement diagrams,
+  and hydraulic piping hose/fitting parts lists (purely bills of material with part numbers,
+  quantities, and material specs - no maintenance text).
+- Pages 237-311: Section B - detailed structural/assembly drawings and spare-parts lists for:
+  installation of pressure switches, manifold blocks 1-3, piston pump (A7VO250), piston motor
+  (A6V500/A2FM180), cartridge relief valves, manifold block relief valves, counter-balance valves
+  (single and double), pilot operated directional control valves (hoisting/luffing/slewing),
+  joystick valve, pressure reducing valve, solenoid operated valves, direct acting relief valves,
+  sandwich-plate reducing valves, pilot-operated shut-off valve, logic element/cover, check valves,
+  non-return (check) valve, line filter, and the dry-type negative-oil-pressure multi-disk hoisting
+  and luffing brakes (HNDB 805M-04 and HNDB 704M-09). These pages contain only structural/outside
+  drawings, parts lists (bill of materials with part numbers/material/quantity), specification
+  tables (pressure ratings, flow rates, static torque, weight), and one-time assembly/installation
+  notes (e.g., "carry out the pressure test after all bolts have been tightened", bolt tightening
+  torque values during assembly). None of these are recurring maintenance actions with a stated
+  interval - they are commissioning/assembly instructions or component specifications.
+- Pages 312-321 (end of file): Section C - Hose List tables giving hose type, length, and fitting
+  part numbers for every hydraulic hose in the piping arrangement (Dwg. Nos. 244319 and 221443).
+  Purely a bill of materials, no maintenance content.
+
+Section F "Test Result" (flagged in task instructions as likely pure commissioning data) does NOT
+appear anywhere in pages 221-321; the document's Section C (hose lists) runs through page 321, the
+final page of the 321-page file. No test-result/commissioning certificate pages were encountered in
+this scope.
+
+No "every X hours/months", "when pressure drop exceeds X", "before each use", or any other
+interval-bearing maintenance statement was found anywhere in this page range. Accordingly, no CSV
+rows were produced for this part of the extraction.
+
+Flag for human reviewer: if a reviewer later discovers that Section D (Electric Parts), Section E
+(Spare Parts & Tools List), or Section F (Test Result) were expected to appear before page 321 but
+are missing from this compilation, that would indicate the source PDF itself may be missing pages
+relative to the stated 6-section structure (A-F) - this was not something this extraction pass
+could resolve, since it was scoped strictly to pages 221-321 of the supplied file, which also happens
+to be the file's last page.

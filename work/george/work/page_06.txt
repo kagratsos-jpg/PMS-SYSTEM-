@@ -1,0 +1,47 @@
+                              2   3   4   5                       6                         7                  8
+
+
+
+
+A                                                                                                                             A
+
+
+
+
+B                                                                                                                             B
+
+
+
+                                               18    ELECTRIC HEATER
+                                               17    SIGHT GLASS
+                                               16    NAME PLATE
+                                               15    HIGH PRESSURE SWITCH
+c                                              14    REF. CHARGE PORT                                                         c
+                                               13    OIL CHARGE PORT FOR FAN
+                                               12    FUSIBLE PLUG
+                                               11    AIR FILTER                                 I77-0~9
+
+                                               10    EXPANSION VALVE
+                                                9    HIGH PRESSURE GAUGE
+D                                                                                                                             D
+                                                8    LOW PRESSURE GAUGE
+                                                7    CONTROL PANEL
+                                                6    SWITCH BOX
+                                                5    FAN MOTOR
+                                                4    FAN
+                                                3    EVAPORATOR
+E                                               2    CONDENSER                                                                E
+
+                                                     COMPRESSOR
+                                               No.                     NAME
+                                                TITLE   UAP-2HS4PL4/UAP-2HF4PL4                    SCALE      DATE
+                                                        UAP-2HS2PL4/UAP-2HF2PL4
+                                                            ASSEMBLY DRAWING                          NON      04.06.26
+                                                                          fr!!IT~
+                                                APPROVED              CHECKED       DESIGNED       T.No.                      F
+                                                     E.Fujita           E.Fujita     T.Kikugawa
+                                                                                                                     ******
+    08.05.09   llliiRilT.K.
+                                          A4                ~~~       /iJ ~ t?K it ~ 1±            DWG No.
+                                                                  USHIO REINETSU CO. LTD.                  PA02B404-R1 *'"
+                              2   3   4   5                       6                         7                  8

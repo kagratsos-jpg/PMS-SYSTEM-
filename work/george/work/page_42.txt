@@ -1,0 +1,74 @@
+State of                               Position           Cause of                Points of
+                    Trouble                                                                              CountermPasures
+trouble                                   of trouble             trouble                 diagnosis
+           3.1            3.1.1       CNNotdueto        (a)Cooling load is      Check if heat t:ource   Take m'K:essary
+           Both fan and   Airflow       trouble.           excessive.           is added, numbers       countermeasures.
+           compressor     rate is                                               of occupants
+           are            correct..                                             increase or windows
+           operative.                                                           or doors are left
+                                                                                open.
+                                                        (b)Air discharge        Inspect.                Rectij)'
+                                                            directions of
+                                                            plemun chamber
+                                                            are wrong, or
+                                                            position of
+                                                            ducting is wrong.
+                                                        (c) Cool air cannot
+                                                            be discharged
+                                                            evenly by
+
+   g
+   ·.-<                               (B)Expansion
+                                                            obstacles.
+                                                        (a) Bad adjustment.     Oin case gas leaks,     <)If expansion
+
+  i.s                                    valve.         (b)Gas leaks from .
+                                                            feeler tube.
+                                                                                  evaporator :inlet
+                                                                                  piping is frosted.
+                                                                                                          valve is wrongly
+                                                                                                          adjusted, adjust
+   '~
+                                                        (c) Feeler tube is      <)In case feeler tube     it, but do not
+    G'
+    ~                                                       wrongly held.         is wrongly held,        adjust it
+    0)
+    d
+                                                                                  compressor              lmm'K:essarily
+   ~
+    on                                                                            sometimes gives       <)Correct
+  ,§
+                                                                                  out abnormal            attachment of
+    §
+                                                                                  noise due to liquid     feeler tube.
+    "5
+   ,.D.
+                                                                                  hammer.               <)Replace feeler
+   ~·
+                                                                                                          tube ifitisoutof
+    §                                                                                                     order.
+   ~
+   0)
+    0..                               (C) Refrigerant   (a) Insufficient        Evaporator :inlet       <)Additionally
+   .iQ
+    on                                                     refrigerant          piping is frosted.        charge
+  ll                                                       charge.                                        refrigerant.
+  8eO
+                                                          an such a degree                               (Find leaking
+                                                           that low                                       points and
+                                                            pressure switch                               repair them)
+                                                           has not
+                                                           functioned.)
+                                      (D)(\mdenser      (a) Condenser           High pressure is        Check condenser,
+                                         and its           water flow rate      abnormally high.        piping, valves, and
+                                         related           is insufficient                              pump.
+                                         parts.             and water
+                                                           temperature is
+                                                           high.
+                                                        (b)Cooling tubes
+                                                            are stained.
+
+
+
+
+                                                        -:3()-

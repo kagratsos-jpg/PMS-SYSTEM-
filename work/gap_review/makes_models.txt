@@ -1,0 +1,392 @@
+=== BETTY 137
+  AC Alternator / Generator (brushless, synchronous, 4-pole) | Leroy-Somer LSA 43.2 / 44.2 - 4-Pole Alternator (SHUNT / AREP / PMG excitation variants), Doc. 3434 en - 06.2007/g
+  Air Breathing Apparatus (self-contained, positive pressure) | FAIN CO., LTD. - Doc. FA-13-01-009, Model RHZK5/30 / RHZK6/30 / RHZK6.8/30
+  Air Reservoir (compressed air receiver) | KangRim Heavy Industries Co., Ltd. - Main A/R Type AR19017V (3.5 m3, 2 sets/ship) / Aux. A/R Type AR04027V (0.25 m3) / Deck Service A/R Type AR16015V (2.0 m3)
+  Air Reservoir - fitted Safety Relief Valve | Korval - KSR-OL, KSR-CC, KSR-CL Safety Relief Valves (fitted to KangRim AR19017V / AR04027V / AR16015V air reservoirs, per drawing AR-SV-01)
+  Air-operated emergency quick-closing valve system (F.O./L.O. tank outlet shut-off valves + G/E F.O. shut-off valves, pneumatic globe/angle valves with spring-return air cylinder, control panel + air reservoir) | Berm Young Valve - Emergency Shut-off Valve (Air Operated Quick Closing Valve, e.g. AD J10015-0000 / AD J10050-0000, JIS 10K/16K 15A-300A); Control Panel w/ Air Reservoir AD-AR200-HMD6006; Pressure Switch AD-CB150-0020
+  Anchor Windlass (Central System Hydraulic - CSH) | TTS Marine GmbH (Kocks); Anchor Windlass Type 1905 (W1/W2), chain cable dia. 66mm grade 3, combined with driving winch Type 8812
+  Automatic Discharge Type Oil Purifier (Centrifugal Separator) for Fuel Oil/Lubricating Oil | Samgong-Mitsubishi SELFJECTOR, GENIUS Series
+  Axial Flow Fan | HI AIR KOREA Co., Ltd. (Type AKA(AQ) swing-out door / AWA(ADW) rigid type)
+  Ballast Water Treatment System (Electrolytic Type / BWMS) | Techcross Electro-Cleen (TM) System (ECS) - model family ECS150/300/450/600/1000
+  Ballast Water Treatment System (Electrolytic Type / BWMS) - ERMA FIRST | ABB ProcessMaster
+  Ballast Water Treatment System (Electrolytic Type / BWMS) - ERMA FIRST | ERMA FIRST FIT (Filtersafe automatic screen filter)
+  Ballast Water Treatment System (Electrolytic Type / BWMS) - ERMA FIRST | ERMA FIRST FIT (Filtrex filter)
+  Ballast Water Treatment System (Electrolytic Type / BWMS) - ERMA FIRST | ERMA FIRST FIT (HYDAC filter)
+  Ballast Water Treatment System (Electrolytic Type / BWMS) - ERMA FIRST | ERMA FIRST FIT (TRO sensor - Hach CLX-XT model)
+  Ballast Water Treatment System (Electrolytic Type / BWMS) - ERMA FIRST | ERMA FIRST FIT (TRO sensor - Xylem 9017 model)
+  Ballast Water Treatment System (Electrolytic Type / BWMS) - ERMA FIRST | ERMA FIRST FIT 75-3000 series (BWTS FIT Generic)
+  Ballast Water Treatment System (Electrolytic Type / BWMS) - ERMA FIRST | Industrial Scientific Ventis MX4 (portable H2 gas monitor)
+  Boiler Control Panel accessory | Digital Indicating Controller SDC40A
+  Boiler Control Panel accessory | Digital Indicating Controller SDC40A (Yamatake/Azbil DigitroniK)
+  Bundle of electrical control/protection component instruction & catalogue sheets for a ship's switchboard / motor starters (no single parent-machine cover page found in this file): Solid-state Timer, Molded-Case Circuit Breakers (MCCB), Magnetic Contactors, Thermal Overload Relays, small/large-frame contactors, and a marine fuse | OMRON H3BA-N solid-state timer; HYUNDAI MCCB HBE/HBS/HBH/HBL/HBX/HBD series; HYUNDAI Magnetic Contactor HMC 10-740 series & Thermal Overload Relay HOR series; HYUNDAI small/large-frame contactors; Marine SB-type fuse SB-C1
+  Cargo Handling Deck Crane | MacGregor (Cargotec Sweden AB) Type GLB3025-2/2425gr, hydraulic slewing pedestal deck crane - 4 identical units (Mfg No. 62510298-301, Crane 1-4)
+  Centrifugal Pump (Distillate Pump) | Teikoku Machinery Works, Ltd. - MSSm Type centrifugal pump, Type 40 x 3/4" MSSm / 40 x 1" MSSm
+  Centrifugal Pump (shipboard service pump, generic) | Shin Shin Machinery Co., Ltd. - generic "Centrifugal Pumps" Maintenance Guide (Doc. No. ED-11 series, Rev.0, Sep.01.2001)
+  Centrifugal Pump, vertical single-suction, submerged/tank-mounted (Main Lube Oil Pump) | Shin Shin Machinery Co., Ltd., Model MLO1 - used for Main L.O. Pump
+  Centrifugal Pump, vertical two-stage single-suction | Shin Shin Machinery Co., Ltd., Model SVF - used for Main Cooling S.W. Pump, F.W. Generator Ejector Pump, H.T. Cooling F.W. Pump, L.T. Cooling F.W. Pump
+  Coffee Machine (Coffee/Tea Brewer) | Animo M100
+  Composite Boiler | Kangrim MC3204P12
+  Composite Boiler (Exhaust Gas / Oil-fired Vertical Water Tube Boiler) | Kangrim MC3204P12 (vessel Hull S027-030, Hyundai Mipo Dockyard); Oil Burner: Volcano VJ-140-3
+  Composite Boiler accessory | Differential Pressure Transmitter A3 (Yamatake ST3000 Smart Transmitter)
+  Composite Boiler accessory | Differential Pressure Transmitter A3 (Yamatake ST3000)
+  Composite Boiler accessory | Feed Water Control Valve L9 (KORVAL pneumatic diaphragm control valve, 16K-25A)
+  Composite Boiler accessory | Feed Water Control Valve L9 (KORVAL)
+  Composite Boiler accessory | Safety relief valve V1
+  Composite Boiler accessory | Safety relief valve V1 (boiler safety valve, 20K-40/65A)
+  Composite Boiler accessory | Salinity Sensor L8 (Hanla Level STD-20)
+  Control Air Dryer (Refrigerated Type) | Kyung Nam Dryer Co., Ltd. - KADM-100
+  Deck Machinery - Anchor Windlass & Mooring Winch (combined) | TTS Marine GmbH (Kocks); Type 1905-8812 (combined anchor windlass/driving winch) and Type 8808/10 (mooring winch)
+  Deck Service Air Compressor | Atlas Copco MAS+ GA37-150-60 (oil-injected rotary screw compressor, air-cooled, 150 psi / 60 Hz)
+  Diesel Generator Engine - Alarm/Monitoring Instrumentation | Hyundai HiMSEN 5H17/28 engine monitoring system - Pressure Transmitter (all type)
+  Diesel Generator Engine - Alarm/Monitoring Instrumentation | Hyundai HiMSEN 5H17/28 engine monitoring system - Temperature Transmitter (all type)
+  Diesel Generator Engine - Auxiliary/Monitoring Equipment | Hyundai HiMSEN 5H17/28 (AMOT Controls thermostatic valve, Model B, internally sensed)
+  Diesel Generator Engine - Governor | Woodward UG (Dial)
+  Diesel Generator Engine - Turbocharger | ABB TPS44-61-F
+  Electric Baking Oven | Samjoo BK44
+  Electric Cooking Range | Samjoo ER441
+  Electric Deep Fat Fryer | Samjoo DF171
+  Electric Dish Washer | LF324 (Series LF)
+  Electric Hand Iron | Philips GC1830
+  Electric Meat Slicer | SMS-220 / SMS-260
+  Electric Potato Peeler | MPK5
+  Electric Refrigerator | 500TR
+  Electric Tilting Frying Pan | Samjoo FP35
+  Electric Toaster | BH-003B1
+  Electric Waste Disposer (Food Waste Disposer) | Disperator BS510 (500 EXCELLENT Series)
+  Emergency Fire Pump (centrifugal, self-priming, vacuum/air-ejector primer) | Shin Shin Machinery Co., Ltd., Model VF125 (Hull S027 / Hyundai Mipo Dockyard; the same PDF also bundles a Fresh Water Pump, model SHC40B, Application 02, not tabulated here)
+  Emergency Generator Engine (Doosan Infracore AD136/AD136T/AD136TI/AD086TI marine generator engine family) | Doosan Infracore (formerly Daewoo), Marine Diesel/Generator Engine models L136, L136T, L136TI, L086TI / AD136, AD136T, AD136TI, AD086TI
+  Engine Control Console / Bridge Control Console (Engine & Bridge Monitoring/Alarm Console) | Not stated in manual
+  Engine Room Overhead Travelling Crane | Oriental Precision & Engineering Co., Ltd. - Type NSD-2.0TON x 5.3m (ERC 2T x 5.3M, 2-speed)
+  Engine performance-monitoring instrument | Leutert Type 50Z1
+  Fixed CO2 Fire Extinguishing System (total flooding, for Engine Room and Cargo Holds) | NK Co., Ltd. - CO2 Fire Extinguishing System, Doc. No. SC-00-07-M-R4
+  Folding Hatch Covers | MacGREGOR (Cargotec Finland / DOKMAN), Folding Hatch Covers; MacGregor File No. 879-2010; Hyundai Mipo Dockyard Newbuilding No. 6040, DNV class
+  Free-Fall Lifeboat System (lifeboat, release gear, launching davit & winch) | Hyundai Lifeboats Co., Ltd. - Free Fall Lifeboat Type HDFN35 T/F (fitted with HB29D1 engine)
+  Fresh Water Generator (Shell & Tube Type) | DongHwa Entec (model/type not stated in manual text; see unit nameplate)
+  Fresh Water Pump (Application 02 of this document) | Shin Shin Machinery Co. Ltd - Centrifugal Pump, Model SHC40B
+  Fresh Water UV Sterilizer (with associated Fresh Water Mineralizing Filter) | JOWA AB, Model JOWA UV-4 (UV Sterilizer); JOWA F-300-2 (Mineralizing Filter, supplied with unit but not separately covered in this manual)
+  Grinding Machine | YoungKwang Machine Co., Ltd. - Model YKGV-255
+  Hot Water Calorifier - vertical storage tank & pump unit type (steam and electric heater), fresh water service | Dae Heung Tech Co., Ltd. (Busan, Korea) - Model DH-HS3L / Dwg DH-10010-E, 300L storage, 15kW electric heater + steam heating coil; Hull S027/028
+  Hydraulic Power Pack Station (supplies CSH deck machinery) | TTS Marine GmbH (Kocks); Power Pack Station Type 2.230, 2 sets/ship (P1+P2), 2x pump A10VO100DR per station, 2x 55kW e-motors, 1000 L tank
+  Impressed Current Cathodic Protection (ICCP) System | K.C. LTD. / KC1T COM630-4WNM (300A Power Supply Unit)
+  Internal Bearing Gear Pump | Shin Shin Machinery Co., Ltd. - generic "Internal Bearing Gear Pumps" Maintenance Guide (Doc. No. ED-10 series, Rev.0, Sep.01.2001) - covers Cylinder Oil Shifting Pump, L.O. Transfer Pump, Main L.O. Purifier Supply Pump, F.O. Supply Pump for M/E & G/E, F.O. Circulating Pump for M/E & G/E, G/E M.D.O. Flushing Pump, HFO Purifier Supply Pump, HFO Transfer Pump, M.D.O. Transfer Pump
+  M-31 Viscorator (Fuel Oil Viscosity Control System) | VAF Instruments Electronic Fuel Viscosity Controller (Publ. Nr. TIB-750-GB-0307; component of ViscoSense®/ViscoSense®2/Viscotherm® system)
+  M-31 Viscorator (Fuel Oil Viscosity Control System) | VAF Instruments ViscoSense®2 Viscosity Sensor & Interface Box (Publ. Nr. TIB-761-GB-0709)
+  M-58 3-Way Temperature Control Valve - Pneumatic Controller/Transmitter (OMC Series 80, 34 psi air supply) | OMC s.r.l. - Controllers/Transmitters Serie 80 (Man80ne, 03/2000)
+  M-58 3-Way Temperature Control Valve - Valve Body | BY Controls, Inc. - 2-Way/3-Way Control Valve (Rotary/Globe) with Diaphragm Actuator (DP/DG Series)
+  M/E F.O. Auto Backflushing Filter | Boll & Kirch Filterbau GmbH, Type 6.60.1 size 05
+  M/E L.O. Auto Backflushing Filter | Boll & Kirch Filterbau GmbH, Type 6.64.1.7, DN 100 - DN 150
+  Main Engine (2-stroke low-speed crosshead diesel engine) | A/B & T/G Starter
+  Main Engine (2-stroke low-speed crosshead diesel engine) | ABB Turbocharger, Type TPL73-B (Main Engine)
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Auxiliary Blower Electric Motor (Hyundai Marine Machinery Co.)
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Auxiliary Blower, Main Engine (Hyundai Marine Machinery Co., Ltd.)
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Combined Temperature Sensor, Keumyang Ind. Co., Ltd.
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Flow Switch, Keumyang Combined P.C.O Sensor with Alarm Monitor Box (P.C.O Non Flow Alarm Switch: ELS-3000)
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Hyundai-MAN B&W, Type S46MC-C
+  Main Engine (2-stroke low-speed crosshead diesel engine) | KOMECO Axial Vibration Monitor AVM-KM30-13 (User's Manual Ver 2.03)
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Kongsberg K-Chief 500 Engine Monitoring - Bearing Wear Condition Monitoring (BW Sensor PS-11 / Signal Converter GN-14) [Doc 344527/A]
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Kongsberg K-Chief 500 Engine Monitoring - Bearing Wear Condition Monitoring (PS-11 BW Sensor) [Doc 344527/A]
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Kongsberg MMT330 Water in Oil Sensor (P-MMT330/FE for HHI-EMD)
+  Main Engine (2-stroke low-speed crosshead diesel engine) | MAN B&W Alpha Lubrication Booster Unit
+  Main Engine (2-stroke low-speed crosshead diesel engine) | MAN B&W Alpha Lubricator System (707X-40C, MC Engines)
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Pneumatic Manoeuvring System, Main Engine (Hyundai-MAN B&W S46MC-C)
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Resistance Bulb (Platinum Thermometer), Main Engine (manufacturer not named on cover page)
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Schaller Automation VISATRON series VN93 (VN115/93, VN116/93, VN215/93) Oil Mist Detector
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Vestas Aircoil Charge Air Cooler (Cooler type LKMY-C2-1420-EK-100607), fitted on Hyundai-MAN B&W 6S46MC-C7, fresh water cooled
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Yurim YRTG (46MC-C) Turning Gear with Motor, Main Engine
+  Main Starting Air Compressor (reciprocating piston type) | HATLAPA V105 / L35 (Uetersener Maschinenfabrik GmbH & Co. KG / Hatlapa Hamworthy Marine Compressors); Serial Nos. 08.2584-1-1 and 08.2584-1-2
+  Marine Air Conditioning & Ventilation Plant (AHU) | HI AIR Korea DHC Radial Fan
+  Marine Air Conditioning & Ventilation Plant (AHU) | HI AIR Korea DHC Radial Fan (SKF SNL pillow-block, spherical roller/ball + cast-iron support sizes)
+  Marine Air Conditioning & Ventilation Plant (AHU) | HI AIR Korea DHC Radial Fan (ball-bearing sizes)
+  Marine Air Conditioning & Ventilation Plant (AHU) | HI AIR Korea HPB Air Handling Unit
+  Marine Air Conditioning & Ventilation Plant (AHU) | HI AIR Korea medium-press supply/exhaust system
+  Marine Auxiliary Diesel Engine (Generator Engine) | Hyundai HiMSEN H17/28
+  Marine Diesel Engine (inboard propulsion engine for the free-fall lifeboat, with reverse/reduction gearbox) - NOT the ship's emergency diesel generator engine | Hyundai Lifeboats Co., Ltd. - Marine Diesel Engine Type HB29D1 (manual also covers HB36D1), 3-cylinder, 25-29 PS
+  Marine Growth Prevention System (Impressed-current Anti-fouling System) | K.C. LTD. / Control panel KCIT COM 630/4WNM (KCAF/NM type); anodes KACU590 (Cu) and KAAL470 (Al)
+  Marine Provision Refrigerating Plant | BOCK FX3 (open compressor, provision refrigeration condensing units, 2 units/ship)
+  Mooring Winch / Driving-Warping Winch (Central System Hydraulic - CSH) | TTS Marine GmbH (Kocks); integrated driving winch Type 8812 (part of Combined Anchor- & Mooring Winch W1/W2, hydraulic motor A6VM80) and standalone Mooring Winch Type 8808/10 (M1/M2, hydraulic motor A6VM55)
+  Oily Water (Bilge) Separator | JOWA 3SEP (JOWA KOREA CO., LTD.) 5.0 m3/h Oily Bilge Water Separator
+  Package Type Air Conditioner / Unit Cooler (for Engine Control Room & Workshop) | HI AIR KOREA Co., Ltd., Model HIP-5WG (compressor: Danfoss Maneurop MTZ 64HM)
+  Plate Heat Exchanger (D/G M.G.O. Cooler) | APV (supplied by KPHE Corporation) - Type TR1, Model TR1-M14/1
+  Plate Heat Exchanger (gasketed, plate-and-frame) - Coolers: No.1&2 Central F.W. Cooler, H.T.F.W. Cooler, Main L.O. Cooler | KPHE Corporation (Busan, Korea) / APV plate technology - Models: A085 MGS7/3 (Central F.W. Cooler x2), QD30 MGS6/1 (H.T.F.W. Cooler), J092 MGS7/4 (Main L.O. Cooler); Hull S027
+  Portable Fire Extinguisher (6ltr Wet Chemical type) | FAIN CO., LTD. - Doc. FA-13-01-003 (6ltr Wet Chemical Portable Fire Extinguisher)
+  Portable Fire Extinguisher (Carbon Dioxide / CO2 type) | FAIN CO., LTD. (generic CO2 portable extinguisher, per BS5306-3:2000)
+  Portable Fire Extinguisher (Powder, Foam & Water type) | FAIN CO., LTD. (generic Powder/Foam/Water portable extinguisher, per BS5306-3:2000)
+  Provision Crane (hydraulic knuckle-boom deck crane) | Dongnam Marine Crane Co., Ltd. (DMC) Provision Crane, 2TON x 8.5M (DWG No. DHPV-02085-00)
+  Rescue Boat Launching Davit & Winch (with Life Raft Davit) | Oriental (Oriental Precision Co.) - Rescue Boat/Life Raft Davit & Winch, Dwg No. RD0000-091300/091400-0000 (for Hyundai Mipo Dockyard Hull S027-30,6009/10)
+  Rigid Rescue Boat System (lifeboat/rescue craft, with outboard engine and hook release gear) | Hyundai Lifeboats Co., Ltd. - Rigid Rescue Boat Type HDR 420 (Mercury 25 / Yamaha 25 outboard engine options)
+  Roller Ironer | I25-100
+  Rotary Flow Meter | Nitto / Compact Rotary Flow Meter, Type R (25mm) - manual MNV10251
+  Sewage Treatment Plant | IL SEUNG CO., LTD., Type ISS-25N (1,750 L/day); includes Jets Vacuumarator type 15MB-D macerator/vacuum pump units
+  Shaft Earthing Device (Propeller Shaft Grounding/Earthing System) | K.C. LTD. - Shaft Earthing Device, Ref. No. 4663/A (for intermediate shaft dia. Ø370mm), supplied for Hyundai Mipo Dockyard Hull No. S027
+  Shell & Tube Heat Exchanger (Heater/Cooler) - No.1&2 M/E&G/E H.F.O Heater, No.1&2 H.F.O Purifier Heater, No.1&2 L.O Purifier Heater, M/E Jacket Preheater, Dump/Drain Cooler | Mytec Co., Ltd. (Busan, Korea) - Shell & U-Tube Type Heat Exchanger, Doc. No. MYT-MA-UST-001 / MYT-MA-ST-001; Hull S027~033, H6009/010, H6040~042
+  Steering Gear System (Hydraulic, Ram-type) | F-22 (per vessel official equipment list); specific manufacturer/model not stated in this manual chapter
+  Stern Tube Seal (Stand-by Seal shaft sealing system) | Wartsila Japan Ltd. / Japan Marine Technologies - STAND-BY SEAL 4BL TYPE
+  Straightway control valve (ARI-STEVI 440/441) with electric thrust actuator (ARI-PREMIO) | ARI-Armaturen ARI-STEVI 440/441 (Fig. 440-446); actuator ARI-PREMIO
+  Trolley Fire Extinguisher (50kg Dry Powder type) | FAIN CO., LTD. - Doc. FA-13-01-002 (50kg Dry Powder Trolley Fire Extinguisher)
+  Trolley Fire Extinguisher (50ltr Foam type) | FAIN CO., LTD. - Doc. FA-13-01-001 (50ltr Foam Trolley Fire Extinguisher)
+  Tumbler Dryer | DAMS9
+  Universal / Planetary Mixer | BM20H (Planetary Mixer BM20)
+  Up-Right Drilling Machine | YoungKwang Machine Co., Ltd. - Model YKD-20
+  Valve Remote Control System | Damcos BRC Hydraulic Actuator
+  Valve Remote Control System | Damcos Hydraulic Valve Remote Control System
+  Valve Remote Control System | Damcos/Danfoss VPI Valve Position Indicator
+  Valve Remote Control System | HYDAC Bladder Accumulator SB330/SB400/SB550
+  Valve Remote Control System | Valve Position Transmitter Amplifier
+  Washer-Extractor (Washing Machine) | RS7 (R/RS 6-35 Series)
+  Waste Oil Incinerator | KangRim Heavy Industries Co., Ltd. - Model KFB-50
+  Water Boiler | Animo WKI10n
+  Water Ingress Detection/Alarm System | Hanla Level Co., Ltd. - HWID Series (Main Alarm Panel w/ AU-160D(W) 16-ch unit; optional AU-160R repeater; electrode-type level switches ELS-1ES-1FPT-C (open sensor) / HWDC-100 (sensor w/ chamber); I.S. barrier KFD2-ER-Ex1.W.LB)
+=== EVANGELOS 108
+  Air Conditioning Plant | Ushio Reinetsu Co., Ltd.
+  Air Conditioning Plant | Ushio Reinetsu Co., Ltd.; Compressor Mitsubishi MR-B6SS
+  Air Conditioning Plant | Ushio Reinetsu Co., Ltd.; Mitsubishi Electric MR-series compressor
+  Air Conditioning Plant | Ushio Reinetsu Co., Ltd.; Mitsubishi Electric MR-series compressor (4SS/4MS/4LS/6SS/6MS/6LS)
+  Air Conditioning Plant | Ushio Reinetsu Co., Ltd.; WGK-series Valve Motor Actuator (motor valve / 3-way valve NVK-M4014GL)
+  Automatic Backwashing Strainer - Generator Engine F.O. 3rd Filter | Kanagawa Kiki Kogyo Co., Ltd., K8FE Strainer, Type K8FE2VZS-W10-X
+  Automatic Backwashing Strainer - Main Engine F.O. 2nd Filter | Kanagawa Kiki Kogyo Co., Ltd., K8FE Strainer, Type K8FE3VAZS-W30-X
+  Automatic Discharge Type Oil Purifier (Centrifugal Separator) for Fuel Oil/Lubricating Oil | Mitsubishi Kakoki Kaisha, Ltd., Selfjector Genius-Series (SJ20G / SJ30G as applicable)
+  Auxiliary/Composite Boiler (Aalborg Industries GCS-19ST) | Aalborg Industries Composite Boiler, Type GCS-19ST
+  Ballast Control Panel (Color LCD Touch Panel remote valve control system) | Nakakita Seisakusho Co., Ltd., Ballast Control Panel
+  Ballast Control Panel (Color LCD Touch Panel remote valve control system) - DC Source Units | Nakakita Seisakusho Co., Ltd., Ballast Control Panel
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / Drager
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / Fabrotech
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / Filtersafe
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / Griffco
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / Iwaki
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / Optek-Sensors AF26
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / Plastomatic
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / S&K
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / Vegason 61
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / Wager
+  Ballast Water Treatment System (Ecochlor Chlorine Dioxide Type / BWMS) | Ecochlor, Ecochlor Tanker (ET) variant / Yokogawa
+  Cathodic Protection System (Ballast Tanks) | Nippon Corrosion Engineering (NCE), Zn anode type LNZ-70H
+  Continuous Backwashing Strainer - Main Engine L.O. Inlet Filter | Kanagawa Kiki Kogyo Co., Ltd., K8E Strainer, Type K8E7SNO-S40LE-X
+  Control Air Dryer (Refrigerated/Membrane Type) | Nihon Seiki Co., Ltd., Type NI-HMD20-4BF (Membrane Air Dryer Kit)
+  Control Air Dryer - Compressed Air Filter | Hankison, Model NI(grade)-06 through NI(grade)-23 (use the specific grade shown if stated)
+  Control Air Operated Butterfly Valve for F.O. Line | Tomoe Valve Co., Ltd., Model 302Y-3GA/3GD
+  Diesel Generator Engine - Air Pressure Reducing Valve | Type DSR25 (maker not stated in manual)
+  Diesel Generator Engine - Air Starter | Ingersoll-Rand, Type ST499
+  Diesel Generator Engine - Automatic Self-Cleaning Filter | Filtrex, Type ACP
+  Diesel Generator Engine - Flexible Coupling | Daihatsu Daibratec Mesh-Spring Coupling
+  Diesel Generator Engine - Lube Oil Pump | IMO AB, Screw Pump, Type ACD
+  Diesel Generator Engine - Lubricating Oil Filter | Daihatsu, Centrifugal Lube Oil Filter, Type GF-2
+  Diesel Generator Engine - Starting Air Valve | Ingersoll-Rand, Type SRV125
+  Diesel Generator Engine - Starting Air Valve | Ingersoll-Rand, Type SRV125/SRV150
+  Diesel Generator Engine - Starting Air Valve | Ingersoll-Rand, Type SRV150
+  Electric-Hydraulic Deck Crane | IKNOW Machinery, 30 Ton x 26 M/R
+  Electric-Hydraulic Deck Crane - Electric Parts | IKNOW Machinery, 30-Ton Deck Crane (Electrical System)
+  Emergency Fire Pump (Vertical Centrifugal, Self-Priming System) | Naniwa Pump Mfg. Co., Ltd., Model FFV-100D with VK-20NB
+  Emergency Generator Engine (air-cooled diesel engine) | Deutz AG, Type BF6L913, 100kVA Emergency Engine Generator Set (genset built by Mitsui Zosen Machinery & Service, Inc.)
+  Engine Room Overhead Travelling Crane | Toyo Hoist Mfg. Co., Ltd., 3 Ton Overhead Crane, Type SS-3T
+  F.O. Hose Prov. & Small Mach. Parts Hydraulic Davit (1.6T x 4.0mR) | Kyoritsu Kikai Co., Ltd.
+  Flow Meter (service not specified on this page - generic Instruction Manual section) | Nitto Seiko Co., Ltd., Rotary Flow Meter, Model RSA0040A0DD120010010R
+  Flow Meter (service not specified on this page) | Flow Meter (rotary piston type), manufacturer per specification sheet
+  Flow Meter (service not specified on this page) - note: electronic/intelligent indicator type (installed units per spec sheet have no electronic transmitter fitted) | Flow Meter (rotary piston type), manufacturer per specification sheet
+  Folding Steel Hatch Cover | Nakata Mac Corporation
+  Folding Steel Hatch Cover - Oil Hydraulic Cylinder | Nakata Mac Corporation
+  Free Fall Life Boat Davit | Mansei Inc. / Davit International, Model D-FH.65
+  Fresh Water Generator (Shell & Tube Type) | Sasakura Engineering Co., Ltd., Type KM20
+  Fresh Water UV Sterilizer (with associated Fresh Water Mineralizing Filter) | Nippon Control's Co., Ltd., Type L-N101F
+  Fresh Water UV Sterilizer - Water Filter | Nippon Control's Co., Ltd.
+  Grab Bucket (Cargo Grab) | Tobu Jukogyo, Model RSHC-120/60X5 (30T, 12/6 m3, radio-controlled opening type)
+  Heat Exchanger (Coolers/Heaters) | Alfa Laval Plate Heat Exchanger Unit Type M10-BFM (H.No. 10537/10538)
+  Heat Exchanger (Coolers/Heaters) | Yamashina Seiki Atmospheric Condenser & M/E Jacket Pre-Heater (H.No. 10538)
+  Heat Exchanger (Coolers/Heaters) | Yamashina Seiki Atmospheric Condenser (DCH2F-8B12) & M/E Jacket Cooling F.W. Pre-Heater (FHH2F-2B8) (H.No. 10538)
+  High Pressure CO2 Fire Extinguishing System | Air Water Safety Service Inc.
+  Hydraulic Power Unit (Deck Machinery Pump Station) | Kawasaki K3VL Hydraulic Pump
+  Hydraulic Power Unit (Deck Machinery Pump Station) | Kawasaki K3VL Hydraulic Pump / Motor
+  Hydraulic Power Unit (Deck Machinery Pump Station) | Kawasaki Precision Machinery Oil Cooler (Shell and Tube Heat Exchanger) C-LOBA-870F40
+  Hydraulic Power Unit (Deck Machinery Pump Station) | Kawasaki Precision Machinery Return Filter Model FRs
+  Hydraulic Power Unit (Deck Machinery Pump Station) | Nippon Pusnes Pump Station Type N2K x 140k
+  Hydraulic Power Unit (Deck Machinery Pump Station) | Nippon Pusnes Pump Station Type N2K x 140k (Kawasaki K3VL pump)
+  Incinerator | Sunflame OSV-600SAI
+  Inside Bearing Gear Pump (generic type — specific shipboard service not stated in this document) | Taiko Kikai Industries Co., Ltd., Types NHG/NHGH/HHB/HHC/HG/VG
+  Intermediate Shaft Bearing | KEMEL KMF-400 (Forced Lub Type)
+  Local Application Fire Fighting System (Low Pressure Water-Based Micro Fog Unit) | Yamato Protec Corporation, Micro Fog Unit
+  Local Application Fire Fighting System - Low Pressure Water Pump Unit | Naniwa Pump Mfg. Co., Ltd., Motor Driven Centrifugal Pump, Model BHR/CRD
+  Main Engine (2-stroke low-speed crosshead diesel engine) | Kawasaki-MAN B&W, Type 6S50MC-C7 (Eng. No. 8349, H.No. 10538)
+  Main Engine - Air Driven High-Pressure Tool Pump | Hanmi, Type AHP-2000
+  Main Engine - Alarm/Monitoring Instrumentation (Axial Vibration Monitor) | Nabtesco Corporation, Type AVM-KM30-13 (Axial Vibration Monitor)
+  Main Engine - Camshaft/Timing Chain Drive | Tsubakimoto Chain Co., Marine Diesel Engine Roller Chain
+  Main Engine - Cylinder Lubricator | Yamashina Seiki (YASEC) "B&W TYPE" Cylinder Lubricator, Type-TLDCN for MC-C
+  Main Engine - Cylinder Lubricator | Yamashina Seiki (YASEC) Non-Flow Alarm Device (Proximity Sensor type) for Cylinder Lubricator
+  Main Engine - Exhaust Valve & Seat Grinding Machine (tool) | KHI (Kawasaki Heavy Industries), Grinding Machine III for L/S 50MC/50MC-C
+  Main Engine - Exhaust Valve & Seat Grinding Machine (tool) | Yamashina Seiki (YASEC) Exhaust Valve Spindle & Seat Grinding Machine, Type L/S 50MC/50MC-C
+  Main Engine - Fuel Valve Test Stand (tool) | Fujikin Incorporated, Engine Fuel Injection Valve Tester (for Engine Type S46MC-C / S50MC-C)
+  Main Engine - Turbocharger | ABB Turbo Systems Ltd., Type TPS48-61-D/E
+  Main Lube Oil Pump (Motor-Driven Tank Mount Centrifugal Pump) | Naniwa Pump Mfg. Co., Ltd., Tank Mount Centrifugal Pump (TOM)
+  Main Starting Air Compressor (reciprocating piston type) | Tanabe Pneumatic Machinery Co., Ltd., Type H-64 (vertical 2-stage water-cooled, 2 sets/ship)
+  Marine Auxiliary Diesel Engine (Generator Engine) | Daihatsu Diesel Mfg. Co., Ltd., Type 5DK-20
+  Marine Growth Prevention System (Impressed-current Anti-fouling System) | The Nippon Corrosion Engineering Co., Ltd., "DEFOURON" System, Type CASQ-2A
+  Marine Vent. Fan (Axial Flow Fan - Steering Gear Rm. Supply / Galley Exhaust / Galley Supply) | Onishi Electric Industry Co., Ltd., 3SM4 Series
+  Motor-Driven Centrifugal Pump (generic type — specific shipboard service not stated in this document) | Naniwa Pump Mfg. Co., Ltd., Motor-Driven Centrifugal Pump
+  Multiplex Transmission Type Water Ingress Alarm System | Seamate Inc., Model SEM-DS Series
+  Oil Hydraulic Equipment (Ballast Line Valve Remote Control) | Nakakita Seisakusho Co., Ltd. - Air Acting Piston Pump
+  Oily Water (Bilge) Separator | Taiko Kikai Industries Co., Ltd., 15ppm Bilge Separator, Type USH-20
+  Oily Water (Bilge) Separator - 15ppm Bilge Alarm / Oil Concentration Detector | Fellow Kogyo Co., Ltd., FOCAS-1800 Oil Concentration Detector
+  One-Screw Pump (generic type — specific shipboard service not stated in this document) | Taiko Kikai Industries Co., Ltd., Type HNP
+  Package Type Air Conditioner / Unit Cooler (for Engine Control Room & Workshop) | Ushio Reinetsu Co., Ltd., Type UAP-2HS4PL4
+  Packaged Air Conditioner for Galley | Ushio Reinetsu Co., Ltd. - Marine Type Packaged Air Conditioner, models UAP-1~7 / UAPG-1~7 / UAPG-W1~7 / UAPG-R1~7 (R404A)
+  Piston Pump (generic type - specific shipboard service not stated in this document) | Taiko Kikai Industries Co., Ltd., Types PD/LD
+  Refrigerating Provision Plant | Ushio Reinetsu Co. Ltd. (Compressor Instruction for Ref. Prov. Plant)
+  Refrigerating Provision Plant | Ushio Reinetsu Co. Ltd. (R404A system)
+  Rescue Boat / Life Raft Combined Davit | Mansei Inc., Model SR-2
+  Sewage Treatment Plant | Taiko Kikai Industries Co., Ltd., Type SBH-25
+  Shaft Earthing Device | Nippon Corrosion Engineering Co. Ltd. Shaft Grounding Assembly P/N 37006-X
+  Shaft Earthing Device | Nippon Corrosion Engineering Co. Ltd. Shaft Grounding Assembly P/N 37006-X (incl. Shaft-Hull Millivoltmeter P/N 36828)
+  Shaft Earthing Device | Shaft-Hull Millivoltmeter P/N 36828
+  Solenoid Valve (3-Port, pilot-operated, hydraulic circuit directional control) | SMC Corporation, Type VP542-*DE1-03A-X507 (VP(A)300/500/700 Series)
+  Steam Trap (Free-Float Type) | TLV Co., Ltd., JX Series Free-Float Steam Trap
+  Steering Gear (Rotary Vane Type) | Japan Hamworthy, Model J3-85T-MV
+  Stern Tube Seal | KEMEL Compact Seal DX-530
+  Temperature Regulating Valve (associated with Calorifier/Fresh Water Heater system) | VENN CO., LTD., Model TD-8 (and variants TD-8L/TD-8A/TD-8AL)
+  Three-Rotor Screw Pump (generic type — specific shipboard service not stated in this document) | Taiko Kikai Industries Co., Ltd., Types MSD/MSD-H
+  Valve Position Indicator (flowmeter-type, open/shut indicator for oil hydraulic actuator line) | OVAL Corporation, Model NPI 45 (NPI45B10 Open-Shut Transmitter)
+  Windlass | Nippon Pusnes, Windlass type G-CU/H-CU/I-CU
+  Windlass / Mooring Winch | Nippon Pusnes NS130HW / I-18CU
+=== GEORGE 144
+  Accommodation/Galley A/C Plant | BOCK HA/HG 4,5 series compressor
+  Accommodation/Galley A/C Plant | BOCK HA/HG series compressor
+  Accommodation/Galley A/C Plant | BOCK HGX5/945-4S compressor
+  Accommodation/Galley A/C Plant | BOCK HGX5/945-4S compressor / R-404A system
+  Accommodation/Galley A/C Plant | BOCK HGX5/945-4S compressor / USHIO UAD-22SSSB4
+  Accommodation/Galley A/C Plant | BOCK HGX5/945-4S compressor, FREOL a68N oil
+  Accommodation/Galley A/C Plant | BOCK compressor, FREOL a68N refrigeration oil (4.5 liters charged)
+  Accommodation/Galley A/C Plant | BOCK/USHIO compressor, OHS/FNS-type pressure switches (Saginomiya)
+  Accommodation/Galley A/C Plant | Condenser RSC-22HF4
+  Accommodation/Galley A/C Plant | Condenser RSC-22HF4 (Shell & Finned Tube type)
+  Accommodation/Galley A/C Plant | Oil protection control type OHS (Saginomiya)
+  Accommodation/Galley A/C Plant | R-404A dryer filter
+  Accommodation/Galley A/C Plant | R-404A refrigeration system
+  Accommodation/Galley A/C Plant | R-404A refrigeration system / condenser
+  Accommodation/Galley A/C Plant | USHIO REINETSU UAD-22SSSB4 / BOCK HGX5/945-4S
+  Accommodation/Galley A/C Plant | USHIO REINETSU UAD-22SSSB4 / Condenser RSC-22HF4
+  Accommodation/Galley A/C Plant | USHIO REINETSU UAD-22SSSB4 central unit
+  Accommodation/Galley A/C Plant | USHIO REINETSU UAD-22SSSB4 central unit / BOCK HGX5/945-4S compressor (R-404A, 35 kg charge)
+  Accommodation/Galley A/C Plant | USHIO REINETSU UAP-1~7 / UAPG-1~7 packaged A/C units (R-404A / R-22)
+  Accommodation/Galley A/C Plant | USHIO REINETSU UAP-1~7 packaged A/C units
+  Accommodation/Galley A/C Plant | USHIO REINETSU UAP-1~7 packaged A/C units (R22/HFC134a/R404A)
+  Accommodation/Galley A/C Plant | USHIO UAD-22SSSB4 central A/C unit / BOCK compressor
+  Accommodation/Galley A/C Plant | USHIO UAD-22SSSB4 central unit
+  Accommodation/Galley A/C Plant | USHIO UAD-22SSSB4 central unit (steam heating)
+  Accommodation/Galley A/C Plant | USHIO UAD-22SSSB4 central unit / BOCK compressor
+  Auxiliary Boiler | Miura GK series
+  Auxiliary Boiler | Miura GK series (per Manual for Water Treatment)
+  Ballast Control Panel | Nakakita Seisakusho NP145 Oval Valve Position Indicator (Open-Shut Indicator)
+  Ballast Control Panel | Nakakita Seisakusho NS-967F Air Purge Type Liquid Level Gauge
+  Ballast Control Panel | Nakakita Seisakusho Oil Hydraulic Remote Control System
+  Ballast Control Panel | Nakakita Seisakusho Oil Hydraulic Remote Control System (Solenoid Valve NS692RT-6-ACB/AGB)
+  Ballast Water Treatment System (Electrolysis Type / BWMS) | ERMA FIRST FIT
+  Ballast Water Treatment System (Electrolysis Type / BWMS) | ERMA FIRST FIT (Filtrex)
+  Ballast Water Treatment System (Electrolysis Type / BWMS) | ERMA FIRST FIT (Flow Meter: ABB ProcessMaster)
+  Ballast Water Treatment System (Electrolysis Type / BWMS) | ERMA FIRST FIT (HYDAC)
+  Ballast Water Treatment System (Electrolysis Type / BWMS) | ERMA FIRST FIT (TRO: HF CLX-XT)
+  Ballast Water Treatment System (Electrolysis Type / BWMS) | ERMA FIRST FIT (TRO: Xylem 9017)
+  Bilge Water Separator (Oily Water Separator) | Fellow Kogyo FOCAS-2000
+  Bilge Water Separator (Oily Water Separator) | Taiko Kikai USH-10/20/50
+  Bilge Water Separator (Oily Water Separator) | Taiko Kikai USH-20
+  Calorifier Unit | Harison Sangyo CFT-300X-S
+  Cargo/Deck Crane | Mitsubishi Heavy Industries V6 Series Deck Crane (SWL 30.5t x 24m(R) / 30.5t x 26m(R), MFG designation HDC)
+  Centrifugal Pump | Taiko Kikai (General Centrifugal Pumps, EMCE/EMC/VSE(-S)/ESCE/TMC/TMV/2MFX series)
+  Centrifugal Pump | Taiko Kikai C1T-200S (Centrifugal Type Lubricating Oil Pump, C1T/C2T series)
+  Control Air Dryer | Nihon Seiki (Hankison) Grade HN activated carbon filter
+  Control Air Dryer | Nihon Seiki (Hankison) NI(Grade)-06 to NI(Grade)-23 compressed air filters
+  Control Air Dryer | Nihon Seiki (Hankison) NI(Grade)-06 to NI(Grade)-23 compressed air filters, Grades CN/TN/AN/UN
+  Control Air Dryer | Nihon Seiki (Hankison) filters with Liquid Level Sight Glass
+  Control Air Dryer | Nihon Seiki NI-HMD20-4BF
+  Control Air Dryer | Nihon Seiki NI-HMD20-4BF (Membrane Dryer)
+  Control Air Dryer | Nihon Seiki NI-HMD20-4BF / prefilter NI-AN1-15A-OPL
+  Control Room Packaged Air Conditioner | Ushio Reinetsu UAP-2HS4PL4
+  Diesel Generator Engine (Yanmar Marine Auxiliary Engine) | Yanmar, Model 6EY18L/6EY18AL
+  Diesel Generator Engine (Yanmar Marine Auxiliary Engine) - Turbocharger (MET/MHI) | Yanmar, Model 6EY18L/6EY18AL
+  Emergency Air Compressor | Matsubara Iron Works Ltd., Model MG78A
+  Emergency Fire Pump | Ishii Machinery Works Co., Ltd. - Pump Type 125-CSB7-FN (also marked 125-CSB7-N/125-CSB7-FMN), c/w Nash-type Vacuum Pump Type NP (priming); Driver: Electric Motor (TAIYO, 18.5kW, 3500rpm, 440V/60Hz 3-phase) - motor-driven, not diesel
+  Emergency Generator Engine | DEUTZ F6L912 Air Cooled Diesel Engine
+  Emergency Generator Set | Cummins Generator Technologies UC.M224F1
+  Emergency Shut-off Valve | Niikura Kogyo ESA(G)-
+  Engine Room Crane | Sekigahara ERC Hoist (2 ton)
+  Engine Room Crane | Sekigahara ERC Hoist (2 ton) EGL-20D/EEL-20D
+  Engine Room Crane | Sekigahara Hoisting gear box 2-6 ton
+  Engine Room Crane | Sekigahara Hook block
+  Engine Room Crane | Sekigahara MAA-2t (2 ton)
+  Engine Room Crane | Sekigahara MAA-2t Engine Room Crane
+  Engine Room Crane | Sekigahara Wire rope & open gear
+  Engine Room Crane | Sumitomo Cyclo Drive (gearmotor/reducer)
+  Engine Room Crane | Sumitomo FB brake
+  Engine Room Crane | Sumitomo FB brake (FB-01A1/02A1/05A1 etc.)
+  Engine Room Crane | Sumitomo FB brake (Outdoor type)
+  Fixed CO2 Fire Extinguishing System | 
+  Fixed CO2 Fire Extinguishing System | 82.5L CO2 Cylinder, full mass approx. 150kg
+  Fixed CO2 Fire Extinguishing System | Air Water Safety Service Inc.
+  Fixed CO2 Fire Extinguishing System | Air Water Safety Service Inc.; 55 x 82.5L CO2 Cylinders
+  Fixed CO2 Fire Extinguishing System | Air Water Safety Service Inc.; 55 x 82.5L CO2 Cylinders (Cylinder valve K85-50.0, VTI type), 55.0kg CO2 per cylinder, total system capacity approx. 3025kg CO2, 3 manifolds (S-WDS 4-cyl, S-WU12 11-cyl, S-WU20 20-cyl x2)
+  Fixed CO2 Fire Extinguishing System | Air Water Safety Service Inc.; 55 x 82.5L CO2 Cylinders, 55kg CO2 each
+  Fixed CO2 Fire Extinguishing System | Cylinder valve hexagonal set screw, torque 10.5N·m
+  Flow Meter & Mist Separator | Eiwa Corporation (Mist Separator/Air Line Filter AM350C)
+  Flow Meter & Mist Separator | Eiwa Corporation / Akatuki Seiki Ltd. (Electronic Oil Flowmeter FGBB423BAL/FGBB631BDL/FGBB835BDL)
+  Flow Meter & Mist Separator | Eiwa Corporation / Akatuki Seiki Ltd. (Electronic Oil Flowmeter)
+  Flow Meter & Mist Separator | Eiwa Corporation / Akatuki Seiki Ltd. (Electronic Oil Flowmeter, intelligent-type indicator)
+  Fresh Water Generator | Miura WM-15DK (15 t/day)
+  Fresh Water UV Sterilizer | Uzushio Electric Co. Ltd. / Model USS-1K
+  Fresh Water UV Sterilizer | Uzushio Electric Co. Ltd. / Model USS-1K (1 kl/hour sterilizing capacity)
+  Gear Pump | Taiko Kikai (Inside Bearing Gear Pump, NHG/NHGH/HHB/HHC/HG/VG series)
+  Generator Engine F.O. 2nd Strainer | Kanagawa Kiki
+  Generator Engine F.O. 2nd Strainer | Kanagawa Kiki (Notch Wire Type KO Strainer; KOF type)
+  Hand Pump Unit (L.O. Sump Tank) | Nakakita (sub-component: OVAL/Valve Position Indicator NPI45)
+  Hatch Covers | IWAKITEC Folding Type Steel Hatch Cover (dwg HF-1001/HF-1401)
+  Hydraulic Power Pack (Deck Machinery) | 70 kW x 2 Hydraulic Power Unit
+  Hydraulic Power Pack (Deck Machinery) | 70 kW x 2 Hydraulic Power Unit (MK Pump MKV-11H-RFA-P11)
+  Hydraulic Power Pack (Deck Machinery) | 70 kW x 2 Hydraulic Power Unit - Oil Cooler HK244B-5.5-2003
+  Hydraulic Power Pack (Deck Machinery) | 70 kW x 2 Hydraulic Power Unit - Return Filter Model FR (FRE20-10P20F)
+  Hydraulic Power Pack (Deck Machinery) | Counter Balance Valve (fitted to control valve MP41 assembly)
+  Hydraulic Power Pack (Deck Machinery) | MK Pump Constant Pressure Controller P11 (MKV-11)
+  Hydraulic Power Pack (Deck Machinery) | Oil Pump MKV-11H-RFA-P11 (MK Pump) / RMM-210 Oil Motor
+  Intermediate Shaft Bearing | Wartsila FL-Series Type-B (Forced Lube System)
+  Jet Filter (fuel oil, FO/HFO/MGO service) | Fuji Filter, Jet Filter FJSA/FJMA/FJVA/FJLA/FJXA type
+  Jet Filter (fuel oil, FO/HFO/MGO service) | Solenoid valve manufacturer (unspecified)
+  Jet Filter (fuel oil, FO/HFO/MGO service) | Ueda Seisakusho, differential pressure switch DPU72-03-RC2-M
+  Jet Filter (fuel oil, FO/HFO/MGO service) | Valve Automation Company, HQ-Series Electric Actuator
+  Jet Filter (fuel oil, FO/HFO/MGO service, upstream of high-pressure fuel pump/purifier) | Fuji Filter, Jet Filter FJSA/FJMA/FJVA/FJLA/FJXA type
+  Lifeboat/Rescue Boat/Davit | Davit (Manufacturer not stated)
+  Lifeboat/Rescue Boat/Davit | Davit Winch (Manufacturer not stated in this manual - see separate Davit Manufacturer's Operations Manual)
+  Lifeboat/Rescue Boat/Davit | JX-1 Hook Release System
+  Lifeboat/Rescue Boat/Davit | JX-1 Hook Release System (Jiangsu Jiaoyan)
+  Lifeboat/Rescue Boat/Davit | JY-QFP-5.25
+  Lifeboat/Rescue Boat/Davit | JY-QFP-5.25 (Jiangsu Jiaoyan Marine Equipment)
+  Lifeboat/Rescue Boat/Davit | YANMAR 3JH25A/3JH30A
+  Lifeboat/Rescue Boat/Davit | YANMAR 3JH30A
+  Local Application Fire Extinguishing System | Softex
+  Main Air Compressor | Tanabe H-63/64/264/73/74/273/274/373/374
+  Main Engine (Mitsui MAN B&W S46MC-C) | Mitsui MAN B&W, S46MC-C
+  Main Engine L.O. 2nd Strainer | Kanagawa Kiki, KSE Strainer (K8E7SNH-S40LE-X, manual backwashing type)
+  Oil Heater | Kajiwara Iron Works, Pin Tube & Coil Tube Type Oil Heater
+  Oil Purifier (Centrifugal Separator) | Mitsubishi Kakoki SELFJECTOR
+  Oil Purifier (Centrifugal Separator) | Mitsubishi Kakoki SELFJECTOR (Automatic GSH-1 / HI DENS specification)
+  Oil Purifier (Centrifugal Separator) | Mitsubishi Kakoki SELFJECTOR (Genius-Series SJ10G/GH-SJ150G/GH)
+  Oil Purifier (Centrifugal Separator) | Mitsubishi Kakoki SELFJECTOR (Manual GAP-11 / Automatic GBC-1, GBC-2)
+  Piston Pump | Taiko Kikai LD-2NX (Piston Pump, PD/LD series)
+  Plate Type FW Heater | Harison Sangyo HSF16-FG-S
+  Refrigerating Provision Plant | 
+  Refrigerating Provision Plant | BOCK (Compressor OEM manual - HG 22 P series, applicable to HGX22e)
+  Refrigerating Provision Plant | BOCK HGX22e/160-4S (Semi-hermetic compressor)
+  Refrigerating Provision Plant | BOCK UWC-204(16) Shell & Finned Tube Condenser
+  Screw Pump | Taiko Kikai HNP-301 (One Screw Pump, HNP series)
+  Sewage Treatment Plant | Taiko Kikai Industries Ship-Clean, Type SBH-25
+  Shipboard Incinerator | Miura (waste oil feed - Trochoid Pump supplement manual)
+  Shipboard Incinerator | Miura BGW-N-A (BGW-20N-A/30N-A/50N-A)
+  Steam Trap Unit | Harison Sangyo (Motoyama Eng. Works Model No.62F/62S "UNITRAP", Bulletin No. MCE-H6606)
+  Steering Gear | Mitsubishi Heavy Industries SFC-60 (T6C vane pump), S/N 10808
+  Stern Tube Bearing & Seal | Wartsila Lip Type Stern Tube Seal and Bearing
+  Stern Tube Bearing & Seal | Wartsila OLS4
+  Stern Tube Bearing & Seal | Wartsila OLS4 Stand-by Seal
+  Stern Tube Bearing & Seal | Wartsila OLS4-P (Ø480)
+  Water Ingress Alarm System | Uzushio Electric Co. NWIM-AP5 (NWIM-AP* series), Water Ingress Monitoring System for Bulk Carriers
+  Windlass/Mooring Winch | Control Valve MP41-F08-8C-PCH3 (windlass) / MP41-F08-7C-PC (mooring winch)
+  Windlass/Mooring Winch | Counter Balance Valve (fitted with MP4 control valve assembly)
+  Windlass/Mooring Winch | Marol Remote Control System PR-30V / MR-30
+  Windlass/Mooring Winch | Mitsubishi 122.5 kN x 15 m/min Hydraulic Mooring Winch (M3, M4)
+  Windlass/Mooring Winch | Mitsubishi 188.2 kN x 9 m/min Hydraulic Windlass (W1, W2)
+  Windlass/Mooring Winch | Mitsubishi Hydraulic Deck Machinery
+  Windlass/Mooring Winch | Mitsubishi Hydraulic Deck Machinery (Windlass/Winch)
+  Windlass/Mooring Winch | Mitsubishi Hydraulic Windlass / Mooring Winch

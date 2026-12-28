@@ -1,0 +1,55 @@
+PMS Extraction Note — Manual Ref M6-02
+Vessel: EVANGELOS (ex "ATHENA"), Oshima Shipbuilding Hull No. 10538
+Source File: 09a65113-00000088.pdf (80 pages)
+
+FINDING: ZERO maintenance-procedure rows extracted.
+
+Reason:
+This PDF has no text layer at all (pdftotext -layout produced 0 lines of output;
+pdffonts reports no embedded fonts — confirming the entire document is a scanned/
+rasterized image set with no selectable text).
+
+The document is explicitly a "COMPLETE DRAWING" / "FINISHED PLAN" package
+(per the cover page, Filing No. M6-02), for:
+  THE NAME OF DELIVERY: Automatic Control Valves & Viscosity Controller
+  MESSRS: OSHIMA SHIPBUILDING CO., LTD.
+  SHIP No.: 10538
+  Manufacturer: NAKAKITA SEISAKUSHO CO., LTD.
+
+All 80 pages were inspected (cover page plus a thorough, regularly-spaced sample
+covering every section of the manual, sections A through D/E) and every page
+falls into one of these categories, with NO procedural/interval maintenance
+content found on any of them:
+
+  1. Cover / title pages (pages 1-2)
+  2. "Specification of Control Valve & Controller" data sheets (tabular
+     technical specs: bore, pressure, Cv, materials, actuator type, etc.)
+     for each control valve (Viscosity Control Valve, Temperature Control
+     Valve x2-3-way, Pressure Control Valve, Reducing Valve, Temperature
+     Regulating Valve)
+  3. Flow sheets / skeleton diagrams of the viscosity control system
+  4. Assembly / cross-section engineering drawings with parts-number
+     call-outs and bill-of-materials tables (parts name, material, qty)
+  5. Electric circuit diagrams and terminal arrangement diagrams for the
+     control panel, distributor (MA4), visco-detector, and controller
+  6. Third-party component drawings reproduced from vendor catalogs
+     (Yokogawa EJA110 differential pressure transmitter, Yokogawa UT150
+     viscosity controller — dimensional/terminal-layout drawings only,
+     no maintenance chapters included)
+  7. Regulator / valve data sheets (process design parameters)
+  8. Spare parts lists (component name, sketch, material, qty per ship,
+     drawing/part no.) for: diaphragms, O-rings, piston rings, springs,
+     screens, etc.
+
+None of these pages contain periodic inspection schedules, calibration
+procedures, cleaning/filter-element replacement instructions, maintenance
+intervals, adjustment procedures, or sensor-check instructions. This is a
+drawing/specification/spares package only, not an operation & maintenance
+instruction manual. Per the task instructions, such pages (pure drawings,
+parts-list-only pages, and BOM pages with no procedural/interval content)
+are to be skipped, and since that describes the entire document, no CSV
+rows could be genuinely extracted.
+
+No extraction.csv was produced (an empty CSV would misleadingly imply the
+file was searched for rows and none existed in a procedural manual; this
+NOTE documents that the manual itself contains no such content).

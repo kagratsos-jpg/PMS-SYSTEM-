@@ -1,0 +1,2806 @@
+                                              IMO 9650810   M17-I
+
+
+
+
+             IMABARI SHIPBUILDING CO., LTD.
+
+
+                        S-H589
+
+
+M
+/V SATORI            LEVANTES
+             C/R PACKAGED AIR CONDITIONER
+
+
+
+                     LAUSANNE
+M
+    /T HECTOR N.
+IMO No 9384100       GEORGE
+M
+    /T AURORA N.       FAROS
+IMO No 9346433
+                               PLAN RECORD
+                               1. Aug. 28,2012   DRAWN FOR THIS WORK.
+
+
+
+
+                                                    IMABARI SHIPBUILDING CO., LTD.
+
+
+                                                                     S-H589
+
+
+                                                   C/R PACKAGED AIR CONDITIONER
+
+
+
+
+  llC     1!J      $\';
+         ~                3
+ lJiili~
+ ~A~
+ I:f;~
+
+ ~ ~ ~                    3
+&*&m~                     .
+
+                              Remarks
+1----1--1                      S-H589 A 10265
+
+~alll::.t$
+                                                                                                APPROVEDBY   ~:::
+Jl050Ui!i
+ allJ ll ~·
+
+ ~       'ilf: T                                                                                CHECKED BY
+ !m~~
+ ill:~~                                                                                         CHARGED BY
+
+                                                                                                DRAWN BY
+!t~::.t$
+ !lo/J   mt T
+ -:1     v L
+~«<!m-~
+ -:fti~
+ -:1     nT                                      HEAD OFFICE              TEL: +81-898-34-1230
+ ~;t?I-T
+wJIIt±l~rif
+                                                                          FAX: +81-898-34-1231
+:lUlit±l~m                                       DEVELOPMENT &            TEL: +81-898-34-1207
+g§!lkt±l~ji}f
+
+JU!t±l~m
+                                                 DESIGNING DIV.           FAX: +81-898-34-1208
+*tl:~~,                                            KO 185, YATA, IMABARI-CITY, EHIME PREF., JAPAN
+*tl:~~2
+iiUJI'i!U!                                           USHIO REINETSU CO., LTD.
+         ~
+                               l        2         I              3             I               4        J          5                 I          6           l             7          I        8
+
+             Model                                       UAP-2HS4PL4
+             Power supply                                3$ 440V 60Hz                                                    Notes
+               (Control circuit)                         ( 1$ 220V 60Hz}                                                    1. Cooling capacity is based on the
+    A        Color of J>_aint                            7.5 BG 7/2                                                                                                                                          A
+                                                                                                                               following conditions.
+             Cooling capaci!Y_                 kW        10.6
+             Condenser water                 1/min       63
+                                                                                                                               Evaporator : inlet air temp. 27'C D.B.
+             Head loss                        kPa        15                                                                                                  19.5'C W.B.
+    -        Compressor                                  Hermetically sealed scroll
+               Model x No.                               ZS21K4E-TFD x 1                                                      2. The figures inside(   )show
+              Speed                                      3500
+                                                                                                                                 the weight of plenum chamber.
+               Motor power                               2.2
+    B          Starting_ manner                          Direct start                                                                                                                                        B
+             Condenser                                   Water cooled shell & finned tube
+               Model x No.                               UWC-204 X 1
+              Tube                                       Copper all()}' low fin tube (C6872T)
+    -
+             Evaporator                                  Cross finned tube (Cu tube , AI fin)
+             Fan                                         Multi blade fan
+               Model                                     DBOA23-18
+               Air flow rate                m3 /min      28.5
+    c          External static press.          kPa
+                                                                                                                                                                                                             c
+               Motor output x poles         kW X p       0.4 X 4
+               Drive                                     Belt drive
+-            Air filter                                  Polyvinyl chloride fiber (Washable}
+             Refrigerant control                         Thermostatic ex[l_ansion valve
+             Temperature control                         Thermostat
+             Capacity step                      %
+    D        Protective devices                          Over-current relay , Reverse phase protection relay
+                                                         Comp. motor protection thermostat                                                                                                                   D
+                                                         Low pressure switch
+                                                         High pressure switch
+                                                         Fusible plug_
+    -        Thermal & sound isolator                    Glass fiber
+             Refrigerant                                 R-404A
+               Charge volume                    kg       2.5
+             Refrigeration oil                           EAL ARCTIC22CC
+    E          Charge volume                    11.      1.24                                                                                                                                                E
+             Weight (Approx.)
+               Machine weight                   kg       238+(10)
+               Q[l_erating we_i_ght             kg       241+_(1 0)
+    -        Spare parts                                 See PA02H403                                          UIM.IN             TITLE                                            SCALE     DATE
+             Electric heater                    kW       6
+                                                                                                                                                UAP-2HS4PL4                           NON
+                                                                                                               fi"'KUJt.I.;IIVN                                                               04.06.26
+                                                                                                                                                SPECIFICATIONS
+    F   &.                                                                                                                        APPROVED       ~CHECKED           ~DESIGNED      T.No.                     F
+        &                                                                                                                            E.Fujita       E.Fujita          T.Kikugawa
+        £                                                                                                      JP.SIZE
+                                                                                                                                                                                                    ******
+        &                                                                                                           M                       ~~M~rt~ll                              DWG No.
+        LC~A~R~EE~R~-------,,----------L--~~------------~--------------,---~~----~-,------~U~SH~I~O~R~E~IN~8~S~U~CO~·~U~D~·----~~----~P~A~0~2~A~~40~5 ~
+                 1                 I    2            I           3             I               4        I          5                 I          6               I         7           I       8
+                                       I                     2                         I              3              I            4            I                     5            I                 6                I            7          I         8
+
+                                                                                                                                                                                       SYMBOL                      NAME                    :t ~
+                                                                                                                                                                                       cm:::::::m:        EVAPORATOR           ~~~
+
+
+
+
+                    ~-oso"'~~~B~-   ----~
+                                                                                                                                                                                         @                FAN                  77:;
+    A                                                                                                                                                                                    @                FAN MOTOR            77 :;'IU7J~                         A
+                                                                                                                                                                                        OK]               LOW PRESSURE SWITCH jgJIJitJfitl~~
+                                                                                                                                                                                        ~                 HIGH PRESSURE SWITCH ~JIJitlfitlf!ll~
+    -               I         D---0        I         E.H                I                  4P 0.4kW             I                                                                      ---r--JI-
+                                                                                                                                                                                       ~
+                                                                                                                                                                                                          CHECK JOINT
+                                                                                                                                                                                                          CONDENSER
+                                                                                                                                                                                                                               ~.!l:~~
+                                                                                                                                                                                                                               ;am~
+                                                                                                                                                                                                                                                                  -
+                    I                                                                                           I
+                    !                                                                                           I                                                                          \;             DISTRIBUTOR          ~)ftt~
+
+                    !                  c~~----~~                                                                I                                                                      ~                  EXPANSION VALVE      ~~#
+    B               I        V'J\~                                                                              I                                                                          8              COMPRESSOR           Jim~                                   B
+
+
+                             ~m~
+                                                                                                                                                                                           0              GAUGE                ll±tl:lJitJ~t. ®A.JitJ~t
+                                                                                                                                                                                           OD             DRYER                 ~7-1'1"'
+                    i                                        .[]0                                               iI
+    -
+                    I
+                    I
+                             "'I' i<
+                                  '<                                                                            I
+                                                                                                                                                                                           !lJ            FUSIBLE PLUG         ~-a
+                                                                                                                                                                                                                                                                  I-
+                                                                                                                                                                                                                               ~tg
+                             ~         ~
+                                                                                                                                                                                       -L-                LIQUID LINE
+                    I                                                                                           I                                                                      -s-                SUCTION LINE         Dl))..tg
+                    :              + c:;                                                                       I:                                                                      -D-                DISCHARGE LINE       IJitJjtg
+
+    c
+                    !J
+                    ' t
+                        ~Sir                                            0-
+                                                                                   I   107
+                                                                                       DU~60
+                                                                                                          tl    !
+                                                                                                                1
+                                                                                                                                                                                       ---
+                                                                                                                                                                                           l><l
+                                                                                                                                                                                        -Ei)-
+                                                                                                                                                                                                          WATER LINE
+                                                                                                                                                                                                          STOP VALVE
+                                                                                                                                                                                                          SIGHT GLASS
+                                                                                                                                                                                                                               7J<i!j[',tg
+                                                                                                                                                                                                                               ~J~tt
+                                                                                                                                                                                                                               ij-{!--?'77..
+                                                                                                                                                                                                                                                                      c
+
+                                                                                                                                                                                        [ sEl
+                                                                                                ~~ !
+                                                                                                                                                                                                          SENSOR OF THERMOSTA ~)i.li~i(iJ-'E/..5•:; ")
+-                                                                                                                                                                                       l E.H]            ELECTRIC HEATER      11:5\\t.-5                         --
+                    ! i                                                     !:;        LPS                           BY YARD                    'ro"'h1!-+-s" t«w
+                                                         ZS21 -~ LTB-Z3075                      FTB-Z394i       I                                  YJY<A,...JJAI.D
+                                                                                                                           ,EMERGENCY FREON ~il~~Wto
+                        1
+                                                     1
+                    I   1                                _;K4E :                                           1    1
+
+
+    D               i                          ' -       - TFD ~                                           1
+                                                                                                                :         /GAS OUTLET       ( 1/28 SGP[ 15AJ JIS 5K FLANGE)                                                                                           D
+                        1
+
+
+
+
+                    !   ! L                                                                    ·>          !f-) CONDENSER                       :::mo
+                                                                                                                     =::
+                                                                                                                1
+
+
+
+    -
+                    i ~ I,                                              uwc 204                           ~~= ::WATER OUTLET ~:~~SGP[ 25Al JIS 5K FLANGE)                                                                                                         I-
+
+
+                    I   I      ~                 Ufl                        T                                   :            CONDENSER          ~iW*AD
+    E               I   :                                                     'I                           ['-' I            WATER INLET        (1 8 SGP[25A] JIS 5K FLANGE)                                                                                          E
+                    I   .L                                       :;!;                                     .L    I
+                  ~_l___ _ _ _ _ _-_ _ _ _ _ _ _ _ _j_-r+->----UPPER                                                                  DRAIN OUTLET J:lillt~L;:;tf:lo (3/48 SGP[20A] FPS3/4)
+
+    -
+                    L _________________ ~'>~,'-LOWER DRAIN OUTLETl'&J~[;)[JjO (3/48 SGP[20A] FPS3/4)
+                                                                          IN~~~TimTL~E~~~--~~------------~S~CA~L~E--~D~~=E----~                               rnlomniM
+                                                                                                                                                                     .
+                                                                                                                                                                                      UAP-2HS4PL4/UAP-2HF4PL4                                    NON
+        i   £.
+          08.08.18 !lli!iieQiJ T.K.
+                                                                                                                                                              IPROJECTTOl\                  PIPING DIAGRAM                                             04.06.26
+                                                                                                                                                                                                            i!j[',tg$fi~~
+    F ~ 06.07.05 HPS,LPS!tll!! N.K.
+                                                                                                                                                                                APPROVED                !CHECKED            ~DESIGNED      T.No.                      F
+      ~ 06.04.05 ~ L;;;f!!DIG'f*:J~! FPT->FPS                    S.O.
+                                                                                                                                                              h.:-,.,_,...--~     E. Fujito                E. Fujito         T. Kikugowo
+      2\ 05.03.31 III!J..I!Uini!i:G                                                                                                                           lP .SlZE
+      & 04.05.10 ~qO){QJll!!                                                                                                                                                                 ~iSR      '.6. ill, t!l:: =f A -'~±           DWG No.
+                                                                                                                                                                     A4                      1¥n       rP "" f.IK .J~o. V. 1
+      CAREER                                                                                                                                                                                        USHIO REINETSU CO. LTD.                        PA02C403 R5 N
+                                       I                     2                         I              3               I           4            I                     5            I                  6               I      7                I         8
+                                       2        3                           4                              5                             6                                  7                                   8
+                                                                                                                                   No.            NAME
+                                                               "A" DETAIL                                   "B" DETAIL                       CONDENSER                                            25A SGP JIS 5K
+                                                                                                                                             WATER INLET                                          FLANGE
+             INSTALLATION SPACE                                                                                                    2         CONDENSER                                            25A SGP JIS 5K
+A                                                                                                                                            WATER OUTLET                                         FLANGE                          A
+                 (NON SCALE)                                                                                                                 UPPER DRAIN
+                   4-q,15HOLES                                                                                                     3         OUTLET                                               20A SGP (FPS3/4)
+               M12 ANCHOR BOLT                                                                                                               LOWER DRAIN
+                                                                                                                                   4         OUTLET                                               20A SGP (FPS3/4)
+                                                                                                                                   5         EMERGENCY FREON                                      15A SGP JIS 5K
+                                                                                                                                             GAS OUTLET                                           FLANGE
+      t{")                                                                                                                          6        POWER SOURCE
+                                                                                                                                                                                                  CABLE RUBBER CONNECTOR
+      1'0q--------._:t--- r.-----1..----~M                                                                                                   WIRING INLET
+                                                                                                                                    7        MONITOR WIRING
+                                                                                                                                                                                                  4>45 KNOCKOUT
+                                                                                                                                             OUTLET
+B                                                                                                                                   8        NAME PLATE                                                                           B
+                                                                                                                                                              NOTE : STANDARD MODEL IS
+                                                                                                                                                                     PIPED AT RIGHT SIDE
+
+                                                                                                                                                                   * SHOWS THE CONDENSER
+                                                                                                                                                                      WATER INLET/OUTLET
+                                                                                                                                                                                                  *   ~PJ\/iJnJB~)
+                                                                                                                                                                                                      mra~,il~M:;
+                                                                                                                                                                      PIPED AT LEFT SIDE              Jiil15-jQlfi3Ji'(:::Zo
+                                                                                                                                                                      PLENUM CHAMBER IS               1l!:t A~l\l!lw~
+                                                                                                                                                                      PACKED APART FROM
+                                                                                                                                                                                                      ~~ll~§ ~ :::ZJvo
+c                                                                                                                                                                     THE UNIT AT DELIVERY                                        c
+
+                                                                    800
+                                                                                'I                                                                       2-~ 15HOLES
+                                                                                                                                                         FOR FIX
+                                                                                                                                                         (M12 BOLT)
+                                                                                                      AIR FILTER
+                                                                                                      SERVICE
+                                                                                                      SPACE
+
+
+D                                                                                                                                                                                                                                 D
+
+
+
+
+                                                                                                                                                  t{")
+
+                                                                                                                                                  I")
+
+
+
+
+E                                                                                                                                                                                                                                 E
+
+
+
+                                                                                                               0
+                                                                                                               I")
+
+                                                                                     B
+                                                                                                                         7
+                                             4-~ 15HOLES
+                                             M12 ANCHOR BOLT
+                                             IHI;I(J>"                                                                                                                                             SCALE             DATE
+
+F~~----4---------------J                                                                                                                                                                               1 : 20          12.08.28   F
+
+                                                                                         REMARK                                                                                      DESIGNED      T.No.
+                                                                                          - POWER SOURCE WIRING INLET: LEFT SIDE                                                       M. Okobe              A090270-02D
+                                                                                                                                                                                                   DWG No.
+    CAREER
+                                                                                          • 3:11)/UIIJ..D : :li:ffi~                     A3                        )~/iJ~t*it~t±
+                                                                                                                                                                   USHIO REINETSU CO. LTD.                   A 11 0265-02D
+                                       2         3                          4                              5                             6                                  7                                    8                w
+                              2   3   4   5                       6                         7                  8
+
+
+
+
+A                                                                                                                             A
+
+
+
+
+B                                                                                                                             B
+
+
+
+                                               18    ELECTRIC HEATER
+                                               17    SIGHT GLASS
+                                               16    NAME PLATE
+                                               15    HIGH PRESSURE SWITCH
+c                                              14    REF. CHARGE PORT                                                         c
+                                               13    OIL CHARGE PORT FOR FAN
+                                               12    FUSIBLE PLUG
+                                               11    AIR FILTER                                 I77-0~9
+
+                                               10    EXPANSION VALVE
+                                                9    HIGH PRESSURE GAUGE
+D                                                                                                                             D
+                                                8    LOW PRESSURE GAUGE
+                                                7    CONTROL PANEL
+                                                6    SWITCH BOX
+                                                5    FAN MOTOR
+                                                4    FAN
+                                                3    EVAPORATOR
+E                                               2    CONDENSER                                                                E
+
+                                                     COMPRESSOR
+                                               No.                     NAME
+                                                TITLE   UAP-2HS4PL4/UAP-2HF4PL4                    SCALE      DATE
+                                                        UAP-2HS2PL4/UAP-2HF2PL4
+                                                            ASSEMBLY DRAWING                          NON      04.06.26
+                                                                          fr!!IT~
+                                                APPROVED              CHECKED       DESIGNED       T.No.                      F
+                                                     E.Fujita           E.Fujita     T.Kikugawa
+                                                                                                                     ******
+    08.05.09   llliiRilT.K.
+                                          A4                ~~~       /iJ ~ t?K it ~ 1±            DWG No.
+                                                                  USHIO REINETSU CO. LTD.                  PA02B404-R1 *'"
+                              2   3   4   5                       6                         7                  8
+                         1           I                   2                    I               3               I          4              I                 5             I                     6                    I           7          I                         8
+
+                                  !!!
+ A
+    ------~~~-2~---------------------------------1                                                                                                                                              A
+            AC440V 31/J RST
+             50/60Hz
+                                                                                                                                                                  I  OPERATION PANEL
+
+                                                                                                                                                                  I HPS TH GL
+  -
+             SOURCE
+
+                             r
+                                     TB1
+                                  (0)(0)(0
+
+
+
+
+                                                                     660V/0.75 TR 250V/0.75
+                                                                                                                      r-------,
+                                                                                                                      I THR TFU I
+                                                                                                                      1.....--....c  I
+                                                                                                                                                                  I
+                                                                                                                                                                    C£J
+                                                                                                                                                                    I LPS I
+                                                                                                                                                                                   0
+                                                                                                                                                                                     CS
+                                                                                                                                                                                     G
+                                                                                                                                                                                        COS
+                                                                                                                                                                                          D                                                                  G                        '-
+
+
+                                                                                                                                                                  I
+        r::r
+        "'lO
+                           r::r
+                           "'lO
+                                                -------r::::;::F1-3A
+                                                      ~F4-3A
+                                                                 ""'----'
+                                                                            440
+
+                                                                                -<
+                                                                                   220   F2-3A
+                                                                                         ~~~ 9596
+                                                                                                       RDR
+                                                                                                            9.C~   1    ------ 2        3 OCR2 HPS
+                                                                                                                                          9596
+                                                                                                                                                      ....
+                                                                                                                                                      0
+                                                                                                                                                    C'H
+                                                                                                                                                           LPS
+                                                                                                                                                           C L
+                                                                                                                                                                  I             0
+
+                                                                                                                                                                                                B
+                                                                                                                                                                                                  0   .... -       - 4l
+  B    c-l                c-l                                                   -<                                                                  .}H    1'H    I
+                                                         rzrF5-3A
+                                    2.5sq
+                                                                             0      0
+                                                                                                                                                                  I CONTROL PANEL
+                                                                                                                                                                  I
+  -                             J J                                                                           CS            4 7 8
+                                                                                                                                       cos      2                 I []~   .                 .
+                                                                                                                                                                                              1-
+
+                                                                                                                                                                                                                                                                 @3"
+         f'")(   (   (  N
+                             ()
+                                      ..-
+                                             ()
+                                                         (
+                                                                                              21~ I• MC2
+                                                                                                                 STOP
+                                                                                                                 FAN
+                                                                                                                                                                  I
+                                                                                                                                                                  I .
+         ()                                                                                                                             COOL-, -HEAT       8                                                                                                               0
+                        ::2:          ::2:                                                    22              HEAT/COOL:
+     ::2:                                                            RST                                                                                                                                                   0
+                                                                                                                                             1    3
+  c                                                                                                                          1 6 5                                                              c
+                                      ..-
+                                                                      RDR
+                                                                                                                           ,____
+                                                                                                                                                                  I
+                                                                                                                                                                                MC1   MC2
+
+                                                                                                                                                                                                                                          8
+                                                                                                                                                                                                                                                             ·8·8·
+                        N                                                                                                                                             '---
+
+
+                                                                                                                                                                  I . ..
+                                                    (
+                                                                                                                                                               A2
+                        ~ J J ~                                                                                                                                                                                                               0
+                        0<            0             (                                                                  13<)1 MC1                             MC3
+                                                                                                                                          A2
+-                                                                                                                      14<                                     A1 I                           -
+                                                                                                                                                                  I ~
+                           r::r               t:r
+                           "'
+                          Ill
+                             N
+                                        "'c-llO
+                                                                                            r--<r--,I6
+                                                                                                                                -@
+                                                                                                                                   4    MC2
+                                                                                                                                                           9                          =
+                                                                                                                                                                                                                                                     • 8Il
+                                                                                                                                          A1                                                                                                                     OCR1
+                                                                                            I                                                              ~
+     r         f- ---,    r          --       1--  f--   ..,                                ICH           I                                  I                    I     FZ,F3 F1 F4F5
+                                                                                            I             I
+  D  I                I I                                  I                                      o)-....J               L- A2          L ;~
+                                                                                                                                                                  I      . tB·    ..  ~
+                                                                                                                                                                                        TB1     D
+
+                                                                                                                                                                  I . . ...
+     I                I I                                  I
+
+
+
+                                                                                                                                                              ~
+                                                                                                     7
+                                               M1 II
+     I                I I t2                                                                                                            H- L TH
+
+                                                                                                                                                                  I .. .. .....
+     I 1\             I I ,.......,            ,.......,
+
+                                                                                                                                       ~
+     I                I I                                  I                                                                                c                                                                                                                0
+         L------.....1    L--------...J                                                                                       1                                                                                                                   ,.....-,              ,.---,
+  -                                                                                                                                                                                           -
+              EH1
+          6kW/7.9A
+                            COMP.
+                       2.2kW/7.0A 0.4kW/1.0A
+                                              FAN
+                                                                                        ~A                                                 @5                     I
+                                                                                                                                                                  I
+ E                                                                                                                                  - - - BYYARD                      TYPE             SOURCE             COMP. MAKER       REFRIGERANT   HEATER                   AIR DISTRIBUTION       E
+
+
+                                                                                   SYMBOL           DESIGNATION          SYMBOL               DESIGNATION            UAP-2                  440V               Copeland        R404A          6kW                              -
+                                                                                   CS       OPERATION SWITCH             GL         INDICATING LAMP                                 CUSTOMER                                                  S.No.
+ -                                                                                 TH       THERMOSTAT                   CH         CRANKCASE HEATER                                                                                                                                  -
+                                                                                   cos      SELECTOR SWITCH              F1.F4,F5   FUSE UC1/3A                    DIM.IN           TITLE                                                     SCALE                 DATE
+                                                                                   HPS      HIGH PRESS. SWITCH           F2,F3      FUSE MF-60/3A
+                                                                                   LPS      LOW PRESS. SWITCH            TB1        TERI.liNAL BLDCK/CTKC 25S-3P                       MARINE TYPE PACKAGED AIR CONDITIONER
+                                                                                                                                                                                                                                                      1 : 8             07.09.12
+                                                                                   TR       TRANSFORMER                  TB2        TERI.liNAL BLOCK/BT-201-14P    PROJECTION          WIRING DIAGRAM
+ F                                                                                 MC1      l.lAGNETC CONTACTOR(FAN)     THR        FIRESTAT                                        APPROVED                   CHECKED         I
+                                                                                                                                                                                                                          DESIGNED    T.No.                                               F
+     R2 09.09.03 Rated current changed.(FAN)             E. F. H.Y. T.S. MC2                l.lAGNETC CONTACTOR(COMP.)   TFU        THERI.lALFUSE                                         E.F.                 H.YAMAMOTO E.SHIRAZAWA
+                                                                         OCR1               OVERCURRENT RELAY(FAN)       EH1        ELECTRIC HEATER
+     R1 09.08.04 Notation changed.
+     CAREER
+                                                         E. F. H.Y. E.S. OCR2
+                                                        ~RCIIEI CHECKED CI'ARGED
+                                                                                            OVERCURRENT RELAY(COMP.)     RDR
+                                                                                                                         MC3
+                                                                                                                                    REVERSE PHASE RELAY
+                                                                                                                                    l.lAGNETIC CONTACTOR(EH)
+                                                                                                                                                                   P.SIZE
+                                                                                                                                                                      A4                              5Wl /iJ ~        ** :tt ~ fi
+                                                                                                                                                                                                       USHIO REINETSU CO.,LTD.
+                                                                                                                                                                                                                                              DWG No.
+                                                                                                                                                                                                                                                       PA02E4AH06-R2
+                                     I                                        I                                I                                                            I                                  I                                                                      01
+                         1                                   2                                3                           4
+                                                                                                                                        I                 5                                   6                          7                                          8
+                                                                                                                                                                                                                                                                           6
+
+                    PLAN RECORD
+                    1. Aug. 28,2012                             DRAWN FOR THIS WORK.
+
+
+
+
+                                                                           IMABARI SHIPBUILDING CO., LTD.
+
+
+                                                                                                                    S-H589
+
+
+                                                                         C/R PACKAGED AIR CONDITIONER
+                                                                                                 SPARE PARTS LIST
+
+
+
+
+  ~{ii!m
+ *?!Aim
+ I.!m
+ ~!&:!m
+ ~'H!'( jg Sli
+
+
+                  Remarks
+1----+-1
+                    S-H589 A 10265
+ ~~;;.$;$
+                                                                                                                                                                                       APPROVED BY                        H. NISHI
+                   .............................................................................................................................................................. t--------___:;"=""=""=""=""=""="·'="':::.:"":::.:"":::.:"":.::.....J'"
+ * Jidt m
+ ~it~
+
+
+  ~ ~ T
+                                                                                                                                                                                       CHECKED BY                         T. KIKUGAWA
+  I*J§l~           ······························································································································································ r-------___:;"="''=····=····=····=··..=·· ·: :.:· · : :.:· · : :.:· · : :.:"': :. .j"'
+ $: at ~ ....~
+             .. ··~·.. ·~·...     =. . =. .=. .=. . -=. .=. .=. .=. .=. .=. .
+                                                                          =
+                                                                          ....=
+                                                                              ....=
+                                                                                  ....=
+                                                                                      ....=
+                                                                                          ....=   ........ ....=
+                                                                                              ....+                     ....r........ ....=....=.... ....r.... ....=........=....=....=... .... CHARGED BY Y. FUJIWARA
+                                                                                                               ...·=·...=
+r----r~~
+
+
+1----+--1         DWG. No.
+                             A110265                                            02
+                                                                                                  I  ~~
+
+
+                                                                                                      ALT.               I   ~~
+
+
+                                                                                                                              REV.
+                                                                                                                                             ~
+
+
+                                                                                                                                                I    ~
+
+
+                                                                                                                                                     CLASNS K
+                                                                                                                                                             ~               ~
+
+
+
+
+                                                                                                                                                                                       DRAWN BY                           M. OKABE
+ fli~;.f;;$
+  ~   iJ1i T
+  ';;/ v L
+ ~d!llm~
+ ';;!tt~
+                                                                                                                                                  I
+  ';;! !if T                                                    HEAD OFFICE                                                     TE L: +81-898-34-1230
+ ~·?     1- T
+~Hii±l5&r!i'
+                                                                                                                                 FAX: +81-898-34-1231
+:IH'l!i±l5&m                                                    DEVELOPMENT &                                                   TEL: +81-898-34-1207
+w~i±l5&r!i'
+                                                                DESIGNING DIV.                                                   FAX: +81-898-34-1208
+Jlla 1±1 5&r!i'
+?j.J1~1!f1                                                             KO 185, YATA, IMABARI-CITY, EHIME PREF., JAPAN
+91- ;± ~1lf 2
+i/UJltW                                                                         USHIO REINETSU CO., LTD.
+      m
+                                                                                                                                                                                              7
+                   A                  I               B               I                  c                       I            D            I           E              I         F
+
+
+
+
+    1
+                                              I                                                                                                       PAGE
+                                                                                                                                                                                              1
+                                                          LIST OF SPARE PARTS                                                                       SHIP NO.
+
+                       UAP-2HS4PL4                                                                                                                  BOX NO.
+
+    -                                                                                                                              SUPPLY                                                 I-
+                                                                                                                                  WORK- SPARE       ITEM
+             NO.                  NAME                                         SKETCH                                 MATERIAL ING                                    REMARKS
+                                                                                                                                          PER        NO.
+                                                                                                                               PER        SHIP
+                                                                                                                               UNIT
+    2                                                                                                                                                                                         2
+                   FUSE                                                         50
+                                                                     I·                       ~I                                                                UC1
+              1                                                                                                                       3        3   270612
+                   [::_ . l -    J:                                  o=JJ][                                                                                     3A
+                                                                                                                                                                (UTSUNOMIYA)
+    -                                                                                                                                                                                     f-
+
+                                                                                30
+             2
+                   FUSE                                                   lE             ·I                                           2        2   270641
+                                                                                                                                                                MF60
+                                                                                                                                                                3A,AC250V
+                   [::_ .l -     J:                                       D          o=f6.5                                                                     (FUJI TANSHI)
+    3                                                                                                                                                                                         3
+
+
+
+
+    -
+             3
+                   MAGNETIC
+                   CONTACTOR
+                   ~
+                   Ell. Mt j;~ ~~ ~                                        m                                                          2        1   3102020N
+                                                                                                                                                                S-N12
+                                                                                                                                                                (MSO-N12)
+                                                                                                                                                                AC200V, 1 a 1b
+                                                                                                                                                                (MITSUBISHI)
+                                                                                                                                                                                          1-
+
+
+
+
+    4        4
+                   V BELT
+                   V      "'()I;"
+                                                           CJ                                                                         1        1   280109       A-31                          4
+
+
+
+
+-            5
+                   PACKING
+                   ~~1    ~.fa
+                   )\·~.:f.'./
+                                  ~       M ~
+                                            .n:n
+                                                                 (]9]                                                                 1        1   100931
+                                                                                                                                                                FOR
+                                                                                                                                                                UWC-204HF
+                                                                                                                                                                                          1--
+
+
+
+
+    5
+             6
+                   PACKING
+                   ~1     ~fa     ~       ~       ~
+                                                                     ~                         0
+                                                                                               N
+                                                                                                                                      1        1   100932       FOR
+                                                                                                                                                                                              5
+
+
+                                                                 ~
+                                                                                               N
+
+                   J'h     * './                  =                                            "S.                                                              UWC-204HR
+
+
+    -                                                        I 50 •I
+                                                                 E                                 12Q..jli!                                                                              -
+                   SACRIFICIAL
+             7     ANODE PLATE
+                   m 't1 ~ f.j                            ~·~ ~Ifl~                                                                2           2   300205
+                                                                                                                                                                FOR
+                                                                                                                                                                UWC-204
+                                                                                     1o       ·I I·
+    6                                                                                                                                                                                         6
+                                                            lE        75        •I                 12Q..j~
+                   SACRIFICIAL
+                                                          ~t®· ~lEit
+                                                                                                                                                                FOR
+             8     ANODE PLATE                                                                                                     3           3   300206
+                                                                                                                                                                UWC-204
+                   m 't1 ~ f.j                                 o ·I I·               1
+    -                                                                                                                                                                                     1-
+
+
+                   PACKING
+                                                            ~
+                                                                                                                                                                FOR
+             9     m tt ~ f.j ffl                                                                                                  5           5   300214
+
+    7              J'b     * './                                                                                                                                UWC-204
+                                                                                                                                                                                              7
+
+
+
+
+    -                                                                                                                                                                                     -
+
+                                                             DIM. IN     TITLE                                                                                SCALE       DATE
+                                                                mm
+                                                            IPROJECTIOt\                                   SPARE PARTS LIST                                      NON       02.07.25
+    8   &                                                                            ~==~~~~===---~~~~--~~--~------~8
+                                                                                     APPROVED                          !CHECKED           DESIGNED            T.No.
+         h\                                                                                   E.Fujito                     E.Fujito        T.Kikugowo
+        ~~~~2~---+------------~IP.SIZE                                                                                                                                           ******
+        I&                                                           A4                                        )~ij     /iJ ~ t! it ~ :f±                     DWG No.
+        CAREER                                                                                                        USHIO REINETSU CO. LTD.                             PA02H403
+                   A                  I               B               I                  c                      I            D         I               E              I         F
+            Operation Manual
+
+
+  1rH3 ffl /~    '/ 7 ----- :; X
+                          7 :=I /
+Marine Type Packaged Air Conditioners
+
+      fj fi
+   MODELS:              UAP-1 ~7   (R404A)
+                        UAPG-1 ~7 (R404A)
+                        UAPG-W 1 ~7 (R404A)
+                        UAPG-R 1 ~7 (R404A)
+
+
+
+
+                USHIO REINETSU CO., LTD.
+                                                        Contents                                            Page
+
+
+
+
+    Name and functions of parts
+
+2. tJi'H'J' (t ~ ~ l~l9 0 ft{~ ill§.                                                                        3
+    Confirmation regarding the installation work
+
+
+
+    Cautions for operation
+
+
+
+    Operation
+
+
+
+    Maintenance
+
+
+
+    Regular inspection points
+
+
+
+    Basic work for repair
+
+
+
+    Trouble and countermeasures
+
+Recommended oil                                                                                             39
+
+
+
+
+     .7fs:!BrJtH>l.13Jlif-8::' .Blmd7- v\t:::. t~ <\C ¥3 t:::. ~ '"C
+        Please bear in mind in reading this manual.
+
+                                                                                   *
+           ::$:I&12H>l ~JH!HJ: ¥3 t±t~'U:f§tt~t! Jlr:~ -8:: :5<t~ ~ G'"C ii 1-P :h '"C v\ To mr:f§Jl-. 0) 1±1-* · ~~
+       i'~rntlc '"Ct!ft: ~ ;ht:::.t!Jlr:~ le .r::>v \'"( f'i, ~WJJit~-=>I&~v \ • -=fo.A.:hJJit?J>;~-=p-~cJlt ~ JJt 0
+                        *                                        .a:      *--        <
+       #JJfJiJ) lb 19 't"?J), 7fs:I&;J;&~>l~'JJlifO)~cJzt ::::'$290)? ::::':5<t!7& t~ ~ \0   v
+         The manual is described for our standard lin(~ products. Some descriptions do not
+       meet with custonrmade products completely. Please adapt handling/maintenance
+       measures according to the machine, referring to this manual.
+1. ~1~:}3 J:: LJIJJ~
+   Names and functions of parts
+
+
+ ·~ f#
+  Name of parts
+
+
+
+                                                                              Air discharge grille
+            ).i)HJO
+   Lubricating port
+                                                                              For fan motor
+
+                   77 "./
+                      Fan
+                                                                                 Evaporator
+
+
+   Expansion valve
+
+
+                                                                                 Air filter
+
+
+
+ Operational panel
+                                                                            Pressure gauge
+  ::J "./I'-D- )I!* •:; :J A.
+     Control box
+                                                                             Compressor
+
+
+                                                               Condenser
+
+
+
+
+  I±~~:                ~~~f~:tov \--c~~ t..-   tc. {g;7.ffil.1.ff;J.±O)f%taft7J.A ~?lif;m~-c'$£ f~~1X1~-c'~ of±tJ
+Compressor             ~ -c'~6fJ 0~~--c'To
+
+                       Compresses the low temperature and low pressure gaseous refrigerant
+                       which was evaporator to the pressure with which the refrigerant can be
+                       liquidized easily in the condenser.
+
+
+  ?liE~~               J±~~n~ Gll±i±i ~   :ntc. ~7.ffil.~J± O)f%falt:tJ.A ~l%*117kf~ J:: ~ --c~1X1~ ~it o~~~
+ Condenser             ~-c'To
+
+                       Liquidizes the high temperature and high pressure gaseous refrigerant
+                       discharged by the compressor with condenser water.
+
+
+
+
+                                                   -1-
+  JfffJ5ft#      ~~Hi~~l±lt:-_~rlffi.~J±O)iiJZ1tl{';-frJkf:t, -tO)~~ ·cf:t~5B~~nlfEh~!v-r t1)t 13
+Expansion        ~51\1d:-_ ~ fsv \O)c, ~q:q;::.R~5ft# ~ t      5 ft-c~J± L-, ~5B L-~Tlt\ftUlffi.fJl;J±O)
+     valve       1{';-fr_l ~;::. L- ~To
+                 Reduces pressure of the high temperature and high pressure liquid
+                 refrigerant discharged by the condenser to the degree with which the liquid
+                 refrigerant can be vaporized easily through the evaporator.
+
+
+
+  ~36~           !Jlklj)( :f !J ;viJ> Gll&~ ~ht:-_~1*1 ~~ ~, JfffJ5ft# ~®~ L- tdll;11ffi.0)1#9Jk~;::. J:: 0 -c
+Evaporator       1{';-~T~?X':~~cTo
+
+                 Evaporates the low temperature and low pressure refrigerant which passes
+                 through the expansion valve, taking heat from the room air drawn in from
+                 the air suction grille.
+
+
+
+  7     7   /
+        Fan
+                 Draws the room air into the air conditioner and discharges it into the room
+                 after it was cooled by the evaporator.
+
+
+  ~~Jlp$ti:
+Electric
+                 Encases the magnetic switches, fuses, proteetion devices and operation
+     kit box
+                 devices.
+
+
+
+
+   Air filter
+                 Removes dust and dirt from the room air.
+
+
+
+      Strainer
+                 Removes dust in the refrigeration circuit.
+
+
+
+
+                                                -2-
+2. tm1t~t'~~-t-01it~£
+   Confirmation regarding the installation work
+
+
+ • .:c 7::1 /O)::i:;l:f;:::3'EJ1-ilill:t G n0 ~ ::. 0 f;:::~~ 2: n -cv \'i TiPo
+   'itc.., £~~;v l--"C'*f;:::~JE2:n-cv\'iTiPo 7-x '/~L--e< tc_2:v\o
+   Check whether the air conditioner is installed in such a place which bears the weight of the
+   air conditioner sufficiently and whether is firmly fixed to the floor with anchor bolts.
+
+   !bfm~f;::: 'b 5:$~ f;:::.:c 7::1    /:a:- ~JET 0 tc.. iib f;::: ~ITiLl:.'lt~f;:::~JEfJZ{rtr::tJ 11li'!l1-t ~ L- -c :to 'J 'i TO)
+   "C'Z\ T~ AE L- -c      <tc_ 2: V   \0
+
+
+   In order to fix the air conditioner firmly during pitching or rolling of a ship, be sure to use
+   the fixtures attached to the right and left sides of the upper rear of the air conditioner.
+
+
+ • 'mrJJj)Ji .:c 7 ::1 / :W ffl 0) @] ~ 7,r ~, {le:ffl "C' T iPo
+    Check whether an independent power source is provided for the air conditioner.
+
+    fl ;6=>0)1lt3{t~.H ~ ftf: ffl L- -c :tof!k:v \ f;::: tct 0 ~, :.:1' v~ ;iJ ~ 1:: :::1- ~ ;:;(;6~-wJn 0 ~nn~ &:> 'J 'i To
+   Without a separate power source, the circuit breakers may be thrown or fuses blown.
+
+
+ ·7~ A I:J:;6~ tct 2:       n "(v\'i Ti6=>o
+   Check whether grounding work is provided .
+
+
+ • i(j[\~~i(j[\tf{r~(\I)Q~;(l,~j:(b 'J 'iit/v;6=>o
+   Check whether the wiring and piping will not be externally damaged.
+
+
+ •nr~·r:t.:tJ.A O)rffiffln0 ~nn~ &:> 0 ~m~:ti!lHt-cv \'i Ti6=>o
+   1;1;6 (51 j()      O)~;h,;6~ (b 'J 'i To
+
+   Check whether the air conditioner is installed, avoiding such a place where inflammable
+   gas may leak.
+   There may be danger of explosion (ignition).
+
+
+
+
+                                                            -3-
+3. f5e:JtL1:. 0) 1± ~
+   Cautions for operation
+
+ .J!f!l!il=j=l O)y_±jt
+    Cautions for operation
+
+   Ill J!f~ ~1~ rh -c, ¥fLJJ!f!l!i ~ 00 M:r-9 0 ~ ~ ~~ f'i, ~, i" 3 51 Yl:::B1~ 't:> <t~ 6 v\o
+       Once the air conditioner is stopped, wait three minutes before restarting it.
+
+     3 51-YP'J ~~JJI~~OOfrfJ L-    *T   ~, ~;JJ~~~~~7.J)7.J~7.J~ ~,       t: :J, ~ 7:.-~7-' v~ JJ 7.J)tJJ.ho =- ~ ;1;;;
+     db~ *To
+     If the air conditioner is restarted before a lapse of three minutes, it may be overloaded
+     and a fuse blown or circuit breaker thrown.
+
+
+   Etllii.OCJ¥fiU~'/7 ~ f'il1>0   < ~ rJRii= L-, :Jd~Y-!:T~-5'-f'i, ~,f' 3 51-Yl:::B1~'t:> <t~ 6 v\o
+     Turn the thermostat knob slowly, and wait at least three minutes before returning it to
+     its original position.
+
+     t: :J,~;:<'~7·v~}J;l;;;tflho~.h7.J;;cb ~*To
+     A fuse may be blown or circuit breaker thrown.
+
+
+   Ill I 7 7 -1 ;v:)l fJ:~,f'llk ~ 1t ft-c J!fq~ L- -c <t~ 6 v \0   I   7 7 -1 ;v:)l f'i 2 illl!FI'l9 ~~-   oc ft¥•1m L- -c
+         <t~6v\o
+     Be sure to attach the air filter before operation. Clean the air filter once every two weeks.
+
+     I 7 7-1 ;v:)l ~ /\.hftv\-cJ!f~ L- *T ~,            ~~5<::h~7.J;;ft    <ft ~, ~~O)t'i)[~$'0) t ~ ~~ft ~ *
+     To
+     If the air filter is not replaced, dust will gather on the air conditioner and operation will
+     become erratic.
+
+
+   111:&a~rl'l9 =:'f~Ji=H~ft Gftv \ ~ ~ ft, ~,f'J!f~_A -1 v 7~1~11: ~~ L-, ~Wi!:~tn 0                 -c < t~ 6 v\0
+     ¥fJ!f~T0 ~ ~f'i,        6 a~rl'l9Yl::M"~~~Wi!:~/\.tL-c< t~6v\o
+     Be sure to turn off the operation switch and disconnect the power supply when the air
+     conditioner is not used for a long period of time.
+     When it is restarted, turn on the power switch at least 6 hours beforehand.
+
+
+
+
+                                                   -4-
+   ll!!&~~r !J ;v~I!Xte ~r !J ;v0)%JI;::~f~~:a:Mir>f~lt\"('                           <ti:. t!!: lt\0
+      ~~~;:::~:F!ILo~iPiP I?, i!&~fO)~jZg ~ t~ I?~ To
+
+      Do not place any obstacle in front of the air suction grille or air discharge grille, because
+      the air conditioner may be overloaded, which may also cause trouble with it.
+
+
+   11~7~~~-,                      ~vft-,~~~~~~0)~-tt~~~-:a:~~~O)xy~~O)~<--z"~ffl
+       L- t~ 1t \ --z" < ti:. t!!: 1t \0 5 I.*To ?lJ;ttiJ~ &:> I? ~To
+      Do not use inflammable sprays such as hair spray, lacquer, paint, etc, near the air
+      conditioner in operation because of danger of fire.
+
+
+
+
+e·r;R::ii~H;::: f~ffl   v-c 1t \ tc ti:. < tc 'dJ 1;:::
+   For comfortable operation
+
+   11 :totffi,ffi :a: i%~ L- -9 g' t~"' \ J: 5 1;:::, ~r!ll. :a: Wlil!fi?f L- -c < t-c. t!!: "'\   0
+
+
+       Control the room temperature, avoiding excessive cooling.
+
+       [ i% m J ~i*J~~:Yi-O)r.ffil.oc~:a:*~< L-~T~,                                   iJ:.;:t-0-c/F·r;R:I;:::t~I?~To
+                ~ 1*1 :rt- 0) r!ll.oc ~ 1:t 5oc M~ il~ ~ ~ --z" T                0
+
+
+
+
+      [ Cooling ] People sometimes feel uncomfortable if there is too big a difference between
+                  indoor and outdoor temperature.
+                 Optimum temperature difference between indoor and outdoor is around 5°C.
+
+
+   II*~~,~~T        o ~15-f:t, ~-'< 1':l~ L- -c ti:. t!!: 1t \0  <
+      Ventilate the room time to time when the air conditioner is operated for a long time.
+
+
+   ll:totf~,ffiO)J.W~~:a:I31'Httc ~ ~ 1;::: L-f~lt\"(' < ti:. t!!: lt\o i%m5C::1J*iJ~~ < t~ I?~ To
+      Do not leave the windows or doors open or the cool air will escape and cooling efficiency
+      be reduced.
+
+
+
+
+ewm~O)~~fltoo
+  Restart after power failure
+
+  wml;::: J: I? ~~iJ~Wll: L-tc~iff'i,~~~~ v 7-:a:v\-0 tclv OFF ~Jml;:::mT~,~iJ~;b I? ~To
+  :. 0) ~ ~ v 7- :a: OFF I;::: m L- tc~, 7 7 ~0)/l:QjbiJ:. t:> fltOO L- -c < ti:. t!!: lt \o
+
+  To restore the machine operation after power failure, once the operation switch needs to be
+  at OFF position.
+  From this initial state, restart following the operation steps.
+
+
+
+
+                                                                 -5-
+4. ~fiJJr:t:
+  Operation
+
+
+
+                                         ...... }JR 1-t: ~m :iS TifJ; :B J: V {!IPJ '2: ......
+                                 Names and functions of
+                                                  control panel switches
+
+
+ • ~f'F #!) 0) :1; f~
+   Name of control panel switches
+
+               ~J±J±}J),{yf­
+                    ~~~), 1 ':J f-
+
+         High-press                                                                               COOL/HEAT
+                 RESET SWITCH                             Pilot lamps                             change-over switch
+
+                                     0                                                                 0
+
+
+                                         HPS      ~ USHIO
+                                                                          ~                      H~T
+                                                                          RUN
+                                         0
+                                                        ~ ';' ':' lbW 8
+                                         RESET
+     Thermostat
+
+                                                        ~~) ~ '.:
+                                                         WARM IBI   cow
+                                                           11-lERMOSTAT         CONTROL SWITCH   2ND
+
+
+
+
+                                     0                                                                 0
+
+
+
+
+                            - il!i), 1 1-
+                                     -
+                            Operation switch
+                                             I   'Y
+
+
+                                                                                                 Electric heater step
+                                                                                                 change-over switch
+
+
+
+ ·~fff{f)O){lljjj~
+   Operation switch
+
+  J1E il!i ;z.. -1 '/ 7 :     IOFFJ IFANJ IHEAT/COOLJ                             0);<..-1 '/T~@J-9~,      J!Eijlifo;ll:, *!!tJJE
+Operation switch              ii!i, l4l mJJEil!iiJ~ -c ~ 'i. -9 o 'i. t::__ t: ~ !7 ~ 1& V'J 1t ft 0 ~ ~!:mJJEil!iiJ~ -c ~ 'i. To
+                              Turn the knob for OFF, FAN and HEAT/COOL and all functions will
+                              stop, the fan will start, or cooling will start. If a heater is mounted,
+                              heating is possible.
+
+
+
+
+                                                                -6-
+  rH I!t Wri1 1m ~ :
+  Thermostat
+                       Turn it toward right when cooling is not enough and turn it toward left
+                       when it is too cool.
+
+
+
+    WARM     COLD
+      THERMOSTAT
+
+
+
+
+  ~a~m-WJ~             ~mJ~;lfi{t-T 0~-@J-~'i, 7-.-1 --;;7-{t:-ICOOLL a~mJ~;ifi{t-T 0~-@J-~'i, IHEATJ
+    7-.-1 --;;7:       r~ t.-   -c <t:. ~ v\0
+COOL/HEAT              m~ l:: ~ -!7 1t: :£&I] 11 ~) '"C   v\0 ~~ 0) .7;-~fp l- '"C <tc ~ v\o
+
+change-over
+                       Set this switch to "COOL" for cooling and to "HEAT" for heating.
+        switch
+                       Only the models in which an electric heater is mounted.
+
+
+
+m~c:~-!7~~             m~t:~(70)~A1t:-WJ~~07-.-1--;;7~To
+  -WJ~.A -1 --;; 7:    m~ c: ~ -!7 1t: :£& IJ 1-t~t-cv \ 0~~0).7J-~W t.-       -c <t:. ~ v\0
+Electric heater
+                       Changes the capacity of electric heater.
+step change-over
+                       Operate this switch having an electric heater.
+           switch
+                        r lSTJ ··· a~m~~tJ ,1,
+                                        Heating capacity is low.
+
+                        12NDJ ··· a~m~~tJ             *
+                                  Heating capacity is high.
+
+
+ '11. :iF :I:T
+   Pilot lamp
+                         Lights up during operation.
+
+
+
+
+                                                     -7-
+                                               ..... ~'~~{!ffi .....
+                                           Preparation for operation
+
+
+·~qti~f'P:!rT 6 f~lJbf;:_ l), fXO)lfJ1i:!r~j~i(O) OJ ;{_~!lJi~f'P G'"C <            t=. 61t\o
+   Cheek the following points before starting the air eonditioner.
+
+                        6 a~r!'l9Mi~ ~~:a: J\.h -c < t=. 61t \0
+   Cl)~~ ;(/fri:loo i~ f'i,
+      Turn on the power switeh at least 6 hours beforehand.
+
+      ~~ ;( /     r:p f'i*WlFJ1 0){~ ll: O)~fl:!r~lt \ -c' X 7 ::z /0)~~ :!rtm G ~~ lt \ -r < t=. 61t \0
+      X   7 ::Z /O)fri:JIJJ 0: j=q t~f~ T 6 f;:_ (}) !J 7 / !J fr~ At~ !J f~@~-9 0 f;:_ 'rh-rTo
+     Do not turn off the power switeh during the operation season exeept when the air
+     eonditioner is stopped for a long time, beeause it is neeessary to energize the erankease
+     heater for smooth starting.
+
+
+   ®11J*!Jl}(;j~ /7o(J)~VJR0: )\,h '"C < 1=. 61t \0
+      Turn on the power switeh for eondenser water pump.
+
+
+  ®1%t~7kffl #?J)OO 1t \       -cv \-c, x 7 ::z /i~PJTJi:O)J}(:it?J)iffil}( 6 .h -c v\0;:: ~ :!r~i~ L- -c < t=. 61t   \0
+
+     Cheek whether the water regulating valves are fully opened and eondenser water is
+     supplied suffieiently to the air eonditioner.
+
+     01%*!J7k :!riill7k L-f~v \-r~!lliT 0 ~, *~~ii: (~J±J±hOOM.H) i'J)i!Jv \-c~~?J){~ll: Vi
+       To
+          If the air eonditioner is operated without eondenser water supply, the high pressure
+          switeh (safety deviee) will funetion and stop the air eonditioner.
+
+     Oiill7k:ll7J>;~T~, 0 ~, ~~.HO)~frJ?J>;j;ji < f~ 0;:: ~ i'J) db lJ 'iT (Jlm:;k:l}()~!H~ J: 011lt!J~O)
+          ~llt)   0)---c:,   &;,fijfJi:O)J}(:ll:!r@J}(L-'"C<f=-6lt\o
+          If eondenser water supplying volume is exeessive, the life of the eondenser will be
+          shortened (due to eorrosion of the eooling tubes ea uses by exeessively high water
+          veloeity), so supply the predetermined volume of eondenser water to the eondenser.
+
+
+11J*!J 1k7k :it
+Condenser water flow rate:
+
+                         ~~)ff]~~            ~~l}(:ll
+                                             (Q/min)                  T~.&7k:ll(Q/min) J:J,&l}( :it (Q/min)
+   ~fit!
+                   Voltage in       Standard water                   Lower limit of         Upper limit of
+   Model
+                       power souree        flow rate                   water flow ___rate
+                                                                                    ,._____
+                                                                                         ,.
+                                                                                             water flow rate
+                                                                                              ~
+
+                                                                                                  ~------------
+
+  UAP-1                      60Hz                      42                      20                       80
+  UAP-2                      60Hz                      63                      25                      120
+  UAP-3                      60Hz                    105                       45                      140
+  UAP-5                      60Hz                    150                      60                       210
+  UAP-7                      60Hz                    210                       90                      270
+
+                                                            8-
+                                        ~ {'p jJ     1ii
+                                         Operation
+
+8f%mi!i~O) LiPtc.
+  Cooling
+                            CD IFANJ     f~ '/Y' :3: ~1S:bit--c <   tc ~ v'o
+               FAN             Turn the knob to "FAN".
+         OF~Ffol               O~Jli!i~~OOM~ L ~To :. O)a'lf IRUNJ 7 ~7°/J~,~:I:T L ~To
+            .\U).                The fan will begin to run and the pilot lamp for "RUN" will
+                                 light up.
+                               Of%Sltm-!W~.A-{ -y'7!J~ ICOOLJ f~fJ>::>'"(v'0:. ~~if~ L
+                                  --c <tc ~ v'o
+         CONTROL SWITCH           Check that the COOL/HEAT change-over switch has been
+                                  set to "COOL".
+
+
+                            ® IHEAT/COOLJ f~ '/Y' :3: ~1S:bit--c < tc ~ v'o
+                               Of%mi!i~~OOfri! L ~To
+                                  Turn the knob to "HEAT/COOL", and cooling will start.
+
+
+
+
+        CONTROL SWITCH
+
+
+
+
+                            ®71ffi_Jtwm1Wffl Y Y' :3: ~t '/ r- L --c < tc ~ v'o
+                              Set the thermostat knob.
+
+
+
+
+        WARM         COLD
+         THERMOSTAT
+
+
+
+
+8Wll:O) V!J~tc.
+  Stopping
+                             IOFFJ f~'/Y':3:~-@J:bit--c<tc~v'o IRUNJ 7~7°/J~r¥L:t:r:.7
+                             :::z ~!J~Wll: L ~To (:. O)a'lf, -7 7 ~-7 Jr~ .A 1::: ~ !7 f~imm L ~To)
+
+                             Turn the knob to "OFF", and the pilot lamp for "RUN" will go
+                             off and the air conditioner will stop. (At this time, the
+                             crankcase heater is energized.)
+
+         CONTROL SWITCH
+
+
+
+
+                                           -9-
+emrR:JiOO~O) L-iJ~t::__ - - - - !f !7                   r- ~~~0)~-f!-f'i~te !7'' v ;v~IOOitn '---' -c <t:. '6 v                  \0
+
+  Adjustment of air flow                         In case the conditioner is dueted, adjust the air discharge
+                                                 grill provided in the room.
+
+                                         •*                   TJJ rR:J, l'lfiJJ rR:J 1;: rR:J tt t::__ v\ 2::: 2- 1:t, ~ te !7'' v ;v
+                                                  m~ J::JJrR:J,
+                                               ~ 1 f)Cf--Jm~te l-t::__v\)JrR:JI;:rR:Jft-c         <t:.'6 v\o
+                                               11lml:t~~ l::rRl2-l;:~tfjT J: 5 I;:T Q.!:::, 1%m5<:h*iJ~ibiJ~ lJ ~To
+
+                                            When the cool air is desired to be directed up, down and
+                                            forward.
+                                            Turn the blades of the air discharge grille in the desired
+                                            direetion.
+                                            Cooling is effective if the cool air is directed slightly upwards.
+
+
+
+eP~mJ!f~O) L-iJ~t::__
+                   (1) - - ~51:\ t ~-7 ~ -=:-{~ffl 0)~-f!­
+  Heating ( l) - - - - - - In case an electric heater is used.
+
+                                                                  !HEAT J 1;: L- -c <t:. '6 v\o
+                                         CD1%P~_m-s;J~.A ..{ :;; 7- ~
+                                               Set the COOL/HEAT change-over switch to "HEAT".
+
+                                         ®J!f~;A. ..{ /' ':f-O)~ftJJ1!1'i i{{J_mj!f~O) '---' iJ~t::__J                 1;: '---' f::__iJ~ ':) -c
+                                            <t:. '6 v    \o
+
+                                            Follow the instructions of cooling as for the manipulation of
+       WARM          coLD                   the operation buttons.
+         THERMOSTAT
+
+
+
+
+     +14J'J}~Il~O)JE~¥;,~iji;CJi'~rn=l                Normal operating range at cooling mode
+      lE'ffiftJ!I~tJ\~0).!::: 2-,        ili:te, !QkJ\J±fJI'iiJ:ttT~i30){[II;:ft lJ ~To
+     Discharge and suction pressures shall be within the values shown below under the
+     normal condition.
+
+         R22            lE'ffi'ftJ±fJ{[I (MPa)                          R22                 Normal range (MPa)
+      il±tfjJ±fJ               1.:3,-.___,1.75                 Discharge press.                      1.:3,-.___,1.75
+      !Qk)\)±fJ               0.:37,-.__,0.55                    Suction press.                     0.37,-.___,0.55
+
+
+       R404A            lE 'ffi ftJ±fJ {[I (MP a)                     R404A                 Normal range (MPa)
+      ili:tfjJ±fJ               1.5,-.__,2.1                   Discharge press.                       1.5,-.__,2.1
+      !Qk)\)±fJ               0.47,-.___,0.66                    Suction press.                     0.4 7,-.__,0.66
+
+                                                                   *
+     IQkJb @51:\.rlffi.J3t iJ~ ~ v\ t::__ iJ0, ~ t::__ l:tJlllliif-l~i&J tt t::__ iJ0 1;: !QkJ\J±fJ 1-l~ 1:. ~i3ffli ~m*- Q 2::: 2- 1:t, m
+     ii~~/)-c~JEffli~lOO~TQ~,~l-l~ib lJ ~To
+
+     When suction pressure exceeds the above range due to the high temperature of suction
+     air or excessive air flow, it is necessary to reduce air flow by adjusting damper.
+
+                                                              -10-
+5. :jO-:f. A.tt
+   Maintenance
+
+
+ •::c. 7 7 --r ;v?t   O)rflfm
+   Cleaning the air filter
+
+   @~ 9=J 0)* :::1 !J :3:;- J& ~ ~'2:, 1t \·'Yb '2:   tlv' t~{% )!t:3:;-~ ~ 1±\TfcOb[;:, X. 7 7 -1 Jv7' ii'~J& ~ fift
+   Gtl-cv'~To           ::.:n:a:-*<1i£0-c:to'2:~T~, x.77-{Jv7'0)§iJ3:---J~~' )!t:Jl:iJ3:~o/L-, {%
+   mfi~1JiJ3:f~TT 0 ~ ~ 'b f;:, f%~P~~ffiHCfl~iJ3:---J '2:, ::c. 7:::1 ~iJ3:i'lfc~fT 0 i5tliJ~ lb ~~To
+
+   The air filter attached to remove dust and dirt from the air and distribute cool, clean air. If
+   the air filter is left unclean for a long time, it will be clogged and air flow through it will be
+   reduced, cooling/heating efficiency impaired, the evaporator surface frosted, and cause
+   trouble with the air conditioner.
+
+
+
+
+                                 CD ::c. 7 :::1 ~Mlif O)!J&~ -7'' !J ;vO) o ~ v;.; }-   *:/:3:;-   t-<P 0 Ob -c ~JrrJf;: iJI0
+                                    ~ 0 -c <t-c -z:: "' '0
+                                    Loosen the knurling screws on the air suction grille at the front
+                                    of the air conditioner, and pull the grille toward you.
+
+
+
+
+                                  ®!1&~-7'' !J ;viJ3:~ '2: ~T ~, .:r: 7 7-1 ;v?t iJ~]\.0 -cv'0 O)iJ3:~;t ~To
+                                    The air filter can be seen when the grille is opened.
+
+
+
+
+                                  @::c. 7 7 -1 ;v?t O)J&~ :3:filfi?, ::c. 7 7 -1 ;v?t :a: I&~ 1±1 L- -c        <tc 'Z::v 'o
+                                    Grip the handle of the air filter and pull it out.
+
+
+
+
+                                                         -11-
+                                                    @I& I? tfj LJ~:r:77 -1 Jv?-'f'i, *::I!) ~tkv\, rff71<iP6id.Q~t91'1:15t~
+                                                      -c <t-!. '/!: v \ o
+                                                      Dust the air filter and wash it with dean cold or warm water.
+
+
+
+
+                                                                     <
+@fz;:J;l '/!: --tt-c tJ~ G:7C O){ftli: ~::_I& I? {t lt -c t-!. '/!: v \ o
+ Dry the air filter and return it to its original position.
+
+
+     -,...•';rr-;n:.J
+   [ '-- 1.:!:1~..
+
+           050°C[.fl::.O):.J:3t91'1:r9Gt:>ftv \'1: <t-!. '/!: v\o
+           O:r: 7 7 -1 Jv?-' f'i:k'1:db~ G ftv \'1: <t-!. '/!: v \o ~;'t Q 2::. 2:: 75~ db I)~ To
+           o :r: 7 7 -1 ;v?Z r:r:Bta~rff9, lliitn:J :Yt t:: ;b -c ft v q: <t=. '/!: v \0 ~~:s;:. 2:: ?J~ ;b I? ~ -9-0
+                       <                                                                                   <
+           o 2:: ~:: i'lJ hO) v. ~·v \ 2:: ;:. 0 --c: ::·1~ffl ~:: ft Q~it f'irff:fiff 0)®/t ~ ~ L- -c t=. '/!: v \0<
+   [Cautions]
+     ODo not wash the air filter in water that is over 50°C.
+     ODo not expose the air filter to fire, or it may catch fire.
+     ODo not expose the air filter to direct sunlight for long time, or it may shrink.
+     OClean the air filter more frequently when the air is very dirty.
+
+
+• :7f. !it 0) rffm
+   Cleaning the exterior of the air conditioner
+
+  fz; v \ t~
+  ~
+             *
+       tti:: * G
+                 v '1:$£ <P:\ v \ -c <t-!. '/!: v -t '1: t
+                  \::m
+                           G ?J~ \:;{ff
+                          \-c <t!. '/!:
+                             tJ~ 1t       ~-ct:tv            1t \0
+                                                                     \o     h    i7Jh ;)~ l&hft v \ 2:: ~ f'i, 71< ?J~ L:f=l-tiJ)tjflj ~?;
+
+
+  Lightly wipe the exterior of the air conditioner with dry, soft eloth.
+  If it is very dirty, use a soft eloth soaked in water or neutral detergent.
+
+
+     -,..•',/:1::-"'z:.J
+   [ '--   1..::C.IfjJ,
+
+          0 lliff£71< ~ ?J~ lt '"Crff:fiff l- ft v \ '1: <t-!. '/!: v \o
+          050°CSI,J::O):.J:3f95~1~ffl L..-ftv\'1:< t-!.'/!:v\o ~~~~{SO)J5htJ~db I? ~To
+          o 1f Y !J /, A:./ -s: /, ~ /7-~, ~ 1f ::t-~rt ~·--c:Ptv \ t~ ~? , mwx O)i11Z:ll\~ s1liJ ft 2::·· ~ tJ~ tt
+             t~ I) l- ft v q: <if. '/!: v \ o
+
+
+   [ Cautions ]
+      ODo not pour water directly on the air conditioner to dean it.
+      ODo not wash the air conditioner with water over 50°C, or it may be deformed or
+        discolored.
+      ODo not use gasoline, benzine, thinner, polishing, compound, etc, when deaning the air
+        conditioner or spray liquid insecticide over it.
+
+
+
+                                                                          -12-
+•   Fv/,"~/0)1ft:JW
+    Cleaning the drain pan
+
+
+                                    ::r: 7 :::I/ :3::fi:~FI'l~1~ffl l, "C v' Q ~, F v / /'~ /iJ~ilJ.h "C '2: "C, F v
+                                     /~:3::"J~ G-1±-Q =. ~ il~~ I? ~To Fv/tfil~"J~ Q ~, ~:JH;:7J<
+
+      ~- [/ '/ l'i '/
+                                                                                                         <
+                                    il~iffi~Un Q =. ~ il~ ~ I? ~TO) -c', 3 fJ JJI;:- 13Ui1ftf:JW L, "C tc ~ v'a
+     Drain pan                      The drain pan gathers dust when the air conditioner is used for
+                                    a long time, and clogs the drain pipe. If the drain pipe is clogged,
+                                    water may overflow outside the unit, so clean the drain pan once
+                                    every three months.
+
+
+
+
+    cm:JWJJ¥~J
+       F v //-\ / 0) 1±\ l=l 1\. !;: , it ::::1 1) ~ d :3: il~ "J ~ Q =. ~ iJ~ ~ I) ~ T 0) -c', F v //-\/:to J: V F v
+       /1±\I:::JI;:fi~l,"Cv'Q*::::I 1J~d3: :3::1&1? ~'2:, Old.ntc:m-ctttv'"C< tc~v'o
+
+    [ Cleaning method ]
+       Remove dust and dirt from the drain pan and its outlet and then wipe them with a wet
+       cloth.
+
+
+
+
+                                                    -13-
+•~m$0).to"f.A.n
+ Maintenanee for eondenser
+
+ ~m$0)lf]t!Jrg;O)iN1YlHJ:, Jil'riO)fibt~ t::: J: 0 :l}(f{O)@;l,- \,   *
+                                                             t~m!il!iR#F~'~9 0)@;1,.- \ t::: J: !J ~yO)zH'J:
+ lib !J *-9/J), :Pt~ < ~tan Jlt:::-8'UJ:~m$0)f1rri.&~~F71Ht-c,~~ L-, ~,~t:::r,t clflt!Jrg;O)
+                            *
+ iNtm ~ L-f~ ~th!:ff~ !J 1:t lvo iNim-9 0 ~ '6- I'd:, ~,f~ /7°0)~j1ffi ~~ 0 -c <t=. ~ 1,-\0
+ Cleaning period of the eooling tubes of the eondenser differs more or less with quality of sea
+ water and operation period.
+ However, inspeet it at least onee every three months by opening the head and rear eovers of
+ the eondenser.
+ If neeessary, dean the eooling tubes. Be sure to turn off the power switeh for pump before
+ deaning it.
+
+
+
+
+                                  Q)jiljr,rg;*ilfEO)~-~f~v\flz:ii:J: !J *r*J0):7}(:11R'6" ~ L, ~ G t:::~m$~
+                                     J: T 0) ::::r v :7 ~ 00 '6-, 1l<t!R '6- ~ L- -c <t=_ ~ v\0
+                                     Extraet all water from the lowest position of the piping system.
+                                     In addition, open the upper and lower eoek of eondenser and
+                                     let water flow out.
+
+
+
+
+                                  ®ictJO)~~~'ifL--c< t=.~v\0
+                                     Remove the right and left-end eover.
+
+
+
+
+                                  ®~ 0) J: 5 t:=:i}t;~ ffl f   7 YC'ictl?J~ G 7'' 7 :>- Y / :7'' L-, i!Jh ~ 1& !J
+                                     ~v\-c    <t=.~ 1_,\0
+                                     As shown in the figure, brush off eaeh eooling tube from left to
+                                     right alternately with a brush.
+
+
+
+
+                                                   -14-
+•*~ FFl, ~~ :a:1'* 11:::9 0 ~-g.
+ Maintenance before prolonged idle period
+
+ o-¥ 13 tl ~--nsm~~:a: L- -c r*Jit~:a: J:: <~11k L- -c <t-c. ~ "\0
+     Operate the fan only for half a day to dry out the inside.
+
+ o m~ .A -1 :» 7 :a:~, -r-WJ 0 -c <t-c. ~          "\0
+
+     Be sure to turn off the power switch.
+
+ 0 f%tp If i6:. G7'G ~ f;: 11<   :a: ;flp WL- -c <tt ~ 1t \   o
+
+     ~ OJ 'i 'i !;: L-   -c :f3 ~ 'i '"9 ~ , ~* OJ 13 !;: 7.k ;O\ ~iffl L- -c, We! If ntfiJJt~ '"9 0 -:. ~ ;O\ ~ I? 'i '"9   o
+
+
+   Extract all water from the condenser cooling tubes.
+   If water remains in the piping, it may be frozen in cold weather and the pipe damaged.
+
+ 0 F v ~o~ ~, F v ~If :a:i'f!Hw L- '""C <tt ~ 1t \o
+   Clean the drain pan and drain pipe.
+
+
+
+
+                                                         -15-
+6. !EW'L8t~
+   Regular inspection points
+
+
+ !EWL~~:a:1=r 5 ;::_ t      -c:, .::r::. 7 ::=~ /O)$~~:a:*~f;:~J5~', 2: ~ f;:f:*~:a:7'C~f;: L- -c .::r::. 7 ::=~ /f;:7f,SJ-
+ f,d1 ~m :a: ;e #f 2: -tt 0 ;::_ t n~ -c: '2: 'i T
+                                                 0
+
+
+ 8 T f;: M lfi f.t !EWI ~~~ 0) ~~Ji: :a: 1F L- 'iT o
+ It is desired to inspeet the air eonditioner regularly to prevent trouble and maintain it fully to
+ make it exhibit the best effieieney rather than servieing it after trouble oeeurred.
+ The simple regular inspeetion will be deseribed below.
+
+ ~~~O)#Jjif~'±, tc~O)f:.ObJmil!i.A~ y'f-:a:{A}ll: l-, ~?JI:a:im0-c< f-!_2:v\o
+ Be sure to turn off the power switeh before undertaking any inspeetion or maintenanee of the
+ air eonditioner.
+
+
+ ex 7 7 1 ;v)! O)yjlfjffl
+   Cleaning the air filter
+
+   ~~~,r:p 0)   *:=I !) :a: l& I) ~ '2:, ~ f;: '2: ;h v \ f,t{% JOO,:a:J! I) tf:l Tf:. 6b, .::r::. 7 7 1 ;v:)l iJ~ l& I) f'J ft ~ ;h
+   -c v \ 'i To ;::_ .:h:a::Bt < fJJ:II: L- 'iT t * ::=~ !J -c: .::r::. 7 7 1 ;v:)l 0) 13 /J~-J 'i IJ , mR:ll:n~~YT 15 t t
+   t f;:, 1% mi'mh n~1t -t -c '2: 'i TO) -c, J:: <¥J~rm L- -c <f-!_ 2: v             \0
+
+   ¥J!rffitf'i.::r::. 7 7 1 ;v>' :a:5i- L-lk -c:mtJ?::a: Btv \1t t L- td~, t t ® IJ .::r::. 7            f;:~;z 6b -c < f-!_ 2: v
+                                                                                                       ::=1 /                    \0
+
+
+   The air filter is attaehed to remove dust and dirt from the air and diseharge dean and eool
+   air. If the air filter is left unelean, it is dogged, air flow is redueed and eoolinglheating
+   eapaeity impaired.
+   Remove the air filter, and wash away dust and dirt from it with water, and return it to its
+   original position.
+
+
+
+ e!IEifi~O)x~         (#JJ)J<14i:tiJO)ti)
+   Replaeing the anti-eorrosive galvanized pieee (Sea water)
+
+                                        14i*Plif.i0 J:: tflif~O)Jm'J't :a:I!JJll:T 15 t:.6bf;:£,~-c:-9o
+   ~:ffij:O)~f;:I&fift-c v \15 !IEi'ci~~'±,
+   J\8 3.n A f;:-J.tf±:wtfihO)M:a:,~~ L-, £.~f;:J;t c -ex~ L- -c < f-!_2:v\
+   Saerifieial anode plates (eathodie proteetion zineliron) are attaehed inside the eondenser to
+   proteet the pipe and equipment for eooling water from eorrosion damage.
+   Cheek eorrosion degree of the plates periodieally, onee in :3 months, and replaee them if
+   neeessary.
+
+                                                                                             llti~Jf3!li!JH~
+                 Anti -corrosive                                                             Anti-corrosive
+                 galvanized plate                                                            galvanized plate
+                                                                                                J\·~
+                                                                                                Packing
+                                                                                                       */
+                                                                                               it
+                                                                                             Cover
+
+
+
+                                                           -lG-
+eFAN $111~ ft O)ti:ifB
+ Lubrication to the fan bearing
+
+
+                                                    7 7 ~ 0) @]~:a: f,t. ()) 6 ;Q:-. f;::. T ~ tc ()), 7 7 ~$111~ ft f;::. :Q:
+
+
+
+
+            ~
+                                                                     -c <
+                                                    ~~~JHt9 f;::. ttim L ti ~ 1t \o
+                                                    For smooth fan rotation, lubricate the fan bearing
+                                                    regularly.
+        )i)fllD
+  -----,----,--~/
+                          ;1/
+     Lubricating
+           port
+
+
+
+
+ ttirBFI'l,~ ·    · · •                  · • 2 ;h jj f;::.-oc
+                                              ( ~~ f~frf:i())~, F '/ ~ ~ ~0) (: ~ f;::. t ttna L -c ti ~ v\0)  <
+ t!U~~--v~.A ·        ·                     · r;;J//~.:::;~lV~.A 3J (~.:r.;v:;pifB (i*) !Mm)
+
+ Lubrication period · · · Once every two months
+                           (Lubricate it before operation season and before
+                                                                   placing it into a dock.)
+ Grease to be           · "Albania grease 3" (manufactured by Shell Petroleum Co.)
+    replenished
+
+
+                                        <
+                 :a: ~:tf L -c ti ~ 1t \0
+ CD-:7~ ~ ~ ~--Mt&
+   Remove the front panel of the casing.
+
+ ®7 7 ~O)Jli <f;::. 118" e ~~ ::~t' V~ .A=---'/ 7o;viJ~ ~ ;t ~ TO)"c\ .:C:.::. ;Q:-. 6 ttim L -c <ti ~ 1t \o
+   The 118" pin type grease nipple can be seen near the fan.
+   Supply the grease from it.
+
+ @~--V~ .A 3t±Ji::S::f:t,       7" V ~.A /J~$111~-9~ Fl'l, iJ:-. 6::? L I±!~ f~oc f;::. L -c <ti ~ 1t \0
+   Supply the grease until it comes out of the gap of the bearing a little.
+
+
+
+
+       ttna 0) ~, 11<51'~ :::t ~ iJ~?lB.A L t.t.v \ J: 5 f;::. t- -c <ti ~ v \0
+   [Caution]
+     Note that water and dust are not intermixed in the grease while supplying.
+
+
+
+
+                                                       -17-
+• 7 7 /~Jv }- O)~jJwnJ!I:
+ Adjusting fan belt tension
+
+
+                                                         ~;v }- iJ~ ~ 0 'd) Vi', A !) -y 7o~Jt:a:: ~J$1:1,:iJ~j/' ft   <ft tJ ,
+                        X
+                                                         ~ t:=.~;v f-. iJ~11JRjl] ~, ~il.FffO))Jj(IZs:Hc t ft tJ ~TO)'C'ff}nJ!I:
+ 7 7 './ 7'      1)    2E
+   Fan pulley§::~                                         L''C   <t-!. -6 v
+                            -
+                                                                          \o
+
+                       <(..17'                            ~   <lctT ~ v\~Jv HJ: J:: <{$V 0:: ~ iJ~ ib 0 t:=. 'rh?'±giJ~
+                                                         £,~-c'To
+
+                                                         If the fan belt is loose, it slips and air flow is reduced.
+                                                         Furthermore, loosing of the fan belt may cause
+                                 ~~/)~]'- IJ             vibration and noise.
+                                   Motor pulley          The fan belts are apt to stretch when they are new, so
+                                                         adjust them correctly.
+
+
+  ft :}3ff}nJ!I:O)IJ1j-~ f'J: 7 7 /qqb ~ 7 7 / ffl ~jl]~ljij]iJ~lE ~          <3f1flc ft 0 J:: 5 le 7±g ~ "( <t-!. 6 v\o
+ Note that the fan shaft should run parallel to the motor shaft when adjusting the belts.
+
+ 7~y / ;ll'tfj~ ~ f'J:TT ~,                    7 7 /~)V}- iJ~ Jt;Z_ ~To ;: O)~)V }- ~IZJO) J:: 5 ICflj'C';j:Jtl ;Z_ "(,
+ ~ 5mm t::.;btfO)iJ~~3'C'To                      t ~ :=n~J:.t:=.btr ~ ~ ICfJ:, WJm!l: ~ -c <t-!. 6 v\o
+ When the front panel of the casing is removed, the fan belts can be seen. V belt tension is
+ correet if the V belt slack i; about 5 mm when pressed lightly with a finger as shown in the
+ figure.
+
+
+
+
+ [ WJm !1: 7J 7:ft J
+      IZI 0) J:: 5 IC Wlm!I:T /' }- ~ ~'d) -c' 5cFfJ 0) jj[i'ij ~
+      ~J)J~~~jl] '6 -it 0 ~, ~)V}- iJ~ ~ ~ tJ ~To
+
+
+  [Adjusting method ]
+    Tighten the adjusting nut, and move the motor
+    to the direetion pointed by the arrow mark.
+    The belt is this tightened.
+
+
+
+
+                                                                 18--
+8mi~;%m/EO)~**
+  Additional tightening of the electric system
+
+   r~f30) ,~a- J:      <~** 1__, --c <tc: -2:: "\0
+  Additional tightening the following points.
+
+      J± jJ I'#] ~ ~ r*J :g:~ 0) l'i!M-=f
+      Terminals inside the pressure switch
+                                                                    c!::   <~;:*mi~ii»~:n 0 if~:B-~'i:ft;J-,~~ L,
+      mill!# I'#] ~ ~$'§ r*J 0) ~ )ilfij-=f                         --c <tc: -2:: "\0
+      Each terminal in the magnetic switch box
+                                                                    In particular, inspect the parts which
+                                                                    are subject to big current.
+      mirl*l'i!M-=f
+      Power source terminal
+
+
+
+   'i t;:milif!#l'#l~~1*,~t~ c!::'~;:fi~ L,t;:J!H*~:t:ft:B-r~ffir 1__, --c <tc-2:: v\0
+   Clean off dust from the contact points of the magnetic switch.
+
+
+·~$~~~0)~0~0)~~-~**- ff~~~
+  Inspection of each bolt loosing, additional tightening and inspection for gas leakage
+
+                                                         m:
+  {{J-t!t;% m!E 0) ~ ;v ~ 0) ~ 0 ~ ~'i jJ ~ iffim tL 0) lE!I;: t~ 1J , ..:C 0) {ill 0) ~ Jv ~ 0) ~ 0 ~ 't ~~if t~ (:' 0)   m:
+                                                                                  <
+  1E1 f;: t~ 0 t;: 'th :ft:B- ,~~ L,, ~ 0 ~ a-5€% Ttl~'£~, --9~** L, --c tc -2:: v\0
+                                                                             <
+  t~ :toiRJ ~ ~;: ff ~ ~~ a-1'J 0 --crffimtLO)'fiiPJTii» t~" \ tJ:o.WI'!J.r::: --c tc: -2:: "\0
+
+  Loosening of bolts through the refrigeration system may cause gas leakage and loosening of
+  other bolts cause noise, so carefully check all bolts for loosening, and additionally tighten
+  them if necessary.
+  Inspect the refrigeration system for gas leakage at the same time.
+
+
+8 ~F J]V -z -1 7° 0)--::> 'i IJ , F v ::.o -z ~ 0) 1~ 1ffl
+  Clogging of the drain pipe and drain pan
+
+  :::r:. 7 7 4 ;v?t ~;:11~ L, t;:M±*ii» F v~ /-z ~O)J:..r-...Jmf4: L,,     F v ~ /-z ~ a-r'IJ L, t;: 'i 'i~!:JJv-z-17°
+  a---=> 'i G1t 0 ::: c!:: ii» clb IJ 'i To AE:WL~~O) ~~'i::: 0)1~1ffl 't 1T 0 --c <tc -2:: 'v \0
+  The dust collected by the air filter drops on the drain pan and clogs the drain pipe, so
+  regularly inspect and clean them.
+
+
+
+
+                                                             -19-
+      8Jm$i~{Lf:O)~~
+         Reeording operation eonditions
+
+         m•mff, ~~ll<m~, ~~m~~~Jm~~~~~~~*~o
+          :=_;hf'i~?tEiltJz:~$:iJ'\JB!:=_ 0i::.~-§', ~IEIO)§'E13JIO)$~~~~~ tJ *~0
+
+        Reeord operation eonditions sueh as power souree voltage, eondenser water temperature
+        and room temperature.
+        Sueh reeords will help to find ea use of trouble in the future.
+
+
+
+
+ }~~S#Wl                ~~ ~ J_j[ !:=]              J~ ~ ~ f~                              !¥U 7E 1I ~                ~ :17\
+
+                  ~rJJR~EE                  ~J±~H~ J: VJ 7- ::r. '/ 7           JE11§-~J±O)±lO%fJ,i*JO):=_ c!::            V
+
+       ~          <%*1171< Wn tlffi.N       tlffi.N~H~ J: VJ 7- ::r. 'Y 7       :30'"'-' 4:3°C Mf&                         oc
+         f:3
+                  r%tPll<WJ\. n tlffi.Br~   {Jffi.Bf~+ t~ J: V) ')~ ::r. '/ 7   ilffi.Bf~ i3~4°C                           oc
+       I~
+       ~          ~I*J{lffi.Bf              11ffi.Bt~H~ J: VJ 7- ::r. '/ 7      15.5'"'-'25°CW.B                           oc
+                  rJHt:!J, ~~if             JW:~:to J: V~~~                     ~'ffif~:tJJR!JW, ~~ifO)f~v\=- c!::
+---
+
+
+
+
+      Inspect the following points and reeord them so that the air eonditioner ean be operated
+      effeetively for a long time.
+ Time of                                                                                                             Actual
+                    Inspection items           Inspection points                       Judging standards
+ inspection                                                                                                             state
+                  Power souree         Check with                               Within ±10% of
+                                                                                                                           V
+                            voltage        a voltage meter                                rating voltage
+                  Leaving condenser    Check with                                                                          oc
+          ~                                                                     Around ao~4:3°C
+          0
+        .......    water temperature        a thermometer
+         _..;;;
+          u
+          Q)
+                  Difference between
+          P<
+          (/)     entering and leaving Check with                               Temperature difference                     oc
+          ~
+        .......   condenser water           a thermometer                                    from :3'"'-'4°C
+          :>.,
+        .....-<
+        .......   temp
+          C(l
+        Q                              Check with                                                                          oc
+                  Room temperature                                              15.5~25°CW.B
+                                            a thermometer
+                  Vibration and        Check with                               Abnormal vibration
+                      operation noise          eye and ear                            and operation noise
+
+
+
+
+                                                            -20-
+••/~aa~~Mfi~tv~a~~~~
+ Inspection of High/Low pressure switch for pressure setting
+
+
+ ~~~a~m                  ,#, ~ ~ I§                          ,#, ~ ~ ~Jl                      ~lj    JE £     ~
+
+
+                    .fE:aa~ ~ Mfi~       c'ma{WJ . . · f#-!P1.k :a: 11:: e:ty·c a~        ~$0~1*1 ~~cb9             =- (:
+    ffj:            JEf@: OFF ~a~ :3:,#,              lH :a: Y! t~ iJ~ GT .:r. V
+                    ~TQo                                       ~
+                                                                                          •a1w1 +0.1MPa
+    1f.                                                                                   fE:afP.iJ +o.03MPa
+    J~                                       fE:afJlJJ . . -~mut~::~r:::~#:a:L-06
+    fj:                                                        -c a~~t:a: Y!t~tJ~ G
+                                                               7-.:r.v~
+
+
+
+
+               it      fr)!t                    R22                       HFC134a                    R404A
+
+                               @]~-go      2.3±0.1 MPa                    1.2 MPa              2.3±0.1 MPa
+ • a fP-iJ
+                               @]~)\         -¥ liJ 1j[ 1m                -¥ liJ 1j[ 1m             -¥ liJ 1j[ 1m
+
+                               @]~-go     0.2+0.02 MPa                    0.1 MPa            0.26±0.02 MPa
+ fE: a fP-iJ
+                               @]~)\      0.34±0.03 MPa                   0.2 MPa            0.42+0.03 MPa
+
+
+
+
+  Time of
+                     Inspection items                  Inspection points                   Judging standards
+inspection
+
+     ~              Inspect the dual        High pressure side ·    ·Stop .               Within allowable
+    ...,0
+     0
+    ·.-<            pressure switch for     condenser water and check it,                            tolerance.
+     Q)
+     0;
+                    OFF pressure            looking at the pressure gauge.
+     00                                                                                   High pressure side
+
+    -~
+    ·.-<
+
+     t\S
+     ;:j
+     ~
+                    setting.
+                                            Low pressure side · · · Close the
+                                            condenser outlet valve and
+                                            check it, looking at the pressure
+                                                                                                   ±0.1MPa
+                                                                                          Low pressure side
+                                                                                                   ±0.03MPa
+    ~                                       gauge.
+
+
+
+
+            Refrigerant                         R22                    HFC134a                       R404A
+
+                       Circuit-Cut        2.3±0.1 MPa                     1.2 MPa             2.3+0.1 MPa
+High press.
+   side                Circuit-In             Manual                      Manual                    Manual
+
+                       Circuit-Cut        0.2±0.02 MPa                    0.1 MPa            0.26+0.02 MPa
+Low press.
+   side                Circuit-In         0.34±0.03 MPa                   0.2MPa             0.42+0.03 MPa
+
+
+
+                                                     -21-
+7. {~:f_!0)£7-js:fp*
+   Basic work for repair
+
+                                           ..... jf;:z,t~~~~ ......
+               (R22 O)Jj-~;::.~fflT 0 o R404A O)~iff'i~-=f:rt:~~~l~~~{~ffl L -c < t~ 2': v\o)
+
+                                             Handling of Gas-leak detector
+ (The following is applieable for only R22, in ease of R404A, use with eleetrieal gas deteetor.)
+
+
+ ::r: 7 ::z / 0)/4J~Jk*~IJ~ G111-~Jk?J~~.tl 0 ;:::_ .!::: ?J~ &:> fJ 'i To          ;: :_ O)~if f'i}J 7- f.~JiJ!illi ~;::. J:: fJ ~nllmm ~
+       -c
+ Wf>l/~ {i~ :f!I! L f.t vt n
+                           f',f f,t fJ 'i -tt !v o
+ jJ' 7- ~J;u!illi O){~ffl ¥! f'i}J7-~J;u!illii&:JzH5l~ ~~;::.[le L -c &:> fJ 'i T7J\ :kffl1J- Y T O)~~Ji-r1*W L 'i To
+ The refrigerant may sometimes leak from the refrigeration eireuit.
+ So eheek the eireuit for leaking with a gas leak deteetor.
+ Handling method of the gas deteetor is deseribed in the operation manual attaehed to the
+ deteetor, but the following are the outline of handling method.
+
+   0 ~ n f'i Fl'l9 /;\. SkJ -r &:> 0 ~if ?J~ &:> fJ , 'i f-::_ l bZ q)( 2': n -c 7J ~ G~50)~ 1t ?J~ iEil ;: :_ 0 'i -r f'i b f 17, f,t 17~
+     GR~FI'l9 0) f.tl?J~ ;b 0 f-::_ rh, :7E )1-R~FI'l9 ~ ?J, vt -c iT"':) -c <t~ 2': v \o
+     *~ ~1~ 5 t-::_ rh;k{IJ~~ 5 ~n?J~ &:> :s 0) -ri&:Jlkv \ ~;::. f:±:7E51-r±Jl L -c <t~ 2': v\0
+
+      Take a suffieient time for eheeking, beeause gas sometimes leaks intermittently and it
+      takes a little time to ehange the frame eolor after sueking the leaking refrigerant.
+      Carefully handle the gas-leak deteetor not to get burnt, beeause fire is used in it.
+
+
+    CI&:Jlk:1JrtJ
+     Handling method
+
+        (1) ~Jn~O)Jft~~rnHt-c 7 ;v::z ~;v~~*-tf~ ~;::.An -c                                <t~ 2': v\0
+               Open the bottom eover of deteetor and fill the fuel eylinder with aleohol.
+        (2) Ji-.#1)~;::. ;:::_ f:=f'nt-::__ 7 ;v::z ~-;v~P:\:~ I&"':)     -c <t~ 2': v\0
+
+               Wipe off aleohol whieh has spilled out.
+        (:3)   JJOflf!V~!illi~;::. 7 ;v ::z ~ ;v~ y_±)\ L -c < t~ 2':       v \o
+
+               Change aleohol into the heating eontainer.
+        (4) ;:::_ f:=f';(l f-::_ 7 Jv ::z ~ Jv ~ P:\: ~ J& ":J -c   <t~ 2': v\  o
+
+               Wipe off aleohol whieh has spilled out.
+        (5)    JJO~$!illi~;::.,~)(L-c< t~'6v\o
+               Ignite the heating eontainer.
+        (6) ~!illiO)~j:_l?)~~~i:J;::.~;b":Jt-::__GWfiHi!/"/ f:';v~OOv\-c< t~'6v\o
+               Open the adjusting handle after eomplete eombustion of eontainer.
+        (7)    7   -y 7---rTfi'J\='   <,~)( L -c <t~ 2': v           \o
+
+               Ignite the deteetor at onee with a mateh.
+
+
+
+
+                                                                    -22
+                         <
+     (8) %~iJ~$ ft 0 tz: G~~ L "C tc '6 v 'o    <
+         When the flame ring is heated red, try to detect gas leakage.
+
+          O%~&Jt~ttm-too
+             Watch flame
+
+
+
+             rlffi¥~:a   iMJg/Ji              7f A rlffi ¥~:a   ~ni/fj>                 %       (/)   ~
+
+                      5"-' 25                        0.35----- 0.85                ~            ~         ~
+
+                   25"-' 40                          0.85"-' 3.2                   ~            ~         ~
+
+                   40"-'110                           3.2 "'-' 8.5                 ~            ~         ~
+
+                  110"-' 160                         8.5 "-'12.5                   ~ iJ~ iP 0     f;: ~~~
+
+                  160"-'600                         12.5 "-'38.5                   ~ (J) 5~ v' ~ ~ ~
+
+
+         ( Flame reaction )
+
+         Leaking volume                      Gas leaking volume
+                                                                                        Flame color
+              Approx. g/month                       Approx. m3/sec.
+                      5"-' 25                        0.35"-' 0.85                   Very light green
+
+                   25"-' 40                          0.85"-' 3.2                    Light green
+
+                   40"-'110                           3.2 "'-' 8.5                  Greenish purple
+
+                  110"-'160                          8.5 "-'12.5                    Purplish green
+
+                  160"-'600                         12.5 "-'38.5                    Greenish violet
+
+
+
+     ( 9) #~M C, % ~ ?~ L "C tc '6 v'o <
+          Close the valve and extinguish detector.
+
+
+
+
+1*:~, m1illritd'i{~:J:IIH'F~tc:t3v'"C~'i, f%fr_liJ~:k~9Jtcjjjctfj Lftv'J: 5 tc, ~/7°::$t'?/~1T
+0   --c f%t!J!!; ~?k1E1rra~tc~r66 --c tr- G fp~ L --c <tc t:: v'o
+~ /7° -!l? /iJ~ --c ~ ttv 'fF~tc:tGv          '--c ~'i, @Jlj)(!J&fit ~{5/:!)i~T 0 iJ'-', JVR%Ji5~ td'i:&!JF~3\t1!3'~~Jm
+~ L "(   <tc '6 v'o
+
+& Caution
+Store the refrigerant to condenser by pumping down, due to prevent the emission of
+refrigerants into the atmosphere during maintenance, overhauling or repair work.
+In case of the pumping down is impossible, consult with your dealer for repairs, whether to
+use the recovery equipment.
+
+                                                    -23-
+                                     Vacuum drying and refrigerant charge
+
+                                 <
+x 7 ::=r /i*J0)14J9Jt?J~tt tt0 t::,!:: ~~, ;r: iJ ttv\,!:: ~, ~ t::f:t@%,tt ~'?J~1IBA. L- -cv\ .:sm-5'-f:t?k
+0) =- ,!:: ~;:: r±Jl L- -c ~@!YzJ~ • 1419Jtx~ ~n -c t= ~ v \0           ':) <
+If no refrigerant remains in the air eondenser, it beeomes short or air is intermixed into the
+refrigeration circuit, evaeuate the eircuit and recharge the refrigerant .
+
+• 1419Jtf:t#t~Eii ~ )t~ L- -c <t::!. ~ v \o
+   Charge the predesigned amount of refrigerant.
+   ( ~}Jfl Jt~ f'j:ifm :Jti;,\t,!:: ft i) ~T        <'
+                                             X 7 ::=r /~;::~m! ;6~ ;a~ 17~ i) ' !'.&~~ 0) )Jj{[Zg ~;:: ft i) 'iT 0)
+
+   (It is easy to overeharge the refrigerant when eharging it additionally. Overeharged
+     refrigerant puts overload on the air eonditioner and causes trouble with air eonditioner. )
+
+ ·~@:fz;~O)AIJ~;::, i'.&~~iff')f;O~ :b.tUi', %~~;::{~:@ l- -c 17~ 0fr-:J -c                            <t= ~ v   \o
+
+   Before evacuation, repair leaking points eompletely if there is any.
+
+ex~T 0 l%9Jtf:t,              'i *- 'b 0 -c~+iJIIJ,J\:0-f'J L- -c .tGv \t::)J?J~~fiJ-c:To
+   It is advisable to divide the predetermined volume of the refrigerant into small containers,
+   weighing it.
+
+
+IIIUAP       1r-..- UAP -7 for R404A
+
+                                                                                                                          --------
+   R404AO)tb]i5
+In case of R404A
+                                                                                                                      f--- --- ">1
+  i1H~;J-r Yr-.::
+                                                                          ~g
+                                                                          Pipe
+                                                                                                                      1    11
+Refrigerant                                                                                                           I              ~~~ I
+ cylinder                                                                                                             I ;cond         enser
+                                                                                                                                      1
+
+
+
+
+                                                                                        .Sg ;j{ / ;·
+                                                                                                                            ~ oo)
+                                               ~t!i:~
+                                                                                      Vacuum pump                     ~'Jjji"' -V
+                                 Weighing machine                                                                To power source
+
+
+IIIUAP-lr-..-UAP-7 for R22
+
+
+
+
+                              )#~;t('yr-.::
+
+                             Refrigerant
+                               cxlinder
+                                                                        Joint for
+                               (R-22)                                   refrigerant charge
+
+                                                                     --(]:: ~;m!""'
+                                              r::':::=:::::==:'::J     To power source
+                    ~t:i:~
+                                              .@'ij{y)
+        Weighing machine
+                                        Vacuum pump
+
+                                                                         -24-
+[£,~ ft. I!{.~]
+Tools to be required
+f%y_l, if-~..n--.::, ~~~~7°, M@t#(V2L 7v7'T~ ~, ~ff(6.4CuT)
+Refrigerant cylinder, Vacuum pump, Stop valve (V 2), Flare nut, Copper tube (6.4CuT).
+
+
+
+
+[~ff)Jy~]
+Operation method
+
+CD1%Y.l7-t ~~ ffl~-=f.O) 7 v7-T ~ ~ ~~:ti" L- --c <tc. 25 v'o
+  Remove the flare nut from the pipe joint for refrigerant charge.
+
+®7-t ~~ ffl~-=Ftc~C\ff ~~~ L-, M~JtJf V ~~fHt"C~P'l tcf%trt~ )\;h, "C <tc 25 v'o
+                                                        1
+
+   Ut-~ 0.2MPa 'i --c')
+
+  Connect a pipe to the joint for refrigerant charge, open the stop valve V 1 and let the
+  refrigerant enter into the unit.
+  (Up to approx 0.2MPa)
+
+®7J ;z. ~~$:--c'ihNn~m:a~ tt.v 'ir-1lt~ L-, rhNn:O~ tb 0 ~-Ettc ~:tf~JE L-, ¥HJ®, @O)ff~~ L-
+   --e <tc. 25 v'0
+  Check whether there is a leaking point with a gas leak detector, if any leaking point is
+  found, repair it and do the work mentioned in ® and @.
+
+®. 'ffi' ;O~ ft. ~t ;h, ~i V ~ I~¥Ht "C , ~ ~ ~ ~ 7° ~ ~!lii L-, ~ P'l ~ ~ ~ tc L- "C <tc 25 v 'o
+                          2
+
+  ~~~~/O)~!jiir.p, ~itEI7Ji!£5t;O~ 20°C£..tJ::O)~-E;-~J:, ~~7°J:: 'J~f:~;O~I±\tt.< ft.--::>"C:O~G
+  1 ~FF1,f.¥.£5t~~~ljii l- "(   <tc 25 v   \o
+
+  ~ itEI71ill£5t;O~ 20°CJ;rF 0)~-E;-~J:,   5°C T;O~ 0 ;:::- C: tc, 30 )j-M;:& L- "C < tc 25 v 'o
+  If nothing wrong is found, open V 2 and operate the vacuum pump.
+  If ambient temperature is over 20°C during vacuum operation, operate the vacuum pump
+  for another hour after exhausting no air.
+  In case, ambient temperature is under 20°C, extend the vacuum operation by 30 minutes
+  for every drop of 5°C.
+
+®P&J\~t:a~ -0.098MPa tctt. 0 "Cv' 0 ~ C: ~1lt~ L-, M~Jli# V 2~M t-                     --c <tc 25 v\0
+  Confirm that suction pressure gauge reading is - 0.098MPa, and close the stop valve V 2.
+
+
+
+
+                                                   -25-
+®M~lt# V1 (*/~{i~O)tO)) ~FllHt-c 10-~~ 0.2MPa ~--c:¥f-J±~--cfl3:V\Jf.A~J;!t~1T0
+  "C   <f::!_ '/:!: v\
+                     o
+
+  10-9Jtt~3i5±j;'9 0 mJt;:ft-frJ!t* /~0)1Eit~~IJ!E ~ ---c                       <t:_ f:!:v\0
+  Open the stop valve V 1 (attached to the cylinder), raise the refrigerant pressure up to
+  0.2MPa, and check the circuit for leakage.
+  Before changing the refrigerant, weigh the refrigerant cylinder.
+
+(1)~1%/J)ftft.:hf::C t.J!!Eit~ --clflfrJtt~3i5±j; ~ ---c                  <t::!_ f!:v\o
+  If nothing wrong is found, charge the predetermined volume of refrigerant.
+
+®3i5±j;1~f'i V1 ~MC ---c .::r: 7 :=z //J> ~ ~e,rg;~ !'if'~,                     7 -y ~-s/ffl~-=f.f;: 7 v7-t';; }>, ~!f~ I&
+   IJ {-j· ft, ;/ffiN .:h 0) ft v\ J: 5 [;: :_ ~ 0 iJ > 1J   m66 "C <t::!_ '/:!: v\o
+
+
+  After charging, close the valve, and remove the pipe from the air conditioner and attach
+  the flare nut and blind cover to the pipe joint for refrigerant charge, and tighten them up.
+
+
+
+Cautions
+
+   10-frJit*~l=j:l [;:7J<)j-;J)A_ ~ ft v \ J: 5 f;:?'±g ~ "C               <f::!_ f!:v   \o   tij(~:$'0) JJl'!:IEI [;: :_ ft IJ ~To
+   Be careful not to get water into the refrigeration circuit, or it may cause trouble.
+
+
+
+
+                                                                 -2G-
+                                           -    n~~#O)wmm           -
+                                    Adjustment of expansion valve
+
+JW5.1t#f-±Im-f;::tQ1t\-c3'E7HIIiJ~~.n-cv\0fcbl),                    J-;.tcl? f;:WIIJ~T0;:. ~ f'i:i!lift-c <tC.~v\0 ~D>
+:3:1~--fWIIJ~T 0 m-flf'i, ~, i"EEJJ~t :3: ~ -c lE 1ltftJ!l!!Jlif;: ft 0 J:: 5 WIIJ~ L- -c <tc ~ 1t \0 ft :Jo, WIIJ~
+(J) ~ f'i clb GiJ:. C 67)/Ea,~ :3:ii~ L- -c :tov \ -c <tc ~ 1t \0
+ft:to, WIIJ~tl c f'ih: f;: @Jitfi{{'l~(J)~:fiiJ~~JJo L- ~To JW~ § {Lfs:(J)/FJ'J-fi- J:: IJ , ~r_ffil_fm (J)J& IJ 1-t
+                                                       <
+ft :tJ\ff~ iJ~ /F ~ --c clb 0 m-fl iJ~ clb 0 tc 61) ¥.± ~ L- -c tC. ~ 1t \ o
+The expansion valve has been adjusted at the factory, so avoid adjusting it unnecessarily.
+However, if necessary, adjust it correctly, referring to the pressure gauge. Confirm the
+starting point before adjustment.
+Counterclockwise rotation of the adjusting screw increases refrigerant flow. Note that trouble
+with expansion valve is in most cases due to wrong installation of the feeler tube rather than
+expansion valve.
+
+
+
+
+                                            •i!~mM~O)J&~v'
+                                     Handling of magnetic switch
+
+·~~~iJ~*51Ht-cl\'ktC. L- <m~ L-tc ~ ~ f'i, mm~M~:3:J& I) ~;t ~To ~.#::a:~~/~~, -y A!)
+  ft ~,,-cm< ~ iJ:.;t 0 -c·t!~~iJ~fE;T L- ~ TiJ:. Gft 0 A:< :i!lift-c <tC. ~ 1t \0
+  If the contact of the magnetic switch is burnt excessively, replace it. Do not polish the
+  contact points with sandpaper or file, or the capacity of the magnetic switch is reduced.
+
+
+
+ Additionally tighten the screws for magnetic switch to prevent inferior contact or
+ over-heating.
+
+
+
+
+                                                    -27-
+  8. Trouble and countermeasures
+State of                                      Position           Cause of                 Points of
+                        Trouble                                                                                 Countermeasures
+trouble                                         of trouble               trouble                 diagnosis
+            1.1              1.1.1           (A) Not due to    (a) Electric            Measure electricity     (>Repair devices in
+            Both fan and     Green pilot        trouble           interruption.        with a tester.             switch board.
+            compressor       lamp does          with air       (b)Wrong wiring in      If another electric     (>Replace fuse.
+            do not           not light up.      conditioner.      power source.        device is used from     (>Correct wiring.
+            operate when                                       (c) Power fuse is       the same power
+            operational                                          blown off.            source, operate it to
+            switch is                                            (Fuse in switch at    see whether
+            turned.                                              hand is blown         electricity is
+                                                                 off.)                 supplied.
+                                                               (d)Single phasing.
+                                             (B)Electric       (a) Fuse is blown off   Check continuity        Replace fuse and
+  ,....._                                       circuit.          and bad contact.     with a tester.          correct wiring.
+     m
+   ·~                                        (C) Operational   (a)Trouble or bad       Check continuity        Repair or replace
+   ~                                            switch.           contact.             with a tester.          them.
+   ·~                                        (D)Over-          (a)Contact points       Check continuity        Repair or replace
+   ,.!!:l
+     Q)
+                                                current           are left open due    with a tester.          them.
+   ~                                            relay.            to trouble.
+   ~
+   ,.!!:l
+                                             (E) Pressure
+
+   "§                                           switch.
+   .§                                        (F) Compressor
+   .8                                           thermostat.
+   ~                         1.1.2           (A)Magnetic       (a) Bad contact.        Check continuity        Repair or replace
+  ]                          Green pilot        switch for     (b)Magnetic coil        with a tester.          them.
+     s
+  -.....-                    lamp light         fan motor.        failure.
+  "d
+                             up.
+    §
+  '€        1.2              1.2.1           (A) Not due to    (a)Thermostat           Turn thermostat
+    Q)
+
+   ...,
+    0..     Fan is           Green pilot        trouble.          setting is at        dial toward
+     s
+   .;Q
+            operative, but   lamplight                             "WARM".              "COOL".
+    M       compressor       up.                               (b)Since suction air    Warm feeler part of
+  ;.§
+            inoperative.
+  8
+  ....l
+                                                                  temperature is
+                                                                 too low to turn
+                                                                                       thermostat by
+                                                                                       griping it.
+                                                                  on thermostat.
+                                             (B)Magnetic       (a) Bad contact.        Check continuity        Replace it.
+                                                switch for     (b)Magnetic coil        with a tester.
+                                                compressor       failure.
+                                                motor.
+                                             (C) Compressor    (a)Trouble or           Check insulation        Replace
+                                                motor.           burning.              state with a megger.    compressor.
+                                             (D)Compressor     (a)Trouble or           In this case,           Replace
+                                                                 burning.              compressor is           compressor.
+                                                                                       humming.
+
+
+
+                                                               -33-
+State of                                      Position           Cause of                 Points of
+                       Trouble                                                                                  Colmtenneasures
+trouble                                          of trouble             trouble                  diagnosis
+             1.2            1.2.1            (E)TI1ermostat    C.ontact points are      CDmpressor does not Replace it.
+             Fan is         (}reen pilot                       not turned on due to.    operate when feeler
+             operative, but lamp light                         (a) Trouble with         tube is wanned.
+             compressor     up.                                    switch.              But it operates when
+             inoperative.                                      (b) Gas leakage          thermostat is
+                                                                   :from feeler tube.   short-circuited.
+                                             (F) Electric      (a)But contact,          Check continuity       o_)rrect wiring.
+                                                circuit.          disconnection or      with a tester.
+                                                                  single phasing of     In case of single
+                                                                  compressor            phasing, motor is
+                                                                  circuit.              hmmning.
+             2.1              2.1.1          (A) Not due to    (a)CDndenser water       Check piping,          Open valve if they
+             Both fan and     Green pilot       trouble           is not supplied.      valves and pmnp.       are dosed, take
+             compressor       lamp goes         with air       (b)CDndenser water                              necessary
+             are operative    off               conditioner.      is short.                                    countermeasures if
+             but stop soon.                                    (c)Cm1denser water                              piping is wrong.
+                               High
+                                                                  temperature is                               Check whether
+                               pressure
+                                                                  high.                                        pump pressure is
+                               switch has
+                                                                                                               low or pump
+                               functioned.
+                                                                                                               rotates reversely
+                                                               (d) Insufficient         Inspect valve          Open them
+                                                                   opening of stop      opening.               correctly
+                                                                   valves in
+    d                                                              refrigeration
+    8
+    [f)
+                                                                   system.
+    [f)
+
+
+   .....§<
+    00
+                                             (B)\Vater         (a)C{)()ling tubes       In this case leaving   Clean cooling
+   .....                                        cooled             are s1ained with     water temperature      tubes with a
+  _g
+  '"Cl'                                         condenser.         dust.                is low, but            brush.
+
+    s
+    Q)
+                                                               (b)C'Dndenser water      condenser              Replace damaged
+  \@                                                               circuit is           temperature is high.   packing.
+    Q)
+    0..                                                            bypassed due to
+   8
+  .~
+                                                                   short-circuit
+    bJJ                                                            caused by
+  E                                                                packing failure.
+  8.:;q                                      (C)Refrigerant    (a) Non-condensable      Difference between     Recover
+                                                                   gas is intermixed    leaving water          refrigerant.
+                                                                   in refrigerant.      temperature and        Extract
+                                                               (b)Refrigerant is        temperature            non-condensable
+                                                                   over-change.         corresponding to       gas.
+                                                                                        condenser saturated
+                                                                                        pressure excessively
+                                                                                        large.
+                                             (D)Pressure       (a) Wrong                Inspect pressure       Adjust. it to correct
+                                                switch.            adjustment.          with a pressure        working pressure,
+                                                                                        gauge.                 but do not correct
+                                                                                                               designed regulating
+                                                                                                               pressure.
+
+
+                                                               -:34-
+State of                                    Position           Cause of                 Points of
+                     Trouble                                                                                  Countermeasures
+trouble                                        of trouble             trouble                  diagnosis
+           2.1             2.1.2           (A) Over-         (a)Bad adjustment.       Measure current        Adjust it correctly.
+           Both fan and    Green pilot         current                                with an ammeter.
+           compressor      lamp goes           relay.
+           are operative   off.
+                                           (B)Compressor     (a) Current is           Check compressor,      Find cause of
+           but stop        (Over-
+                                              and fan            excessive.           fan, compressor        trouble and take
+           soon.           current
+                                              motor.                                  motor and fan          necessary
+                           relay has
+                                                                                      motor.                 countermeasures.
+                           functioned)
+                                                                                                             Check pressure
+                                                                                                             switch as well,
+                                                                                                             because the trouble
+                                                                                                             may sometimes be
+                                                                                                             caused by
+                                                                                                             malfunction of
+                                                                                                             pressure switch as
+                                                                                                             stated in 2.1.1
+                           2.1.3           (A)Nodueto        (a)Obstacles.            Check air filter.      Clean air filter.
+                           Green pilot       trouble.        (b)Opening degree        Check stop valves      Open stop valves
+                           lamp goes                             of stop valves on    on refrigeration       on refrigeration
+   ~                       off.                                  refrigeration        system for opening     system correctly.
+
+   s
+   CfJ
+
+
+   CfJ
+                           (Low
+                            pressure
+                                                                 system is
+                                                                 insufficient.
+                                                                                      degree.
+
+   ~
+  ..0                       switch has     (B)Filter for     (b) Filter is clogged.   When air               Replace filter.
+  "d"
+   Cl)
+                            functioned.)      refrigerant.                            conditioner is
+   ~                                                                                  operated with
+  <8
+   Cl)
+                                                                                      contact points oflow
+   p..
+   13~                                                                                pressure switch are
+  .;!.1                                                                               short-circuited,
+   b.O
+  ]                                                                                   temperature
+   8
+  C,)                                                                                 difference before
+  c-i                                                                                 and behind filter
+                                                                                      becomes excessive.
+                                           (C) Expansion     (c)Trouble.                                     Replace it.
+                                               valve.        (d) Gas leaks from
+                                                                feeler tube.
+                                           (D)Refrigerant    (a) Refrigerant                                 Recharge
+                                                                 charge is short.                            refrigerant.
+                                                                                                             (Find cause of
+                                                                                                              leaking with a gas
+                                                                                                              leak detector)
+                                           (E) Pressure      (a) Bad adjustment.      Check pressure         Adjust pressure
+                                               switch.                                switch for pressure    switch correctly.
+                                                                                      with a pressure
+                                                                                      gauge.
+
+
+
+
+                                                             -35-
+State of                               Position           Cause of                Points of
+                    Trouble                                                                              CountermPasures
+trouble                                   of trouble             trouble                 diagnosis
+           3.1            3.1.1       CNNotdueto        (a)Cooling load is      Check if heat t:ource   Take m'K:essary
+           Both fan and   Airflow       trouble.           excessive.           is added, numbers       countermeasures.
+           compressor     rate is                                               of occupants
+           are            correct..                                             increase or windows
+           operative.                                                           or doors are left
+                                                                                open.
+                                                        (b)Air discharge        Inspect.                Rectij)'
+                                                            directions of
+                                                            plemun chamber
+                                                            are wrong, or
+                                                            position of
+                                                            ducting is wrong.
+                                                        (c) Cool air cannot
+                                                            be discharged
+                                                            evenly by
+
+   g
+   ·.-<                               (B)Expansion
+                                                            obstacles.
+                                                        (a) Bad adjustment.     Oin case gas leaks,     <)If expansion
+
+  i.s                                    valve.         (b)Gas leaks from .
+                                                            feeler tube.
+                                                                                  evaporator :inlet
+                                                                                  piping is frosted.
+                                                                                                          valve is wrongly
+                                                                                                          adjusted, adjust
+   '~
+                                                        (c) Feeler tube is      <)In case feeler tube     it, but do not
+    G'
+    ~                                                       wrongly held.         is wrongly held,        adjust it
+    0)
+    d
+                                                                                  compressor              lmm'K:essarily
+   ~
+    on                                                                            sometimes gives       <)Correct
+  ,§
+                                                                                  out abnormal            attachment of
+    §
+                                                                                  noise due to liquid     feeler tube.
+    "5
+   ,.D.
+                                                                                  hammer.               <)Replace feeler
+   ~·
+                                                                                                          tube ifitisoutof
+    §                                                                                                     order.
+   ~
+   0)
+    0..                               (C) Refrigerant   (a) Insufficient        Evaporator :inlet       <)Additionally
+   .iQ
+    on                                                     refrigerant          piping is frosted.        charge
+  ll                                                       charge.                                        refrigerant.
+  8eO
+                                                          an such a degree                               (Find leaking
+                                                           that low                                       points and
+                                                            pressure switch                               repair them)
+                                                           has not
+                                                           functioned.)
+                                      (D)(\mdenser      (a) Condenser           High pressure is        Check condenser,
+                                         and its           water flow rate      abnormally high.        piping, valves, and
+                                         related           is insufficient                              pump.
+                                         parts.             and water
+                                                           temperature is
+                                                           high.
+                                                        (b)Cooling tubes
+                                                            are stained.
+
+
+
+
+                                                        -:3()-
+State of                                      Position            Cause of                Points of
+                     Trouble                                                                                  Countermeasures
+trouble                                         of trouble               trouble                 diagnosis
+           3.1               3.1.2           (A)Not due to      (a)Fanruns              Check.               Rectify if
+   ~
+  ·~       Both fan          Airflow            trouble.            reversely.                               necessary.
+  ~        and               rate is                            (b) Blades of air
+  .s
+  .;!l
+           compressor        insufficient.                          discharge grille
+           are                                                      are very tight.
+    g
+    Q)
+           operative.                                           (c)Opening degree
+  ·o                                                               of duct damper
+  ~
+  Q)
+    bJ)                                                            is insufficient.
+  ll                                         (B)A:ir passage.   (a)A:ir passage is      Check.               Rectify if necessary
+   §
+   "';j                                                            wrong or foreign                          and remove
+  ..0                                                              objects exist.                            foreign objects.
+  .-o'
+   §                                         (C)Fanbelt         (a)Slip due to          Inspect.             Adjust tension of
+  ~Q)                                                               loosening of fan                         fan belts.
+    p..
+  . ;!l                                                             belts.
+    bJ)
+
+  ll                                         (D)Air filter      (a)A:ir filter is       Check air filter.    Clean it.
+  8oo                                                               clogged with
+                                                                    dust.
+           4.1               4.1.1           (A) Fan            (a)Rotoris              Inspect fan.         Repair or replace
+           Cooling is        Fanandits                              damaged.                                 fan.
+           sufficient, but   related                            (b) Fan shaft on fan                         Remove foreign
+           uncomfortable     parts.                                 bearing is                               objects.
+           vibration and                                            damaged.
+           noise take                                           (c)Set screws for
+           place.                                                  rotor are
+                                                                   loosened.
+  .]
+   (1j
+                                                                (d) Foreign objects
+                                                                   are uneven.
+   ::..
+  ~                                          (B)Fan belt        (a)Vibration or         Check fan belt.      Adjust tension of
+  §                                                                 contact due to                           fan belt or replace
+  .~                                                                fan belt                                 it if necessary.
+   8                                                                loosening or
+  ~
+                                                                    tension.
+   §
+   8                                                            (b)Width of fan belt
+  ~                                                                 is uneven.
+  .~-                                        (C)Fan pulley      (a)Installations of     Check pulleys.       Rectify them.
+   8                                            and fan             pulleys are
+   g
+  ·_p                                           motor               wrong.
+   ~
+   Q)                                           pulley.         (b) Parallel lines of
+  8'                                                                pulleys are
+  -.::t<
+                                                                    wrong.
+                             4.1.2           (A) Compressor     (a) Liquid hammer       Check compressor.    <)If internal
+                             Refrigerant                            due to adjusting                           compressor
+                             system.                               failure of                                  parts
+                                                                    expansion valve.                           malfunction,
+                                                                                                               replace a whole
+                                                                                                               compressor.
+
+
+                                                                -37-
+State of                                    Position           Cause of                Points of
+                     Trouble                                                                                  l~tmtermeasures
+trouble                                        of trouble             trouble                 diagnosis
+           4.1               4.1.2         (B) Flexible      (a)Flexible tube        Check flexible tube.    Replace flexible
+           ().1oling is      Refrigerant      tube              L'lilure.                                    tube.
+           sufficient, but   sy&tem.
+           uncomfortable     4.1.3         (1\)lVIagnetic    (a) Bad contact of      Inspect magnetic        Repair, dean or
+           vibration and     Elech'ic         switch.            each part.          s>vitch.                replace magnetic
+           noise take        devices.                        (b)Bad contact                                  switch.
+           place.                                                points.
+                                                             (c)Rust, dust or
+   g                                                             foreign object in
+  ·.c(<)
+    ~                                                            steel core
+  ~
+  ..-'"                                                         connecting part .
+  'U
+   §                                                         (d) Bad contact or
+    Q)
+                                                                rattling of
+  ·aQ
+    (fJ
+
+
+                                                                 push-button
+  ~
+   si)                                                           switches and
+                                                                 other switches.
+  il(<)
+   o)"
+                             .:1.1.4       CA.> Not due to   (a) Bad installation.   Inspect installation.   RectifY
+  .~                         Others           trouble.                                                       :installation.
+   8                                       (B)Fan motor      (a) Bad installation.   Inspect fan motor       Rectifj' fan motor
+   §
+  ·.c(<)                                      base.                                  base.                   base.
+   65                                      (C)Screws         (a)Set screws on        Check screws.           Repair them.
+  .~
+  '-../
+
+  .,f                                                            external plates
+                                                                 are loosened or
+                                                                 fallen off.
+                                           (D)Piping         (a) Piping is in        Check piping.           Rectifj· piping if
+                                                                 contact with                                necessary
+                                                                 casing or other
+                                                                 devices.
+                                                             (b)Gauge piping
+                                                                 vibrates.
+           5.1                             UVC:\1oling       (a) Wrong tightening Check them.                Additional
+           \Vater leaks                       water              or damage.                                  tighte11ing or
+           outside air                        piping.        (b)Waterjackets at                              repair of piping.
+    e.1
+    Q)
+    ~      conditioner.                    (B)\Vater             inlet and outlet                            Additional
+   .~
+   -+-'                                       cooled             are loosened.                               tighte11ing of water
+  ~
+    Q
+                                              condenser.     (c) Packing is                                  jackets or
+    8
+  ·~                                                             damaged.                                    replacement of
+    Q)
+  '"0                                                                                                        packing.
+  ......
+   _...,
+    (fJ
+                                           (C) Drain         (a)E:-..-ternal drain                           Clean, repair or
+                                                                                     Inclination of
+    g
+    (fJ                                        piping.          piping wrong.        external piping is      rectifjr drain
+  ~
+    (<)
+    Q)
+  ....-<
+                                                             (b)External drain       :insufficient           piping.
+    ~
+    Q)
+   -+-'
+                                                                piping and joints    Do not comKx:t drain
+  hS5
+  ~                                                             are clogged.         piping to cooling
+   10                                                        (c)Internal drain       water drain piping.
+                                                                piping is
+                                                                damage.
+
+ Notes: The troubk! and countermeasures stated above only for eooling for heating are included.
+
+                                                             -:38-
+Recommended oil
+ A) In the case of SEMI-HERMETIC TYPE COMPRESSOR.
+
+
+
+~
+MAKE                                             R22                            HFC134a or R404A
+
+ EXXONMOBIL                         CAGOILARCTIC 300ID                    ARCTIC EAL68
+
+ CASTROL                                                                  ICEMATIC SW68
+
+ JX NIPPON OIL & ENERGY                                                   FREOL a68N
+
+ CHEVRON                            CAPELIA WF46,68                       CAPELIA HFC 55
+                                   SHElL REFRIGERATION OILS4              SHElL REFRIGERATION OILS4
+ SHOWASHELL SEKIYU
+                                   FR-V46                                 FR-F68
+
+  B) In the case of HERMETIC TYPE COMPRESSOR, change of the oil is impossible.
+
+
+
+
+   CD fJliJ[§Jf;:::ftiH~il;;J& 1J 1-t~t G:h--cv \o~iJ:\ib I? ~To
+   ® fJI.IJrmf=~~~ .A?' v t-iJ:\J& I? 1-t~t Gn--cv \o~, lf.lma~\ a~, ~ <bf= 2o c~:<r~ 1...- --c <tc'6v \
+                                                                                 0
+
+
+
+
+   ® lf.J~O)* v t- 'Jf.A 7-1 ~fu~-1 /~7-*iJ:\ibo~, ~tl'ni~£ t.-ttv y-e< tc'6v \
+
+
+                               I EXCLUSIVE USE FOR GALLEY I
+   CD The control panel may be fitted on the side wall instead of inside.
+   ® In the case of the thermostat fitted on the side wall, keep the temperature setting at 20 deg. C
+       both in cooling and heating mode.
+   @ In the case of the by-pass valve fitted on the hot gas line, don't change the valve openness.
+
+
+
+
+                                                              ~DUCT CONN. FLANGE
+                CONTROL PANEL_/
+                                                              /THERMOSTAT
+
+
+
+
+                                                   39~
+Caution for Refrigerant Gas Handling
+
+(1) Regulation
+          Refrigerant such as R404A and R-22 should be handled in accordance with
+          "Regulation of High pressure Gas".       Refer to "Regulation of High pressure Gas"
+          that contains some standards so as to avoid accident.
+
+
+(2) Handling gas vessel
+          The refrigerant is contained in a high-pressure gas vessel that is designed and
+          manufactured suitable for its purpose.     Take care for handling so as not to have
+         damage on a vessel.
+
+
+(3) Storage
+         The refrigerant is not inflammable gas, but a vessel should be stored in well
+         ventilated and shade place same as other high-pressure gas.
+
+
+         Otherwise the refrigerant gas may be released to atmosphere through a safety
+         device because the pressure increases according to environment temperature.
+
+
+(4) Ventilation
+         There is a tendency that the refrigerant gas gathers on the floor because it is
+         heavier than air.        Oxygen deficiency may occur inside a room where is filled
+         with the refrigerant.     A fire may cause a pungent smell and corrosive gas if you
+         make a fire inside the room where is filled with the refrigerant.
+
+
+(5) Hygiene
+         Pay attention not to touch directly to skin, eye and mouth.
+
+
+         FIRST AID
+         -In case of eye
+              Wash your face with water more than 15 minutes and avoid eye rubbed.
+         -In case of skin
+              When the refrigerant is released to atmosphere, its evaporation causes
+              temperature drop instantaneously.       Therefore if skin touches directly the
+              refrigerant in liquid phase, skin may be frostbitten.    If frostbitten is serious,
+              consult a specialist promptly.
+                                                                              2011/2/7
+                Lubricating Grease replenished with fan bearing
+
+                                NLGI No.3 Lithium soap based
+
+              Maker                                 Recommended brand
+
+
+   SHOWA SHELL SEKIYU K. K.                       ALVANIA GREASE No.3
+
+
+
+     Idemitsu Kosan Co., Ltd.                  DAPHNE EPONEX GREASE No.3
+
+
+      COS MO OIL CO., LTD.
+                                           COSMO GREASE DYNAMAX SUPER No.3
+
+
+     KYODO YUSHI CO., LTD.
+                                              UNILUBE No.3 I DUPLEX SP No.3
+
+
+JX Nippon Oil & Energy Corporation
+                                                       LISONIX No.3
+
+                ~
+
+
+
+
+  Exxon Mobil Limited Company
+                                                       UNIREX No.3
+     (ESSO/MOBILIEXXON)
+

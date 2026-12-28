@@ -1,0 +1,19 @@
+DUPLICATE CHECK REPORT
+Vessel: M/V EVANGELOS (Oshima Shipbuilding, hull No. 10538)
+Manual Ref: EV-M38 (Sewage Treatment Plant, Taiko Kikai SBH-25)
+
+NEW FILE:              /mnt/user-data/uploads/acd6c2bd-00000095.pdf (33 pages, MD5 a97328771256f703f5a1a74155c0cd5c, 1,779,444 bytes)
+ALREADY-PROCESSED FILE: /mnt/user-data/uploads/a6325256-00000095.pdf (33 pages, MD5 4d0eef1d1cfb8db1428c811a59c9e9e4, 1,769,435 bytes)
+
+METHOD:
+- Both PDFs rasterized page-by-page with `pdftoppm -jpeg -r 150` (33 pages each).
+- Each page pair (new vs. old) compared pixel-for-pixel with ImageMagick `compare -metric RMSE`.
+- Visual spot-check performed on cover page (1), table of contents (15), and back/contact page (33).
+
+RESULT:
+- All 33 page pairs returned RMSE = 0 (0) — i.e., pixel-identical raster content, page for page, across the entire document.
+- Visual inspection confirms: matching cover page (MESSRS Oshima Shipbuilding, S.No. 10538, Sewage Treatment Plant Type SBH-25, Finished Dwg., Filing No. O-22, Taiko Kikai Industries, Order No. S8-5653, dated 2010/12/3), matching 13-section table of contents (Safety Instructions, Summary, Construction, Design, Installation, Starting, Cautions for Toilet Usage, Stoppage, Maintenance, UV Sterilizer, Level Switch, Long-term Stoppage Instruction, Troubleshooting, Parts List), and matching back page (Taiko Kikai Industries contact info, ISO 9001 certified, 2010/09 MUTSUMI).
+- The two files differ only in MD5 hash and file size (different scan/export pass), not in any page content.
+
+CONCLUSION: TRUE DUPLICATE.
+The new file (acd6c2bd-00000095.pdf) contains no additional or different content versus the already-processed file (a6325256-00000095.pdf). No new extraction is required. The existing 13 rows already captured under Manual Ref EV-M38 in the PMS spreadsheet remain complete and accurate; no supplement CSV was generated.

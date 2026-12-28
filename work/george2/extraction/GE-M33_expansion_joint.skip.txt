@@ -1,0 +1,33 @@
+SKIP - No maintenance task/interval content found.
+
+Source: 51acefa7-M-33-1_EXPANSION_JOINT_UNO_KOGYO-FINISHED_PLAN.pdf
+Vessel: M/V GEORGE (IMO 9384100), Manual Ref GE-M33
+Checked: all 8 pages (text layer extracted via pdftotext -layout, page by page)
+
+This file is a "Finished Plan" drawing package from Uno Kogyo Co., Ltd. for an
+Expansion Joint (DOC. No. DA-12-366, DWG. Nos. 48-4257 through 48-4262), job
+E56926/E56927, applicable to multiple sister vessels (M/V SATORI, M/T HECTOR N.,
+M/T AURORA N., and GEORGE/IMO 9384100, FAROS/IMO 9346433).
+
+Contents found, page by page:
+- Page 1: Title/cover sheet, revision history block, job/drawing numbers, vessel list.
+- Page 2: General handling, storage, and installation precautions in Japanese
+  (19 numbered notes) - e.g. do not drop/scratch the bellows during handling,
+  tighten bolts evenly/diagonally in sequence, avoid flame/spark/corrosive gas
+  exposure, protect flange faces during welding nearby, store indoors away from
+  moisture, inspect before use, etc. These are installation/handling cautions,
+  NOT scheduled maintenance tasks with stated intervals.
+- Pages 3-8: Assembly drawings of the expansion joint(s) (fitted to what appears
+  to be a main engine exhaust/pipeline run per the "MAIN ENGINE" callout on the
+  parts list), dimensional drawings, bolt torque/tolerance tables, and bills of
+  materials (BELLOWS - NTK D-10S, FLANGE, INTERNAL SLEEVE, BOLT HOLDER, NUT, SET
+  BOLT, COMPANION FLANGE, all SS400/JIS F7805 A materials).
+
+Search for maintenance-interval keywords (interval, month, year, hour, inspect,
+replace, overhaul, maintenance, every, annual, periodic) across pages 2-8
+returned zero matches of any stated recurring maintenance interval.
+
+Conclusion: No genuine maintenance task with a stated interval exists in this
+document. It is purely a drawing/specification package (parts list + handling
+precautions), consistent with its "FINISHED PLAN" designation. No CSV rows
+were extracted.
